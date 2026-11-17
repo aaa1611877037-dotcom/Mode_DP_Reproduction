@@ -1,0 +1,16 @@
+{
+    "model": "mobilenetv3",
+    "best_epoch": 178,
+    "best_val_accuracy": 0.9833333333333333,
+    "test_loss": 0.055631149715433516,
+    "test_accuracy": 0.9861111111111112,
+    "precision_macro": 0.9868510928961749,
+    "recall_macro": 0.9861111111111112,
+    "f1_macro": 0.9861716207239755,
+    "total_parameters": 4209718,
+    "trainable_parameters": 4209718,
+    "parameters_M": 4.209718,
+    "FLOPs_G": 0.434522344,
+    "latency_ms": 5.4033870000057505,
+    "FPS": 185.06910572922794
+}

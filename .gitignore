@@ -1,0 +1,20 @@
+# Local datasets are required to run experiments but must not be committed.
+datasets/
+
+# Generated model artifacts and search populations.
+*.pth
+*.pt
+*.ckpt
+experiments/**/checkpoints/
+experiments/**/candidates/
+
+# Runtime outputs that can be regenerated from the JSON summaries.
+*.log
+__pycache__/
+*.py[cod]
+tmp/
+*.zip
+
+# Local editor and operating-system files.
+.idea/
+Thumbs.db

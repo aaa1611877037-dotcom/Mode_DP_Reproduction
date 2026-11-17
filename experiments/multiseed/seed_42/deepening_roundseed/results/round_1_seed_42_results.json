@@ -1,0 +1,149 @@
+{
+  "round_index": 1,
+  "seed": 42,
+  "round_seed": 43,
+  "config": {
+    "candidate_block_counts": [
+      1,
+      2,
+      3
+    ],
+    "epochs": 5,
+    "lr": 0.001,
+    "backbone_lr": 0.0001,
+    "new_modules_lr": 0.001
+  },
+  "parent_blocks_before": 0,
+  "parent_blocks_after": 2,
+  "parent_val_accuracy": 0.9638888888888889,
+  "parent_val_loss": 0.3319279495212767,
+  "candidate_results": [
+    {
+      "candidate_name": "round_1_candidate_1_blocks_1",
+      "new_blocks": 1,
+      "total_blocks": 1,
+      "best_epoch": 5,
+      "best_val_accuracy": 0.9638888888888889,
+      "best_val_loss": 0.13007203759108152,
+      "parameters": 23713606,
+      "checkpoint_path": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_42\\deepening_roundseed\\candidates\\round_1_candidate_1_blocks_1_best.pth",
+      "history": {
+        "train_loss": [
+          0.31200419035222793,
+          0.23900620170213557,
+          0.1735344548744184,
+          0.17601986571594522,
+          0.17308018364840083
+        ],
+        "train_accuracy": [
+          0.9416666666666667,
+          0.9268518518518518,
+          0.9537037037037037,
+          0.9527777777777777,
+          0.9537037037037037
+        ],
+        "val_loss": [
+          0.18987051248550416,
+          0.22889359986616506,
+          0.6263276817070114,
+          0.2326553701216148,
+          0.13007203759108152
+        ],
+        "val_accuracy": [
+          0.9361111111111111,
+          0.9083333333333333,
+          0.75,
+          0.9194444444444444,
+          0.9638888888888889
+        ]
+      }
+    },
+    {
+      "candidate_name": "round_1_candidate_2_blocks_2",
+      "new_blocks": 2,
+      "total_blocks": 2,
+      "best_epoch": 3,
+      "best_val_accuracy": 0.9638888888888889,
+      "best_val_loss": 0.12937270651261012,
+      "parameters": 23787590,
+      "checkpoint_path": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_42\\deepening_roundseed\\candidates\\round_1_candidate_2_blocks_2_best.pth",
+      "history": {
+        "train_loss": [
+          0.30265274472810605,
+          0.2348611863674941,
+          0.19999136806086257,
+          0.1749326313259425,
+          0.19589547331410426
+        ],
+        "train_accuracy": [
+          0.9259259259259259,
+          0.925,
+          0.9407407407407408,
+          0.9481481481481482,
+          0.9398148148148148
+        ],
+        "val_loss": [
+          0.34652824570528334,
+          1.106338233505893,
+          0.12937270651261012,
+          0.1942483576014638,
+          0.5248278481083819
+        ],
+        "val_accuracy": [
+          0.8777777777777778,
+          0.7555555555555555,
+          0.9638888888888889,
+          0.95,
+          0.8694444444444445
+        ]
+      }
+    },
+    {
+      "candidate_name": "round_1_candidate_3_blocks_3",
+      "new_blocks": 3,
+      "total_blocks": 3,
+      "best_epoch": 3,
+      "best_val_accuracy": 0.9444444444444444,
+      "best_val_loss": 0.2007939672925406,
+      "parameters": 23861574,
+      "checkpoint_path": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_42\\deepening_roundseed\\candidates\\round_1_candidate_3_blocks_3_best.pth",
+      "history": {
+        "train_loss": [
+          0.3119671829872661,
+          0.20431598173799337,
+          0.20748493383052172,
+          0.1750728898026325,
+          0.1411079423847022
+        ],
+        "train_accuracy": [
+          0.9138888888888889,
+          0.9342592592592592,
+          0.9333333333333333,
+          0.9416666666666667,
+          0.9583333333333334
+        ],
+        "val_loss": [
+          0.396453676207198,
+          0.33683109521451926,
+          0.2007939672925406,
+          0.41301094103190633,
+          0.43173176195187907
+        ],
+        "val_accuracy": [
+          0.8916666666666667,
+          0.875,
+          0.9444444444444444,
+          0.8444444444444444,
+          0.8694444444444445
+        ]
+      }
+    }
+  ],
+  "best_candidate": "round_1_candidate_2_blocks_2",
+  "selected_model": "round_1_candidate_2_blocks_2",
+  "improved": true,
+  "best_val_accuracy": 0.9638888888888889,
+  "best_val_loss": 0.12937270651261012,
+  "parent_checkpoint_path": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_42\\deepening_roundseed\\checkpoints\\parent_after_round_1.pth",
+  "result_path": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_42\\deepening_roundseed\\results\\round_1_seed_42_results.json"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "D-DNN (DynamicResNet50)",
+  "checkpoint": "experiments\\deepening\\checkpoints\\parent_after_round_3.pth",
+  "residual_blocks": 3,
+  "total_parameters": 23861574,
+  "validation_loss": 0.16224166189009945,
+  "validation_accuracy": 0.9722222222222222,
+  "test_loss": 0.20941740726638172,
+  "test_accuracy": 0.95,
+  "precision_macro": 0.9525637122146905,
+  "recall_macro": 0.9499999999999998,
+  "f1_macro": 0.9502297467776616
+}

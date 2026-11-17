@@ -1,0 +1,1053 @@
+{
+  "model": "D-DNN (DynamicResNet50)",
+  "checkpoint": "experiments\\multiseed\\seed_42\\deepening_roundseed\\checkpoints\\parent_after_round_3.pth",
+  "residual_blocks": 3,
+  "input_shape": [
+    1,
+    3,
+    299,
+    299
+  ],
+  "flops": 15321692416,
+  "gflops": 15.321692416,
+  "parameters": {
+    "total": 23861574,
+    "trainable": 23861574
+  },
+  "convention": "Per-image forward-pass Conv2d and Linear FLOPs only; 2 * Cin * Kh * Kw * Hout * Wout * Cout for Conv2d and 2 * Cin * Cout for Linear. Pooling, BatchNorm, activations and bias additions are excluded.",
+  "modules": [
+    {
+      "name": "backbone.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        3,
+        299,
+        299
+      ],
+      "output_shape": [
+        1,
+        64,
+        150,
+        150
+      ],
+      "flops": 423360000
+    },
+    {
+      "name": "backbone.layer1.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "flops": 46080000
+    },
+    {
+      "name": "backbone.layer1.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "flops": 414720000
+    },
+    {
+      "name": "backbone.layer1.0.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "flops": 184320000
+    },
+    {
+      "name": "backbone.layer1.0.downsample.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "flops": 184320000
+    },
+    {
+      "name": "backbone.layer1.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "flops": 184320000
+    },
+    {
+      "name": "backbone.layer1.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "flops": 414720000
+    },
+    {
+      "name": "backbone.layer1.1.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "flops": 184320000
+    },
+    {
+      "name": "backbone.layer1.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "flops": 184320000
+    },
+    {
+      "name": "backbone.layer1.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "flops": 414720000
+    },
+    {
+      "name": "backbone.layer1.2.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "flops": 184320000
+    },
+    {
+      "name": "backbone.layer2.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        128,
+        75,
+        75
+      ],
+      "flops": 368640000
+    },
+    {
+      "name": "backbone.layer2.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer2.0.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer2.0.downsample.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "flops": 378535936
+    },
+    {
+      "name": "backbone.layer2.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer2.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer2.1.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer2.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer2.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer2.2.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer2.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer2.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer2.3.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        128,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        256,
+        38,
+        38
+      ],
+      "flops": 378535936
+    },
+    {
+      "name": "backbone.layer3.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer3.0.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.0.downsample.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 378535936
+    },
+    {
+      "name": "backbone.layer3.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer3.1.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer3.2.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer3.3.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.4.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.4.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer3.4.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.5.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer3.5.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "flops": 425852928
+    },
+    {
+      "name": "backbone.layer3.5.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        256,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "flops": 189267968
+    },
+    {
+      "name": "backbone.layer4.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        512,
+        19,
+        19
+      ],
+      "flops": 378535936
+    },
+    {
+      "name": "backbone.layer4.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "flops": 471859200
+    },
+    {
+      "name": "backbone.layer4.0.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "flops": 209715200
+    },
+    {
+      "name": "backbone.layer4.0.downsample.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        1024,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "flops": 419430400
+    },
+    {
+      "name": "backbone.layer4.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "flops": 209715200
+    },
+    {
+      "name": "backbone.layer4.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "flops": 471859200
+    },
+    {
+      "name": "backbone.layer4.1.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "flops": 209715200
+    },
+    {
+      "name": "backbone.layer4.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "flops": 209715200
+    },
+    {
+      "name": "backbone.layer4.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "flops": 471859200
+    },
+    {
+      "name": "backbone.layer4.2.conv3",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "flops": 209715200
+    },
+    {
+      "name": "channel_adapter.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        2048,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 26214400
+    },
+    {
+      "name": "residual_blocks.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 7372800
+    },
+    {
+      "name": "residual_blocks.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 7372800
+    },
+    {
+      "name": "residual_blocks.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 7372800
+    },
+    {
+      "name": "residual_blocks.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 7372800
+    },
+    {
+      "name": "residual_blocks.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 7372800
+    },
+    {
+      "name": "residual_blocks.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "flops": 7372800
+    },
+    {
+      "name": "classifier",
+      "type": "Linear",
+      "input_shape": [
+        1,
+        64
+      ],
+      "output_shape": [
+        1,
+        6
+      ],
+      "flops": 768
+    }
+  ]
+}

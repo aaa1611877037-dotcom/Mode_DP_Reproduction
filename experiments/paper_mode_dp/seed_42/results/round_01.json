@@ -1,0 +1,1114 @@
+{
+  "round_index": 1,
+  "base_seed": 42,
+  "parent_validation_accuracy": 0.9083333333333333,
+  "parent_validation_loss": 0.29737410412894355,
+  "candidates": [
+    {
+      "candidate_index": 1,
+      "seed": 1043,
+      "block_spec": {
+        "num_layers": 9,
+        "out_channels": 28,
+        "downsample": true
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_01.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 28,
+            "num_layers": 9,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.8916666666666667,
+        "best_validation_loss": 0.47276049190097386,
+        "epochs_completed": 7,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.4993234144316778,
+            "train_accuracy": 0.42407407407407405,
+            "validation_loss": 0.8221955829196506,
+            "validation_accuracy": 0.8083333333333333
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.7895810175825049,
+            "train_accuracy": 0.8018518518518518,
+            "validation_loss": 0.47276049190097386,
+            "validation_accuracy": 0.8916666666666667
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.5976240347932886,
+            "train_accuracy": 0.8296296296296296,
+            "validation_loss": 1.1728252347972659,
+            "validation_accuracy": 0.5444444444444444
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.5762630954936698,
+            "train_accuracy": 0.8212962962962963,
+            "validation_loss": 4.9617891187883085,
+            "validation_accuracy": 0.5111111111111111
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.5125814360600931,
+            "train_accuracy": 0.8472222222222222,
+            "validation_loss": 16.793703766609543,
+            "validation_accuracy": 0.2611111111111111
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.46022377985495105,
+            "train_accuracy": 0.85,
+            "validation_loss": 0.7611400812864304,
+            "validation_accuracy": 0.7611111111111111
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.3841747831415247,
+            "train_accuracy": 0.8777777777777778,
+            "validation_loss": 0.5775119991766082,
+            "validation_accuracy": 0.7861111111111111
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 2,
+      "seed": 1044,
+      "block_spec": {
+        "num_layers": 7,
+        "out_channels": 30,
+        "downsample": true
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_02.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 30,
+            "num_layers": 7,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.9,
+        "best_validation_loss": 0.6304173436429765,
+        "epochs_completed": 7,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.4851534190001312,
+            "train_accuracy": 0.3925925925925926,
+            "validation_loss": 0.9115835732883877,
+            "validation_accuracy": 0.7361111111111112
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8645284988262035,
+            "train_accuracy": 0.7694444444444445,
+            "validation_loss": 0.6304173436429765,
+            "validation_accuracy": 0.9
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.6750794454857155,
+            "train_accuracy": 0.8472222222222222,
+            "validation_loss": 0.514987789425585,
+            "validation_accuracy": 0.8888888888888888
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.6567102675084715,
+            "train_accuracy": 0.8277777777777777,
+            "validation_loss": 0.8278478725088967,
+            "validation_accuracy": 0.6944444444444444
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.5533306391150863,
+            "train_accuracy": 0.8583333333333333,
+            "validation_loss": 0.45496199991967945,
+            "validation_accuracy": 0.8555555555555555
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.49788919996332237,
+            "train_accuracy": 0.8583333333333333,
+            "validation_loss": 0.44344385696782007,
+            "validation_accuracy": 0.8527777777777777
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.49583462587109317,
+            "train_accuracy": 0.8527777777777777,
+            "validation_loss": 5.629127065180284,
+            "validation_accuracy": 0.3472222222222222
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 3,
+      "seed": 1045,
+      "block_spec": {
+        "num_layers": 4,
+        "out_channels": 52,
+        "downsample": true
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_03.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 52,
+            "num_layers": 4,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.9,
+        "best_validation_loss": 0.5159945597251256,
+        "epochs_completed": 7,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.271291936768426,
+            "train_accuracy": 0.5805555555555556,
+            "validation_loss": 0.7006437089708116,
+            "validation_accuracy": 0.7972222222222223
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.7755776855680677,
+            "train_accuracy": 0.7842592592592592,
+            "validation_loss": 0.5159945597251256,
+            "validation_accuracy": 0.9
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.5983868254555597,
+            "train_accuracy": 0.8361111111111111,
+            "validation_loss": 0.433295742670695,
+            "validation_accuracy": 0.8694444444444445
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.5763090164573105,
+            "train_accuracy": 0.8231481481481482,
+            "validation_loss": 0.5704234997431438,
+            "validation_accuracy": 0.8388888888888889
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.4873576652120661,
+            "train_accuracy": 0.8583333333333333,
+            "validation_loss": 1.5710362715853585,
+            "validation_accuracy": 0.5944444444444444
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.4297429442405701,
+            "train_accuracy": 0.8648148148148148,
+            "validation_loss": 0.8399439811706543,
+            "validation_accuracy": 0.7666666666666667
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.4263264129559199,
+            "train_accuracy": 0.8666666666666667,
+            "validation_loss": 0.2830270321832763,
+            "validation_accuracy": 0.8972222222222223
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 4,
+      "seed": 1046,
+      "block_spec": {
+        "num_layers": 11,
+        "out_channels": 46,
+        "downsample": true
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_04.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 46,
+            "num_layers": 11,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 5,
+        "best_validation_accuracy": 0.9222222222222223,
+        "best_validation_loss": 0.2531952693230576,
+        "epochs_completed": 10,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.410366948445638,
+            "train_accuracy": 0.5435185185185185,
+            "validation_loss": 0.9295986009968652,
+            "validation_accuracy": 0.6888888888888889
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.6523117899894715,
+            "train_accuracy": 0.812037037037037,
+            "validation_loss": 0.9151612447367774,
+            "validation_accuracy": 0.6555555555555556
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.5129782566317805,
+            "train_accuracy": 0.8296296296296296,
+            "validation_loss": 0.7236940504776107,
+            "validation_accuracy": 0.7472222222222222
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.4545946617921193,
+            "train_accuracy": 0.8592592592592593,
+            "validation_loss": 1.1805148007969062,
+            "validation_accuracy": 0.6444444444444445
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.4247204013444759,
+            "train_accuracy": 0.8546296296296296,
+            "validation_loss": 0.2531952693230576,
+            "validation_accuracy": 0.9222222222222223
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.36711053417788614,
+            "train_accuracy": 0.8796296296296297,
+            "validation_loss": 0.25888434375325836,
+            "validation_accuracy": 0.9166666666666666
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.3994856560671771,
+            "train_accuracy": 0.8685185185185185,
+            "validation_loss": 26.90284818324645,
+            "validation_accuracy": 0.21388888888888888
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.4057442614325771,
+            "train_accuracy": 0.8638888888888889,
+            "validation_loss": 0.447849820388688,
+            "validation_accuracy": 0.8638888888888889
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.34294036709600023,
+            "train_accuracy": 0.8907407407407407,
+            "validation_loss": 0.660451574375232,
+            "validation_accuracy": 0.7916666666666666
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.3048400628345984,
+            "train_accuracy": 0.9074074074074074,
+            "validation_loss": 6.593755411928173,
+            "validation_accuracy": 0.35
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 5,
+      "seed": 1047,
+      "block_spec": {
+        "num_layers": 5,
+        "out_channels": 24,
+        "downsample": true
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_05.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 24,
+            "num_layers": 5,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 5,
+        "best_validation_accuracy": 0.9111111111111111,
+        "best_validation_loss": 0.34729013045628865,
+        "epochs_completed": 10,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.4416724531738847,
+            "train_accuracy": 0.4861111111111111,
+            "validation_loss": 0.9368257376882765,
+            "validation_accuracy": 0.7527777777777778
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.9362209169952957,
+            "train_accuracy": 0.7462962962962963,
+            "validation_loss": 0.7101301285955641,
+            "validation_accuracy": 0.8388888888888889
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.7196537847872133,
+            "train_accuracy": 0.812962962962963,
+            "validation_loss": 0.731041372484631,
+            "validation_accuracy": 0.7527777777777778
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.6532897110338565,
+            "train_accuracy": 0.8194444444444444,
+            "validation_loss": 0.6438450601365832,
+            "validation_accuracy": 0.7527777777777778
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.5762026663179751,
+            "train_accuracy": 0.837037037037037,
+            "validation_loss": 0.34729013045628865,
+            "validation_accuracy": 0.9111111111111111
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.5629139754507276,
+            "train_accuracy": 0.8342592592592593,
+            "validation_loss": 0.8012698723210229,
+            "validation_accuracy": 0.6638888888888889
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.4989165056634832,
+            "train_accuracy": 0.8537037037037037,
+            "validation_loss": 2.672745683085587,
+            "validation_accuracy": 0.5138888888888888
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.4824117717919526,
+            "train_accuracy": 0.8537037037037037,
+            "validation_loss": 0.9846477420793639,
+            "validation_accuracy": 0.65
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.4317680807025344,
+            "train_accuracy": 0.8648148148148148,
+            "validation_loss": 0.5712676498625013,
+            "validation_accuracy": 0.8027777777777778
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.42606582487071004,
+            "train_accuracy": 0.8703703703703703,
+            "validation_loss": 0.45772843923833634,
+            "validation_accuracy": 0.8166666666666667
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 6,
+      "seed": 1048,
+      "block_spec": {
+        "num_layers": 8,
+        "out_channels": 25,
+        "downsample": false
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_06.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 25,
+            "num_layers": 8,
+            "downsample": false
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.9027777777777778,
+        "best_validation_loss": 0.5189381470282872,
+        "epochs_completed": 7,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.3778016558399906,
+            "train_accuracy": 0.4666666666666667,
+            "validation_loss": 0.8182358317905002,
+            "validation_accuracy": 0.7972222222222223
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.7738773067792256,
+            "train_accuracy": 0.7953703703703704,
+            "validation_loss": 0.5189381470282872,
+            "validation_accuracy": 0.9027777777777778
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.608133629737077,
+            "train_accuracy": 0.8379629629629629,
+            "validation_loss": 0.386014520128568,
+            "validation_accuracy": 0.8944444444444445
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.5231845648200424,
+            "train_accuracy": 0.8657407407407407,
+            "validation_loss": 0.6296222544378705,
+            "validation_accuracy": 0.7611111111111111
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.49568748076756797,
+            "train_accuracy": 0.862037037037037,
+            "validation_loss": 1.0269155682788955,
+            "validation_accuracy": 0.6444444444444445
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.47273325787650217,
+            "train_accuracy": 0.8629629629629629,
+            "validation_loss": 0.7811831113364961,
+            "validation_accuracy": 0.7583333333333333
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.4628235618273417,
+            "train_accuracy": 0.8611111111111112,
+            "validation_loss": 0.5602689157757494,
+            "validation_accuracy": 0.7972222222222223
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 7,
+      "seed": 1049,
+      "block_spec": {
+        "num_layers": 11,
+        "out_channels": 58,
+        "downsample": false
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_07.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 58,
+            "num_layers": 11,
+            "downsample": false
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9166666666666666,
+        "best_validation_loss": 0.2414722897940212,
+        "epochs_completed": 8,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9672358786618268,
+            "train_accuracy": 0.7138888888888889,
+            "validation_loss": 0.750287920402156,
+            "validation_accuracy": 0.7694444444444445
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.5763477928108639,
+            "train_accuracy": 0.825925925925926,
+            "validation_loss": 1.0979970809486177,
+            "validation_accuracy": 0.7416666666666667
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.4534715735250049,
+            "train_accuracy": 0.8611111111111112,
+            "validation_loss": 0.2414722897940212,
+            "validation_accuracy": 0.9166666666666666
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.4603403718383224,
+            "train_accuracy": 0.8472222222222222,
+            "validation_loss": 1.5315773793599672,
+            "validation_accuracy": 0.5777777777777777
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.43306873396590906,
+            "train_accuracy": 0.850925925925926,
+            "validation_loss": 0.4103358719083998,
+            "validation_accuracy": 0.8722222222222222
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.39426762174676966,
+            "train_accuracy": 0.8694444444444445,
+            "validation_loss": 0.9314971996678246,
+            "validation_accuracy": 0.7055555555555556
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.36883237494362725,
+            "train_accuracy": 0.8675925925925926,
+            "validation_loss": 1.1158449586894776,
+            "validation_accuracy": 0.6972222222222222
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.37219438177567943,
+            "train_accuracy": 0.8638888888888889,
+            "validation_loss": 0.48731874488294125,
+            "validation_accuracy": 0.8222222222222222
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 8,
+      "seed": 1050,
+      "block_spec": {
+        "num_layers": 9,
+        "out_channels": 64,
+        "downsample": true
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_08.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 64,
+            "num_layers": 9,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.8916666666666667,
+        "best_validation_loss": 0.3909025062289503,
+        "epochs_completed": 7,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.0764687997323494,
+            "train_accuracy": 0.6675925925925926,
+            "validation_loss": 0.4791462790634897,
+            "validation_accuracy": 0.8861111111111111
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.5899527995674698,
+            "train_accuracy": 0.8268518518518518,
+            "validation_loss": 0.3909025062289503,
+            "validation_accuracy": 0.8916666666666667
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.4880297424616637,
+            "train_accuracy": 0.8537037037037037,
+            "validation_loss": 0.4007584849579467,
+            "validation_accuracy": 0.8666666666666667
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.442372558955793,
+            "train_accuracy": 0.8638888888888889,
+            "validation_loss": 1.7649033141839836,
+            "validation_accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.42794823889379147,
+            "train_accuracy": 0.8611111111111112,
+            "validation_loss": 4.035788718150514,
+            "validation_accuracy": 0.4222222222222222
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.37421531853852447,
+            "train_accuracy": 0.8759259259259259,
+            "validation_loss": 0.4725740848109126,
+            "validation_accuracy": 0.8222222222222222
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.35414891452701003,
+            "train_accuracy": 0.8694444444444445,
+            "validation_loss": 1.1441995976699724,
+            "validation_accuracy": 0.7111111111111111
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 9,
+      "seed": 1051,
+      "block_spec": {
+        "num_layers": 4,
+        "out_channels": 51,
+        "downsample": false
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_09.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 51,
+            "num_layers": 4,
+            "downsample": false
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 5,
+        "best_validation_accuracy": 0.9277777777777778,
+        "best_validation_loss": 0.29002233809894984,
+        "epochs_completed": 10,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.2088995686283819,
+            "train_accuracy": 0.5990740740740741,
+            "validation_loss": 0.607479903433058,
+            "validation_accuracy": 0.8666666666666667
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.6887394278137772,
+            "train_accuracy": 0.8287037037037037,
+            "validation_loss": 0.6002129584550857,
+            "validation_accuracy": 0.8
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.5604855577150981,
+            "train_accuracy": 0.8407407407407408,
+            "validation_loss": 0.37921769817670187,
+            "validation_accuracy": 0.8944444444444445
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.5359731548362308,
+            "train_accuracy": 0.8425925925925926,
+            "validation_loss": 0.4677539678911368,
+            "validation_accuracy": 0.8583333333333333
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.4817117119276965,
+            "train_accuracy": 0.8481481481481481,
+            "validation_loss": 0.29002233809894984,
+            "validation_accuracy": 0.9277777777777778
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.4637787937014191,
+            "train_accuracy": 0.8601851851851852,
+            "validation_loss": 1.3790515508916643,
+            "validation_accuracy": 0.6666666666666666
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.409925584881394,
+            "train_accuracy": 0.8740740740740741,
+            "validation_loss": 8.625692376459483,
+            "validation_accuracy": 0.45
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.41956845367396317,
+            "train_accuracy": 0.8722222222222222,
+            "validation_loss": 1.787733576550252,
+            "validation_accuracy": 0.525
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.4214056251225648,
+            "train_accuracy": 0.8666666666666667,
+            "validation_loss": 0.3108706623315811,
+            "validation_accuracy": 0.8888888888888888
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.36298110220167373,
+            "train_accuracy": 0.8833333333333333,
+            "validation_loss": 0.4823854994442728,
+            "validation_accuracy": 0.8638888888888889
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 10,
+      "seed": 1052,
+      "block_spec": {
+        "num_layers": 6,
+        "out_channels": 48,
+        "downsample": false
+      },
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\candidates\\round_01_candidate_10.pth",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 48,
+            "num_layers": 6,
+            "downsample": false
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 5,
+        "best_validation_accuracy": 0.9333333333333333,
+        "best_validation_loss": 0.22482237617174786,
+        "epochs_completed": 10,
+        "stopped_early": true,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.1059555292129517,
+            "train_accuracy": 0.6527777777777778,
+            "validation_loss": 0.6118958095709482,
+            "validation_accuracy": 0.825
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.6499997560624723,
+            "train_accuracy": 0.8203703703703704,
+            "validation_loss": 2.452574575713111,
+            "validation_accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.5365614637180611,
+            "train_accuracy": 0.8462962962962963,
+            "validation_loss": 0.36797528457310463,
+            "validation_accuracy": 0.8861111111111111
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.4875881208313836,
+            "train_accuracy": 0.8453703703703703,
+            "validation_loss": 6.828205225280382,
+            "validation_accuracy": 0.4388888888888889
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.4167079918914371,
+            "train_accuracy": 0.875,
+            "validation_loss": 0.22482237617174786,
+            "validation_accuracy": 0.9333333333333333
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.5014188388983408,
+            "train_accuracy": 0.8453703703703703,
+            "validation_loss": 0.5766802163587676,
+            "validation_accuracy": 0.7861111111111111
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.3646103932901665,
+            "train_accuracy": 0.8796296296296297,
+            "validation_loss": 0.23885277513828543,
+            "validation_accuracy": 0.9305555555555556
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.3828999119776267,
+            "train_accuracy": 0.8759259259259259,
+            "validation_loss": 0.33609670648972195,
+            "validation_accuracy": 0.8694444444444445
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.3246080822966717,
+            "train_accuracy": 0.899074074074074,
+            "validation_loss": 0.5408897926410039,
+            "validation_accuracy": 0.7527777777777778
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.3123795001595109,
+            "train_accuracy": 0.8972222222222223,
+            "validation_loss": 0.415521662020021,
+            "validation_accuracy": 0.8638888888888889
+          }
+        ]
+      }
+    }
+  ],
+  "best_candidate": 10,
+  "selected": "candidate_10",
+  "improved": true,
+  "consecutive_non_improvements": 0,
+  "parent_checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\checkpoints\\parent_after_round_01.pth"
+}

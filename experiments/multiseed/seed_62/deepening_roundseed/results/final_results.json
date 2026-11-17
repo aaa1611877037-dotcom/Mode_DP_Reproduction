@@ -1,0 +1,14 @@
+{
+  "model": "D-DNN (DynamicResNet50)",
+  "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_62\\deepening_roundseed\\checkpoints\\parent_after_round_3.pth",
+  "seed": 62,
+  "residual_blocks": 5,
+  "total_parameters": 24009542,
+  "validation_loss": 0.12533722647414025,
+  "validation_accuracy": 0.975,
+  "test_loss": 0.14775885853709447,
+  "test_accuracy": 0.9583333333333334,
+  "precision_macro": 0.9597970335675253,
+  "recall_macro": 0.9583333333333335,
+  "f1_macro": 0.9586543152531776
+}

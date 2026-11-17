@@ -1,0 +1,16 @@
+{
+    "model": "DenseNet121",
+    "best_epoch": 185,
+    "best_val_accuracy": 0.9805555555555555,
+    "test_loss": 0.05110841335651154,
+    "test_accuracy": 0.9805555555555555,
+    "precision_macro": 0.9810505905164816,
+    "recall_macro": 0.9805555555555556,
+    "f1_macro": 0.9805501037535188,
+    "total_parameters": 6960006,
+    "trainable_parameters": 6960006,
+    "parameters_M": 6.960006,
+    "FLOPs_G": 5.04600576,
+    "latency_ms": 11.904059999942547,
+    "FPS": 84.00495293243031
+}

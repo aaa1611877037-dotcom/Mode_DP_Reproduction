@@ -1,0 +1,16 @@
+{
+    "model": "ResNet50",
+    "best_epoch": 200,
+    "best_val_accuracy": 0.9694444444444444,
+    "test_loss": 0.09976059653692776,
+    "test_accuracy": 0.9611111111111111,
+    "precision_macro": 0.9637397593341369,
+    "recall_macro": 0.9611111111111112,
+    "f1_macro": 0.9607507583483136,
+    "total_parameters": 23520326,
+    "trainable_parameters": 23520326,
+    "parameters_M": 23.520326,
+    "FLOPs_G": 7.707056896,
+    "latency_ms": 5.286121000026469,
+    "FPS": 189.17463296715923
+}

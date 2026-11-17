@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "rounds": 3,
+  "status": "complete",
+  "stages": {
+    "resnet50": "complete",
+    "mobilenetv3": "complete",
+    "densenet121": "complete",
+    "initial_parent": "complete",
+    "deepening_round_1": "complete",
+    "deepening_round_2": "complete",
+    "deepening_round_3": "complete",
+    "deepening_test_evaluation": "complete"
+  }
+}

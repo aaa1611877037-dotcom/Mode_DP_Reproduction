@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "output_dir": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42",
+  "explicit_paper_parameters": {
+    "candidates_per_round": 10,
+    "residual_layers_per_random_block": [
+      4,
+      12
+    ],
+    "filters_per_random_block": [
+      8,
+      64
+    ],
+    "sgd_learning_rate": 0.001,
+    "early_stopping_no_improvement_epochs": 5,
+    "stop_after_consecutive_unimproved_blocks": 2
+  },
+  "implementation_assumptions": {
+    "initial_network": "four residual blocks with 32 filters and four residual layers each; downsampling False, True, True, True",
+    "maximum_training_epochs": {
+      "initial": 200,
+      "deepening_candidate": 200
+    }
+  }
+}

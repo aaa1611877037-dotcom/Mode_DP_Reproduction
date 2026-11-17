@@ -1,0 +1,12 @@
+                 precision    recall  f1-score   support
+
+        crazing     0.9836    1.0000    0.9917        60
+      inclusion     0.9048    0.9500    0.9268        60
+        patches     1.0000    0.9833    0.9916        60
+ pitted_surface     0.9623    0.8500    0.9027        60
+rolled-in_scale     0.9524    1.0000    0.9756        60
+      scratches     0.9836    1.0000    0.9917        60
+
+       accuracy                         0.9639       360
+      macro avg     0.9644    0.9639    0.9634       360
+   weighted avg     0.9644    0.9639    0.9634       360

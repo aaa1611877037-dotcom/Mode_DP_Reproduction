@@ -1,0 +1,16 @@
+{
+  "base_seed": 52,
+  "round_seeds": [
+    53,
+    54,
+    55
+  ],
+  "reused_initial_parent_checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\multiseed\\seed_52\\deepening\\checkpoints\\initial_parent_c64_best.pth",
+  "status": "complete",
+  "stages": {
+    "deepening_round_1": "complete",
+    "deepening_round_2": "complete",
+    "deepening_round_3": "complete",
+    "deepening_test_evaluation": "complete"
+  }
+}
