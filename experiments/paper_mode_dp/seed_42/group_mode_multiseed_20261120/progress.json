@@ -1,0 +1,243 @@
+{
+  "status": "complete",
+  "config": {
+    "output_dir": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120",
+    "seeds": [
+      42,
+      52,
+      62
+    ],
+    "population": 4,
+    "generations": 3,
+    "epochs": 1,
+    "lr": 0.001,
+    "keep_probability": 0.9,
+    "methods": [
+      "floor_clip",
+      "stochastic_clip"
+    ],
+    "paired_design": "same source, seed and initial population per pair; search populations may diverge",
+    "scope": "pilot, not paper 30x40 or three-epoch 0.01 protocol",
+    "data": "training and validation only",
+    "f0": 0.4,
+    "cr": 0.1
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "method": "floor_clip",
+      "evaluations": 16,
+      "children": 12,
+      "knee_name": "g003_i000",
+      "knee_accuracy": 0.9555555555555556,
+      "knee_flops": 4928754202,
+      "knee_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120\\seed_42\\floor_clip\\checkpoints\\g003_i000.pth",
+      "front_names": [
+        "g003_i000",
+        "g001_i002",
+        "g003_i003",
+        "g003_i002"
+      ],
+      "best_population_accuracy": 0.9555555555555556,
+      "minimum_population_flops": 3899310072,
+      "final_unique_genomes": 2,
+      "final_mean_pairwise_hamming_fraction": 0.047867513611615245,
+      "children_identical_to_parent": 7,
+      "bits_0_to_1": 0,
+      "bits_1_to_0": 109
+    },
+    {
+      "seed": 42,
+      "method": "stochastic_clip",
+      "evaluations": 16,
+      "children": 12,
+      "knee_name": "g003_i000",
+      "knee_accuracy": 0.9555555555555556,
+      "knee_flops": 4909834102,
+      "knee_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120\\seed_42\\stochastic_clip\\checkpoints\\g003_i000.pth",
+      "front_names": [
+        "g003_i000",
+        "g001_i002",
+        "g003_i003",
+        "g003_i002"
+      ],
+      "best_population_accuracy": 0.9555555555555556,
+      "minimum_population_flops": 3929003550,
+      "final_unique_genomes": 2,
+      "final_mean_pairwise_hamming_fraction": 0.04764065335753176,
+      "children_identical_to_parent": 6,
+      "bits_0_to_1": 1,
+      "bits_1_to_0": 32
+    },
+    {
+      "seed": 52,
+      "method": "floor_clip",
+      "evaluations": 16,
+      "children": 12,
+      "knee_name": "g000_i000",
+      "knee_accuracy": 0.9583333333333334,
+      "knee_flops": 5079211690,
+      "knee_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120\\seed_52\\floor_clip\\checkpoints\\g000_i000.pth",
+      "front_names": [
+        "g000_i000",
+        "g001_i001",
+        "g003_i002",
+        "g001_i000"
+      ],
+      "best_population_accuracy": 0.9583333333333334,
+      "minimum_population_flops": 3968855964,
+      "final_unique_genomes": 3,
+      "final_mean_pairwise_hamming_fraction": 0.06957047791893527,
+      "children_identical_to_parent": 6,
+      "bits_0_to_1": 0,
+      "bits_1_to_0": 120
+    },
+    {
+      "seed": 52,
+      "method": "stochastic_clip",
+      "evaluations": 16,
+      "children": 12,
+      "knee_name": "g003_i000",
+      "knee_accuracy": 0.9666666666666667,
+      "knee_flops": 5077332202,
+      "knee_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120\\seed_52\\stochastic_clip\\checkpoints\\g003_i000.pth",
+      "front_names": [
+        "g003_i000",
+        "g001_i001",
+        "g003_i002",
+        "g002_i002"
+      ],
+      "best_population_accuracy": 0.9666666666666667,
+      "minimum_population_flops": 4003840334,
+      "final_unique_genomes": 3,
+      "final_mean_pairwise_hamming_fraction": 0.0677555958862674,
+      "children_identical_to_parent": 4,
+      "bits_0_to_1": 5,
+      "bits_1_to_0": 40
+    },
+    {
+      "seed": 62,
+      "method": "floor_clip",
+      "evaluations": 16,
+      "children": 12,
+      "knee_name": "g001_i000",
+      "knee_accuracy": 0.9611111111111111,
+      "knee_flops": 5032425208,
+      "knee_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120\\seed_62\\floor_clip\\checkpoints\\g001_i000.pth",
+      "front_names": [
+        "g001_i000",
+        "g003_i000",
+        "g001_i002",
+        "g003_i002"
+      ],
+      "best_population_accuracy": 0.9611111111111111,
+      "minimum_population_flops": 4015719140,
+      "final_unique_genomes": 2,
+      "final_mean_pairwise_hamming_fraction": 0.0662431941923775,
+      "children_identical_to_parent": 6,
+      "bits_0_to_1": 0,
+      "bits_1_to_0": 117
+    },
+    {
+      "seed": 62,
+      "method": "stochastic_clip",
+      "evaluations": 16,
+      "children": 12,
+      "knee_name": "g003_i003",
+      "knee_accuracy": 0.8472222222222222,
+      "knee_flops": 4199802508,
+      "knee_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120\\seed_62\\stochastic_clip\\checkpoints\\g003_i003.pth",
+      "front_names": [
+        "g000_i000",
+        "g003_i001",
+        "g001_i002",
+        "g003_i003"
+      ],
+      "best_population_accuracy": 0.9277777777777778,
+      "minimum_population_flops": 4150190104,
+      "final_unique_genomes": 3,
+      "final_mean_pairwise_hamming_fraction": 0.06699939503932244,
+      "children_identical_to_parent": 4,
+      "bits_0_to_1": 10,
+      "bits_1_to_0": 35
+    }
+  ],
+  "aggregate": {
+    "floor_clip": {
+      "knee_accuracy": {
+        "mean": 0.9583333333333334,
+        "sample_std": 0.002777777777777768
+      },
+      "knee_flops": {
+        "mean": 5013463700,
+        "sample_std": 77000116.9677234
+      },
+      "best_population_accuracy": {
+        "mean": 0.9583333333333334,
+        "sample_std": 0.002777777777777768
+      },
+      "minimum_population_flops": {
+        "mean": 3961295058.6666665,
+        "sample_std": 58571693.20799833
+      },
+      "final_unique_genomes": {
+        "mean": 2.3333333333333335,
+        "sample_std": 0.5773502691896257
+      },
+      "final_mean_pairwise_hamming_fraction": {
+        "mean": 0.06122706190764267,
+        "sample_std": 0.011688706183948289
+      },
+      "children_identical_to_parent": {
+        "mean": 6.333333333333333,
+        "sample_std": 0.5773502691896257
+      },
+      "bits_0_to_1": {
+        "mean": 0,
+        "sample_std": 0.0
+      },
+      "bits_1_to_0": {
+        "mean": 115.33333333333333,
+        "sample_std": 5.686240703077327
+      }
+    },
+    "stochastic_clip": {
+      "knee_accuracy": {
+        "mean": 0.9231481481481482,
+        "sample_std": 0.06598805852813644
+      },
+      "knee_flops": {
+        "mean": 4728989604,
+        "sample_std": 465878890.169524
+      },
+      "best_population_accuracy": {
+        "mean": 0.9500000000000001,
+        "sample_std": 0.020030840419244376
+      },
+      "minimum_population_flops": {
+        "mean": 4027677996,
+        "sample_std": 112503548.89877214
+      },
+      "final_unique_genomes": {
+        "mean": 2.6666666666666665,
+        "sample_std": 0.5773502691896257
+      },
+      "final_mean_pairwise_hamming_fraction": {
+        "mean": 0.060798548094373864,
+        "sample_std": 0.01140134226131261
+      },
+      "children_identical_to_parent": {
+        "mean": 4.666666666666667,
+        "sample_std": 1.1547005383792515
+      },
+      "bits_0_to_1": {
+        "mean": 5.333333333333333,
+        "sample_std": 4.509249752822894
+      },
+      "bits_1_to_0": {
+        "mean": 35.666666666666664,
+        "sample_std": 4.041451884327381
+      }
+    }
+  }
+}

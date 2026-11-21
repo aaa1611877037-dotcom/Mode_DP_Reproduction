@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.9361111111111111,
+    "validation_loss": 0.30374158968528114,
+    "flops": 4344518616,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i003_seed_42.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5121286732179148,
+        "train_accuracy": 0.8675925925925926
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.339544775530144,
+        "train_accuracy": 0.9407407407407408
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.41740723737963925,
+        "train_accuracy": 0.9111111111111111
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "validation_accuracy": 0.9333333333333333,
+    "validation_loss": 0.2779442109167576,
+    "flops": 4344518616,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i003_seed_52.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5053270677725474,
+        "train_accuracy": 0.875
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.40993860871703536,
+        "train_accuracy": 0.9064814814814814
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4061131393467938,
+        "train_accuracy": 0.9148148148148149
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "validation_accuracy": 0.9305555555555556,
+    "validation_loss": 0.3036211642954085,
+    "flops": 4344518616,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i003_seed_62.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5009501993656158,
+        "train_accuracy": 0.8824074074074074
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.3987297866079542,
+        "train_accuracy": 0.9157407407407407
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.40433323604089244,
+        "train_accuracy": 0.9055555555555556
+      }
+    ]
+  }
+]

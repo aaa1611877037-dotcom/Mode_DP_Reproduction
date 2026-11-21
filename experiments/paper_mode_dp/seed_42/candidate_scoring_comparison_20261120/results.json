@@ -1,0 +1,154 @@
+{
+  "status": "complete",
+  "seed_count": 3,
+  "training_seeds": [
+    42,
+    52,
+    62
+  ],
+  "epoch": 3,
+  "branches": [
+    {
+      "learning_rate": 0.0001,
+      "candidates": [
+        {
+          "model": "unpruned",
+          "flops": 5079211690,
+          "validation_accuracy_mean": 0.9694444444444444,
+          "validation_accuracy_sample_std": 0.0,
+          "validation_loss_mean": 0.18813479651731474,
+          "accuracy_by_seed": {
+            "42": 0.9694444444444444,
+            "52": 0.9694444444444444,
+            "62": 0.9694444444444444
+          },
+          "candidate_wall_seconds_by_seed": {
+            "42": 48.49234929999875,
+            "52": 33.02986320000127,
+            "62": 33.28042899999855
+          },
+          "single_seed_wall_seconds_mean": 38.26754716666619,
+          "all_seeds_wall_seconds": 114.80264149999857,
+          "accuracy_rank": 1,
+          "pareto_nondominated": true
+        },
+        {
+          "model": "floor_clip_seed62_knee",
+          "flops": 5032425208,
+          "validation_accuracy_mean": 0.9675925925925926,
+          "validation_accuracy_sample_std": 0.0042431256434776144,
+          "validation_loss_mean": 0.21534802703945727,
+          "accuracy_by_seed": {
+            "42": 0.9638888888888889,
+            "52": 0.9666666666666667,
+            "62": 0.9722222222222222
+          },
+          "candidate_wall_seconds_by_seed": {
+            "42": 33.25178650000089,
+            "52": 33.14384780000182,
+            "62": 33.01905550000083
+          },
+          "single_seed_wall_seconds_mean": 33.138229933334514,
+          "all_seeds_wall_seconds": 99.41468980000354,
+          "accuracy_rank": 2,
+          "pareto_nondominated": true
+        },
+        {
+          "model": "stochastic_clip_seed62_knee",
+          "flops": 4199802508,
+          "validation_accuracy_mean": 0.9083333333333333,
+          "validation_accuracy_sample_std": 0.05299662230094143,
+          "validation_loss_mean": 0.37130478736427097,
+          "accuracy_by_seed": {
+            "42": 0.9361111111111111,
+            "52": 0.8472222222222222,
+            "62": 0.9416666666666667
+          },
+          "candidate_wall_seconds_by_seed": {
+            "42": 33.60842899999989,
+            "52": 33.21644229999947,
+            "62": 33.43450510000184
+          },
+          "single_seed_wall_seconds_mean": 33.419792133333736,
+          "all_seeds_wall_seconds": 100.2593764000012,
+          "accuracy_rank": 3,
+          "pareto_nondominated": true
+        }
+      ]
+    },
+    {
+      "learning_rate": 0.01,
+      "candidates": [
+        {
+          "model": "floor_clip_seed62_knee",
+          "flops": 5032425208,
+          "validation_accuracy_mean": 0.5074074074074074,
+          "validation_accuracy_sample_std": 0.0866173886495137,
+          "validation_loss_mean": 1.4132407665252686,
+          "accuracy_by_seed": {
+            "42": 0.475,
+            "52": 0.6055555555555555,
+            "62": 0.44166666666666665
+          },
+          "candidate_wall_seconds_by_seed": {
+            "42": 33.32662509999864,
+            "52": 33.033897200002684,
+            "62": 33.28511079999953
+          },
+          "single_seed_wall_seconds_mean": 33.21521103333362,
+          "all_seeds_wall_seconds": 99.64563310000085,
+          "accuracy_rank": 1,
+          "pareto_nondominated": true
+        },
+        {
+          "model": "unpruned",
+          "flops": 5079211690,
+          "validation_accuracy_mean": 0.4268518518518518,
+          "validation_accuracy_sample_std": 0.07719690498923965,
+          "validation_loss_mean": 2.335049452163555,
+          "accuracy_by_seed": {
+            "42": 0.4,
+            "52": 0.5138888888888888,
+            "62": 0.36666666666666664
+          },
+          "candidate_wall_seconds_by_seed": {
+            "42": 48.6294925000002,
+            "52": 33.102216999999655,
+            "62": 33.24714709999898
+          },
+          "single_seed_wall_seconds_mean": 38.32628553333294,
+          "all_seeds_wall_seconds": 114.97885659999884,
+          "accuracy_rank": 2,
+          "pareto_nondominated": false
+        },
+        {
+          "model": "stochastic_clip_seed62_knee",
+          "flops": 4199802508,
+          "validation_accuracy_mean": 0.387037037037037,
+          "validation_accuracy_sample_std": 0.12429844279257257,
+          "validation_loss_mean": 1.912350074450175,
+          "accuracy_by_seed": {
+            "42": 0.31666666666666665,
+            "52": 0.5305555555555556,
+            "62": 0.3138888888888889
+          },
+          "candidate_wall_seconds_by_seed": {
+            "42": 33.859266799998295,
+            "52": 33.202464499998314,
+            "62": 33.3641647000004
+          },
+          "single_seed_wall_seconds_mean": 33.47529866666567,
+          "all_seeds_wall_seconds": 100.42589599999701,
+          "accuracy_rank": 3,
+          "pareto_nondominated": true
+        }
+      ]
+    }
+  ],
+  "limits": "Accuracy rank uses fixed final epoch and is not a model selection recommendation. Candidates were selected on the same validation set, share one parent and split, and three seeds do not establish generalization. Timing includes diagnostic overhead and depends on machine load.",
+  "timing_definition": "wall time per epoch covers train+validation; candidate time includes construction, initial validation, FLOPs, epoch diagnostics and checkpoint save",
+  "inputs": [
+    "experiments\\paper_mode_dp\\seed_42\\candidate_scoring_exploratory_20261120\\results.json",
+    "experiments\\paper_mode_dp\\seed_42\\candidate_scoring_paper_lr_20261120\\results.json"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.9694444444444444,
+    "validation_loss": 0.19046395752165052,
+    "flops": 4901892518,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g001_i000_seed_42.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.27914501627286276,
+        "train_accuracy": 0.9490740740740741
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.21537529638519995,
+        "train_accuracy": 0.975
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.271083120615394,
+        "train_accuracy": 0.9518518518518518
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "validation_accuracy": 0.9638888888888889,
+    "validation_loss": 0.19403285309672355,
+    "flops": 4901892518,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g001_i000_seed_52.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.26744419435660044,
+        "train_accuracy": 0.9546296296296296
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.26218932502799563,
+        "train_accuracy": 0.9555555555555556
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2616173451697385,
+        "train_accuracy": 0.9592592592592593
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "validation_accuracy": 0.9722222222222222,
+    "validation_loss": 0.1861199894713031,
+    "flops": 4901892518,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g001_i000_seed_62.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.26448772682083976,
+        "train_accuracy": 0.9527777777777777
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2392364784523293,
+        "train_accuracy": 0.962037037037037
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.24080542149367157,
+        "train_accuracy": 0.9638888888888889
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "output_dir": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_20261120",
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "population": 4,
+  "generations": 3,
+  "epochs": 1,
+  "lr": 0.001,
+  "keep_probability": 0.9,
+  "methods": [
+    "floor_clip",
+    "stochastic_clip"
+  ],
+  "paired_design": "same source, seed and initial population per pair; search populations may diverge",
+  "scope": "pilot, not paper 30x40 or three-epoch 0.01 protocol",
+  "data": "training and validation only",
+  "f0": 0.4,
+  "cr": 0.1
+}

@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "pid": 4028,
+  "config": {
+    "parent": "experiments/paper_mode_dp/seed_42/checkpoints/final_deepened_parent.pth",
+    "parent_sha256": "91e4716e4f3d248e73fcd507d084c0a85250a854904694f6ada3e646de83f035",
+    "search_dir": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120",
+    "selected_knee": "g001_i001",
+    "source_checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i001_seed_62.pth",
+    "source_checkpoint_sha256": "db2902ab9a6e888dd1549bfa4f0d433803bec8a68eead9cadd188f01f6a9f79a",
+    "source_representative_seed": 62,
+    "source_selection_score": 0.95,
+    "retrain_seed": 72,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "optimizer": "SGD without momentum or weight decay",
+    "batchnorm": "update running statistics",
+    "data": "train and validation only; test not loaded",
+    "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+    "scope": "exploratory small-search knee, not full paper MODE-DP",
+    "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only"
+  },
+  "completed_epochs": 2,
+  "initial_validation": {
+    "loss": 0.2745145733157794,
+    "accuracy": 0.95
+  },
+  "best": {
+    "epoch": 1,
+    "validation_accuracy": 0.9527777777777777,
+    "validation_loss": 0.2993712253040738
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3889016449451447,
+      "train_accuracy": 0.9222222222222223,
+      "validation_loss": 0.2993712253040738,
+      "validation_accuracy": 0.9527777777777777
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3675341339023025,
+      "train_accuracy": 0.9277777777777778,
+      "validation_loss": 0.2952574813531505,
+      "validation_accuracy": 0.9416666666666667
+    }
+  ],
+  "resume_checkpoint": "experiments\\paper_mode_dp\\seed_42\\retrain_resume_check_full_20261120\\checkpoints\\latest.pth",
+  "best_final_checkpoint": "experiments\\paper_mode_dp\\seed_42\\retrain_resume_check_full_20261120\\checkpoints\\best_final.pth"
+}

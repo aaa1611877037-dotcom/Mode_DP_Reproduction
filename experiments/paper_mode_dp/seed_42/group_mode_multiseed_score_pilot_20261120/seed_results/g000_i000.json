@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.9694444444444444,
+    "validation_loss": 0.19864116542869145,
+    "flops": 5079211690,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i000_seed_42.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.25683240471062835,
+        "train_accuracy": 0.9527777777777777
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.19786569266407578,
+        "train_accuracy": 0.9712962962962963
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2516099739957739,
+        "train_accuracy": 0.950925925925926
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "validation_accuracy": 0.975,
+    "validation_loss": 0.19394008583492703,
+    "flops": 5079211690,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i000_seed_52.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.24354606535699633,
+        "train_accuracy": 0.9601851851851851
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.24571326319818143,
+        "train_accuracy": 0.9583333333333334
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2505185659284945,
+        "train_accuracy": 0.9611111111111111
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "validation_accuracy": 0.9694444444444444,
+    "validation_loss": 0.1869587305519316,
+    "flops": 5079211690,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i000_seed_62.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.2415232879144174,
+        "train_accuracy": 0.9611111111111111
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.22471141340555967,
+        "train_accuracy": 0.9657407407407408
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.22617733886948338,
+        "train_accuracy": 0.9694444444444444
+      }
+    ]
+  }
+]

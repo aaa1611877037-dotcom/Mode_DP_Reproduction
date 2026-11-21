@@ -47,7 +47,9 @@ def set_seed(seed):
 # 2. 数据加载
 # ============================
 
-def get_dataloaders(batch_size=BATCH_SIZE, seed=None):
+def get_dataloaders(batch_size=BATCH_SIZE, seed=None, data_dir=None):
+
+    data_dir = Path(data_dir) if data_dir is not None else DATA_DIR
 
     train_transform = transforms.Compose([
         transforms.Resize(
@@ -70,12 +72,12 @@ def get_dataloaders(batch_size=BATCH_SIZE, seed=None):
     ])
 
     train_dataset = datasets.ImageFolder(
-        DATA_DIR / "train",
+        data_dir / "train",
         transform=train_transform
     )
 
     val_dataset = datasets.ImageFolder(
-        DATA_DIR / "val",
+        data_dir / "val",
         transform=eval_transform
     )
 

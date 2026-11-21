@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "dataset_provenance": {
+    "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+    "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+    "counts": {
+      "train": 1080,
+      "val": 360,
+      "test": 360
+    },
+    "classes": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled-in_scale",
+      "scratches"
+    ],
+    "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+  },
+  "output_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\protocol_check",
+  "explicit_paper_parameters": {
+    "candidates_per_round": 10,
+    "residual_layers_per_random_block": [
+      4,
+      12
+    ],
+    "filters_per_random_block": [
+      8,
+      64
+    ],
+    "sgd_learning_rate": 0.001,
+    "early_stopping_no_improvement_epochs": 5,
+    "stop_after_consecutive_unimproved_blocks": 2
+  },
+  "implementation_assumptions": {
+    "initial_network": "four residual blocks with 32 filters and four residual layers each; downsampling False, True, True, True",
+    "maximum_training_epochs": {
+      "initial": 200,
+      "deepening_candidate": 200
+    }
+  }
+}

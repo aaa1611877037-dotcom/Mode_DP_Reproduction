@@ -1,0 +1,11 @@
+{
+  "dataset": "datasets\\NEU-CLS-split-exact-groups-20261121",
+  "counts": {
+    "train": 1080,
+    "val": 360,
+    "test": 360
+  },
+  "file_sha256_cross_split": [],
+  "decoded_rgb_sha256_cross_split": [],
+  "limits": "Exact duplicates only; does not detect near duplicates or establish source-coil independence."
+}

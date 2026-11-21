@@ -1,0 +1,123 @@
+{
+  "status": "complete",
+  "config": {
+    "parent": "experiments\\paper_mode_dp\\seed_42\\checkpoints\\final_deepened_parent.pth",
+    "parent_sha256": "91e4716e4f3d248e73fcd507d084c0a85250a854904694f6ada3e646de83f035",
+    "mask_results": "experiments/paper_mode_dp/seed_42/mask_validation_20261120/results.json",
+    "calibration": "reset BN stats, cumulative batch average, one sequential non-augmented training pass",
+    "calibration_samples": 1080,
+    "batch_size": 16,
+    "validation_samples": 360,
+    "selection_note": "pruned checkpoints were selected by validation accuracy in the preceding experiment"
+  },
+  "models": [
+    {
+      "model": "unpruned",
+      "checkpoint": "experiments\\paper_mode_dp\\seed_42\\checkpoints\\final_deepened_parent.pth",
+      "checkpoint_sha256": "91e4716e4f3d248e73fcd507d084c0a85250a854904694f6ada3e646de83f035",
+      "before": {
+        "validation_accuracy": 0.9805555555555555,
+        "validation_loss": 0.19817750545011625
+      },
+      "after": {
+        "validation_accuracy": 0.55,
+        "validation_loss": 1.8508939214878612
+      },
+      "batchnorm_layers": 106,
+      "batch_counts": [
+        68
+      ],
+      "parameters_unchanged": true
+    },
+    {
+      "model": "mask_4200",
+      "checkpoint": "experiments\\paper_mode_dp\\seed_42\\mask_validation_20261120\\checkpoints\\mask_4200_best.pth",
+      "checkpoint_sha256": "33f6ecf4751fac0c60b17b7838cc858f49eb55a5a959fd8cc29f8251b5846927",
+      "before": {
+        "validation_accuracy": 0.9444444444444444,
+        "validation_loss": 0.25228789150714875
+      },
+      "after": {
+        "validation_accuracy": 0.5861111111111111,
+        "validation_loss": 1.2276475543777148
+      },
+      "batchnorm_layers": 106,
+      "batch_counts": [
+        68
+      ],
+      "parameters_unchanged": true
+    },
+    {
+      "model": "mask_4201",
+      "checkpoint": "experiments\\paper_mode_dp\\seed_42\\mask_validation_20261120\\checkpoints\\mask_4201_best.pth",
+      "checkpoint_sha256": "dffd7b3053e182cb0558787f5ebb0e7a53ea98eebde18a3cc5c5023d4cece60c",
+      "before": {
+        "validation_accuracy": 0.9361111111111111,
+        "validation_loss": 0.29514190877477325
+      },
+      "after": {
+        "validation_accuracy": 0.6055555555555555,
+        "validation_loss": 1.0920356879631679
+      },
+      "batchnorm_layers": 106,
+      "batch_counts": [
+        68
+      ],
+      "parameters_unchanged": true
+    },
+    {
+      "model": "mask_4202",
+      "checkpoint": "experiments\\paper_mode_dp\\seed_42\\mask_validation_20261120\\checkpoints\\mask_4202_best.pth",
+      "checkpoint_sha256": "1e132c78b9b76fd179ffec07c405e4142be932fa2a9968052cd7c8a95fff895f",
+      "before": {
+        "validation_accuracy": 0.9194444444444444,
+        "validation_loss": 0.3657069696320428
+      },
+      "after": {
+        "validation_accuracy": 0.4777777777777778,
+        "validation_loss": 3.5693735834625033
+      },
+      "batchnorm_layers": 106,
+      "batch_counts": [
+        68
+      ],
+      "parameters_unchanged": true
+    },
+    {
+      "model": "mask_4203",
+      "checkpoint": "experiments\\paper_mode_dp\\seed_42\\mask_validation_20261120\\checkpoints\\mask_4203_best.pth",
+      "checkpoint_sha256": "ddea89f87fda626ca3e94d55c9f2bbba6e40c376481376fe2746d8f6b775a835",
+      "before": {
+        "validation_accuracy": 0.9444444444444444,
+        "validation_loss": 0.2594753889987866
+      },
+      "after": {
+        "validation_accuracy": 0.5166666666666667,
+        "validation_loss": 2.2453718583203024
+      },
+      "batchnorm_layers": 106,
+      "batch_counts": [
+        68
+      ],
+      "parameters_unchanged": true
+    },
+    {
+      "model": "mask_4204",
+      "checkpoint": "experiments\\paper_mode_dp\\seed_42\\mask_validation_20261120\\checkpoints\\mask_4204_best.pth",
+      "checkpoint_sha256": "067c1146d1561e7412b5d2e9e11f795cbd3c326a9c3794018529dcc8264f2f16",
+      "before": {
+        "validation_accuracy": 0.9388888888888889,
+        "validation_loss": 0.2562594617406527
+      },
+      "after": {
+        "validation_accuracy": 0.5194444444444445,
+        "validation_loss": 2.020401049488121
+      },
+      "batchnorm_layers": 106,
+      "batch_counts": [
+        68
+      ],
+      "parameters_unchanged": true
+    }
+  ]
+}

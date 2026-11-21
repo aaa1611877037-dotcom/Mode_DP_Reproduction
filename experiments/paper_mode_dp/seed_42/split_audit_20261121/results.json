@@ -1,0 +1,27 @@
+{
+  "dataset": "datasets\\NEU-CLS-split",
+  "counts": {
+    "train": 1080,
+    "val": 360,
+    "test": 360
+  },
+  "file_sha256_cross_split": [
+    {
+      "digest": "6833002b8b7428946677f2cb4a4cb523e288619d73e923aea1fcf14903d65af2",
+      "paths": [
+        "train/patches/Pa_101.bmp",
+        "test/patches/Pa_105.bmp"
+      ]
+    }
+  ],
+  "decoded_rgb_sha256_cross_split": [
+    {
+      "digest": "200x200:0626fa1526ebab7dc13452a775abab8358adf1f94e6621402c41a7efc4c5f4d6",
+      "paths": [
+        "train/patches/Pa_101.bmp",
+        "test/patches/Pa_105.bmp"
+      ]
+    }
+  ],
+  "limits": "Exact duplicates only; does not detect near duplicates or establish source-coil independence."
+}

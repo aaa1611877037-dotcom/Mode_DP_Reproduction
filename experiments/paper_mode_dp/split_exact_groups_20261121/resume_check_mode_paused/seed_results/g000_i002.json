@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.6027777777777777,
+    "validation_loss": 1.315511867735121,
+    "flops": 3836589386,
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\resume_check_mode_paused\\checkpoints\\g000_i002.pth",
+    "checkpoint_sha256": "11e95688314ac4c8a13d016a64206f2b4adc5aa9dad86bd716b66bb758c2ba91",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.528898216176916,
+        "train_accuracy": 0.32407407407407407
+      }
+    ]
+  }
+]

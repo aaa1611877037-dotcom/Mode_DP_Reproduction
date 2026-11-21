@@ -1,0 +1,26 @@
+{
+  "mode_pause_during_initial": {
+    "complete": true,
+    "candidate_count_matches": true,
+    "all_genomes_metrics_histories_and_model_tensors_match": true,
+    "selected_populations_and_generations_match": true,
+    "evolution_rngs_match": true,
+    "selected_knee_matches": true
+  },
+  "mode_pause_during_generation": {
+    "complete": true,
+    "candidate_count_matches": true,
+    "all_genomes_metrics_histories_and_model_tensors_match": true,
+    "selected_populations_and_generations_match": true,
+    "evolution_rngs_match": true,
+    "selected_knee_matches": true
+  },
+  "deepening": {
+    "complete": true,
+    "candidate_count_matches": true,
+    "all_candidate_metrics_histories_and_model_tensors_match": true,
+    "selection_matches": true,
+    "final_model_tensors_match": true
+  },
+  "scope": "Small candidate-boundary checks on one machine; excludes wall time and file paths. No test-set model evaluation."
+}

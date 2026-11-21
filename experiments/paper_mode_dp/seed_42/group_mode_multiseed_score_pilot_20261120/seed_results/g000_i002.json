@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.7833333333333333,
+    "validation_loss": 0.7428342425160938,
+    "flops": 3930801786,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i002_seed_42.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.05334431860182,
+        "train_accuracy": 0.5787037037037037
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.8808727979660034,
+        "train_accuracy": 0.6916666666666667
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.9194106004856251,
+        "train_accuracy": 0.6953703703703704
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "validation_accuracy": 0.7833333333333333,
+    "validation_loss": 0.7420554919375314,
+    "flops": 3930801786,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i002_seed_52.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.0984318848009462,
+        "train_accuracy": 0.5768518518518518
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9291055387920804,
+        "train_accuracy": 0.6555555555555556
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.9196563826666938,
+        "train_accuracy": 0.7046296296296296
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "validation_accuracy": 0.775,
+    "validation_loss": 0.713182090388404,
+    "flops": 3930801786,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g000_i002_seed_62.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.0503640174865723,
+        "train_accuracy": 0.5740740740740741
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.933848460956856,
+        "train_accuracy": 0.6611111111111111
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.8885556273990207,
+        "train_accuracy": 0.7055555555555556
+      }
+    ]
+  }
+]

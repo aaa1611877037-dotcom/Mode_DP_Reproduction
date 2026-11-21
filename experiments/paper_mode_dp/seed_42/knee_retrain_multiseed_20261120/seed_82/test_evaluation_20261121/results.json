@@ -1,0 +1,1909 @@
+{
+  "model": "Exploratory grouped-pruned D-DNN after retraining",
+  "retrain_manifest": "experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_82\\manifest.json",
+  "parent": "experiments\\paper_mode_dp\\seed_42\\checkpoints\\final_deepened_parent.pth",
+  "parent_sha256": "91e4716e4f3d248e73fcd507d084c0a85250a854904694f6ada3e646de83f035",
+  "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_82\\checkpoints\\best_final.pth",
+  "checkpoint_sha256": "ca51b701323c230f1facf601838893f38ac99f873547379788cd1079b495fce5",
+  "retraining_seed": 82,
+  "best_epoch": 180,
+  "completed_epochs": 200,
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "validation_samples": 360,
+  "validation_loss": 0.08385117430653836,
+  "validation_accuracy": 0.9888888888888889,
+  "test_samples": 360,
+  "test_loss": 0.051000902677575746,
+  "test_accuracy": 0.9944444444444445,
+  "precision_macro": 0.9946236559139785,
+  "recall_macro": 0.9944444444444445,
+  "f1_macro": 0.9944429008057795,
+  "confusion_matrix": [
+    [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      60,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      60,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      58,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      60,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      60
+    ]
+  ],
+  "parameters": {
+    "total": 1286330,
+    "trainable": 1286330
+  },
+  "input_shape": [
+    1,
+    3,
+    299,
+    299
+  ],
+  "flops": 4057977294,
+  "gflops": 4.057977294,
+  "flops_convention": "Per-image Conv2d and Linear only; two operations per multiply-accumulate; excludes BN, activations, pooling and bias additions.",
+  "flops_by_module": [
+    {
+      "name": "stem.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        3,
+        299,
+        299
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 34020000
+    },
+    {
+      "name": "residual_blocks.0.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        27,
+        150,
+        150
+      ],
+      "flops": 306180000
+    },
+    {
+      "name": "residual_blocks.0.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        27,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 306180000
+    },
+    {
+      "name": "residual_blocks.0.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        29,
+        150,
+        150
+      ],
+      "flops": 328860000
+    },
+    {
+      "name": "residual_blocks.0.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        29,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 328860000
+    },
+    {
+      "name": "residual_blocks.0.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 317520000
+    },
+    {
+      "name": "residual_blocks.0.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 317520000
+    },
+    {
+      "name": "residual_blocks.0.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 317520000
+    },
+    {
+      "name": "residual_blocks.0.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "flops": 317520000
+    },
+    {
+      "name": "residual_blocks.1.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "flops": 10080000
+    },
+    {
+      "name": "residual_blocks.1.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        150,
+        150
+      ],
+      "output_shape": [
+        1,
+        29,
+        75,
+        75
+      ],
+      "flops": 82215000
+    },
+    {
+      "name": "residual_blocks.1.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        29,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "flops": 93960000
+    },
+    {
+      "name": "residual_blocks.1.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        29,
+        75,
+        75
+      ],
+      "flops": 93960000
+    },
+    {
+      "name": "residual_blocks.1.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        29,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "flops": 93960000
+    },
+    {
+      "name": "residual_blocks.1.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        31,
+        75,
+        75
+      ],
+      "flops": 100440000
+    },
+    {
+      "name": "residual_blocks.1.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        31,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "flops": 100440000
+    },
+    {
+      "name": "residual_blocks.1.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        28,
+        75,
+        75
+      ],
+      "flops": 90720000
+    },
+    {
+      "name": "residual_blocks.1.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "flops": 90720000
+    },
+    {
+      "name": "residual_blocks.2.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "flops": 2957312
+    },
+    {
+      "name": "residual_blocks.2.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        75,
+        75
+      ],
+      "output_shape": [
+        1,
+        30,
+        38,
+        38
+      ],
+      "flops": 24952320
+    },
+    {
+      "name": "residual_blocks.2.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        30,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "flops": 24952320
+    },
+    {
+      "name": "residual_blocks.2.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        27,
+        38,
+        38
+      ],
+      "flops": 22457088
+    },
+    {
+      "name": "residual_blocks.2.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        27,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "flops": 22457088
+    },
+    {
+      "name": "residual_blocks.2.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        27,
+        38,
+        38
+      ],
+      "flops": 22457088
+    },
+    {
+      "name": "residual_blocks.2.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        27,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "flops": 22457088
+    },
+    {
+      "name": "residual_blocks.2.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        30,
+        38,
+        38
+      ],
+      "flops": 24952320
+    },
+    {
+      "name": "residual_blocks.2.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        30,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "flops": 24952320
+    },
+    {
+      "name": "residual_blocks.3.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "flops": 646912
+    },
+    {
+      "name": "residual_blocks.3.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        32,
+        38,
+        38
+      ],
+      "output_shape": [
+        1,
+        29,
+        19,
+        19
+      ],
+      "flops": 6030144
+    },
+    {
+      "name": "residual_blocks.3.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        29,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "flops": 5276376
+    },
+    {
+      "name": "residual_blocks.3.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "flops": 5094432
+    },
+    {
+      "name": "residual_blocks.3.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "flops": 5094432
+    },
+    {
+      "name": "residual_blocks.3.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        30,
+        19,
+        19
+      ],
+      "flops": 5458320
+    },
+    {
+      "name": "residual_blocks.3.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        30,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "flops": 5458320
+    },
+    {
+      "name": "residual_blocks.3.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        30,
+        19,
+        19
+      ],
+      "flops": 5458320
+    },
+    {
+      "name": "residual_blocks.3.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        30,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "flops": 5458320
+    },
+    {
+      "name": "residual_blocks.4.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 849072
+    },
+    {
+      "name": "residual_blocks.4.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        28,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        44,
+        19,
+        19
+      ],
+      "flops": 8005536
+    },
+    {
+      "name": "residual_blocks.4.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        44,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 12008304
+    },
+    {
+      "name": "residual_blocks.4.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 11735388
+    },
+    {
+      "name": "residual_blocks.4.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11735388
+    },
+    {
+      "name": "residual_blocks.4.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11462472
+    },
+    {
+      "name": "residual_blocks.4.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11462472
+    },
+    {
+      "name": "residual_blocks.4.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "flops": 11189556
+    },
+    {
+      "name": "residual_blocks.4.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11189556
+    },
+    {
+      "name": "residual_blocks.4.layers.4.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11462472
+    },
+    {
+      "name": "residual_blocks.4.layers.4.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11462472
+    },
+    {
+      "name": "residual_blocks.4.layers.5.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "flops": 11189556
+    },
+    {
+      "name": "residual_blocks.4.layers.5.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11189556
+    },
+    {
+      "name": "residual_blocks.5.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 1303932
+    },
+    {
+      "name": "residual_blocks.5.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "flops": 11189556
+    },
+    {
+      "name": "residual_blocks.5.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 11455974
+    },
+    {
+      "name": "residual_blocks.5.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        47,
+        19,
+        19
+      ],
+      "flops": 13132458
+    },
+    {
+      "name": "residual_blocks.5.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        47,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 13132458
+    },
+    {
+      "name": "residual_blocks.5.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        44,
+        19,
+        19
+      ],
+      "flops": 12294216
+    },
+    {
+      "name": "residual_blocks.5.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        44,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 12294216
+    },
+    {
+      "name": "residual_blocks.5.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11735388
+    },
+    {
+      "name": "residual_blocks.5.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 11735388
+    },
+    {
+      "name": "residual_blocks.5.layers.4.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "flops": 11735388
+    },
+    {
+      "name": "residual_blocks.5.layers.4.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        42,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 11735388
+    },
+    {
+      "name": "residual_blocks.5.layers.5.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 12014802
+    },
+    {
+      "name": "residual_blocks.5.layers.5.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 12014802
+    },
+    {
+      "name": "residual_blocks.5.layers.6.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        36,
+        19,
+        19
+      ],
+      "flops": 10058904
+    },
+    {
+      "name": "residual_blocks.5.layers.6.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        36,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 10058904
+    },
+    {
+      "name": "residual_blocks.5.layers.7.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        40,
+        19,
+        19
+      ],
+      "flops": 11176560
+    },
+    {
+      "name": "residual_blocks.5.layers.7.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        40,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 11176560
+    },
+    {
+      "name": "residual_blocks.5.layers.8.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 12014802
+    },
+    {
+      "name": "residual_blocks.5.layers.8.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 12014802
+    },
+    {
+      "name": "residual_blocks.5.layers.9.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        44,
+        19,
+        19
+      ],
+      "flops": 12294216
+    },
+    {
+      "name": "residual_blocks.5.layers.9.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        44,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 12294216
+    },
+    {
+      "name": "residual_blocks.5.layers.10.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "flops": 11455974
+    },
+    {
+      "name": "residual_blocks.5.layers.10.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        41,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "flops": 11455974
+    },
+    {
+      "name": "residual_blocks.6.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 473000
+    },
+    {
+      "name": "residual_blocks.6.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        43,
+        19,
+        19
+      ],
+      "output_shape": [
+        1,
+        54,
+        10,
+        10
+      ],
+      "flops": 4179600
+    },
+    {
+      "name": "residual_blocks.6.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        54,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5346000
+    },
+    {
+      "name": "residual_blocks.6.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        53,
+        10,
+        10
+      ],
+      "flops": 5247000
+    },
+    {
+      "name": "residual_blocks.6.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        53,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5247000
+    },
+    {
+      "name": "residual_blocks.6.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        54,
+        10,
+        10
+      ],
+      "flops": 5346000
+    },
+    {
+      "name": "residual_blocks.6.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        54,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5346000
+    },
+    {
+      "name": "residual_blocks.6.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5445000
+    },
+    {
+      "name": "residual_blocks.6.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5445000
+    },
+    {
+      "name": "residual_blocks.6.layers.4.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        52,
+        10,
+        10
+      ],
+      "flops": 5148000
+    },
+    {
+      "name": "residual_blocks.6.layers.4.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        52,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5148000
+    },
+    {
+      "name": "residual_blocks.6.layers.5.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        51,
+        10,
+        10
+      ],
+      "flops": 5049000
+    },
+    {
+      "name": "residual_blocks.6.layers.5.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        51,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5049000
+    },
+    {
+      "name": "residual_blocks.6.layers.6.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5445000
+    },
+    {
+      "name": "residual_blocks.6.layers.6.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5445000
+    },
+    {
+      "name": "residual_blocks.6.layers.7.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        51,
+        10,
+        10
+      ],
+      "flops": 5049000
+    },
+    {
+      "name": "residual_blocks.6.layers.7.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        51,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5049000
+    },
+    {
+      "name": "residual_blocks.6.layers.8.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        52,
+        10,
+        10
+      ],
+      "flops": 5148000
+    },
+    {
+      "name": "residual_blocks.6.layers.8.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        52,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "flops": 5148000
+    },
+    {
+      "name": "residual_blocks.7.layers.0.shortcut.0",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 88000
+    },
+    {
+      "name": "residual_blocks.7.layers.0.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        55,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 792000
+    },
+    {
+      "name": "residual_blocks.7.layers.0.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 115200
+    },
+    {
+      "name": "residual_blocks.7.layers.1.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 115200
+    },
+    {
+      "name": "residual_blocks.7.layers.1.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 115200
+    },
+    {
+      "name": "residual_blocks.7.layers.2.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 115200
+    },
+    {
+      "name": "residual_blocks.7.layers.2.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 115200
+    },
+    {
+      "name": "residual_blocks.7.layers.3.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.3.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.4.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.4.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.5.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.5.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.6.conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "residual_blocks.7.layers.6.conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        7,
+        10,
+        10
+      ],
+      "output_shape": [
+        1,
+        8,
+        10,
+        10
+      ],
+      "flops": 100800
+    },
+    {
+      "name": "classifier",
+      "type": "Linear",
+      "input_shape": [
+        1,
+        8
+      ],
+      "output_shape": [
+        1,
+        6
+      ],
+      "flops": 96
+    }
+  ],
+  "interpretation": "One validation-selected retraining seed, on a test split previously used for baseline reporting; small-search exploratory model, not a full-paper reproduction."
+}

@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "pid": 20528,
+  "config": {
+    "reference_manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_seed_72_20261120\\manifest.json",
+    "reference_seed": 72,
+    "additional_seeds": [
+      82,
+      92
+    ],
+    "epochs": 200,
+    "learning_rate": 0.0001,
+    "source_checkpoint_sha256": "db2902ab9a6e888dd1549bfa4f0d433803bec8a68eead9cadd188f01f6a9f79a",
+    "scope": "same fixed genome, initialization and data split; distinct retraining seeds; validation only"
+  },
+  "runs": [
+    {
+      "seed": 72,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_seed_72_20261120\\manifest.json",
+      "best": {
+        "epoch": 183,
+        "validation_accuracy": 0.9888888888888889,
+        "validation_loss": 0.0987889230872194
+      }
+    },
+    {
+      "seed": 82,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_82\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_82.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_82.stderr.log",
+      "best": {
+        "epoch": 180,
+        "validation_accuracy": 0.9888888888888889,
+        "validation_loss": 0.08385117430653836
+      }
+    },
+    {
+      "seed": 92,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_92\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_92.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\seed_42\\knee_retrain_multiseed_20261120\\seed_92.stderr.log",
+      "best": {
+        "epoch": 191,
+        "validation_accuracy": 0.9916666666666667,
+        "validation_loss": 0.09242039701590936
+      }
+    }
+  ]
+}

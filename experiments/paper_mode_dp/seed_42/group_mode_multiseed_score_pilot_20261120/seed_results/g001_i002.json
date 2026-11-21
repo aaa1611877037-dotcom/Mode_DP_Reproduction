@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.7777777777777778,
+    "validation_loss": 0.7437863258851899,
+    "flops": 3899310072,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g001_i002_seed_42.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.0558068142996895,
+        "train_accuracy": 0.5731481481481482
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.8816812303331163,
+        "train_accuracy": 0.6935185185185185
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.9132826460732354,
+        "train_accuracy": 0.7083333333333334
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "validation_accuracy": 0.725,
+    "validation_loss": 0.8186759874224663,
+    "flops": 3899310072,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g001_i002_seed_52.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.0966578863285206,
+        "train_accuracy": 0.5731481481481482
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9187522724822715,
+        "train_accuracy": 0.6620370370370371
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.8938255177603828,
+        "train_accuracy": 0.7064814814814815
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "validation_accuracy": 0.7833333333333333,
+    "validation_loss": 0.7517474509775639,
+    "flops": 3899310072,
+    "checkpoint": "experiments\\paper_mode_dp\\seed_42\\group_mode_multiseed_score_pilot_20261120\\checkpoints\\g001_i002_seed_62.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.041146112371374,
+        "train_accuracy": 0.5879629629629629
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9302953945265876,
+        "train_accuracy": 0.6657407407407407
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.878296900678564,
+        "train_accuracy": 0.7037037037037037
+      }
+    ]
+  }
+]

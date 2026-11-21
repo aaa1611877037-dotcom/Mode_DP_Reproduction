@@ -1,0 +1,133 @@
+{
+  "round_index": 1,
+  "base_seed": 42,
+  "parent_validation_accuracy": 0.4111111111111111,
+  "parent_validation_loss": 1.448922824859619,
+  "candidates": [
+    {
+      "candidate_index": 1,
+      "seed": 1043,
+      "block_spec": {
+        "num_layers": 9,
+        "out_channels": 28,
+        "downsample": true
+      },
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\resume_check_deep_paused\\candidates\\round_01_candidate_01.pth",
+      "checkpoint_sha256": "d281622ae5a8f8b71fbf5c1cfcc65e912f8817482d150625d9e4ed93c617abda",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 28,
+            "num_layers": 9,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 1,
+        "best_validation_accuracy": 0.31666666666666665,
+        "best_validation_loss": 1.5735200140211316,
+        "epochs_completed": 1,
+        "stopped_early": false,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.8623194270663792,
+            "train_accuracy": 0.2064814814814815,
+            "validation_loss": 1.5735200140211316,
+            "validation_accuracy": 0.31666666666666665
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 2,
+      "seed": 1044,
+      "block_spec": {
+        "num_layers": 7,
+        "out_channels": 30,
+        "downsample": true
+      },
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\resume_check_deep_paused\\candidates\\round_01_candidate_02.pth",
+      "checkpoint_sha256": "39a5de04e95242c05ae1dbaadb63e52a6bacf2db2f7ca3e23c0700ee7111e291",
+      "architecture": {
+        "num_classes": 6,
+        "stem_channels": 32,
+        "block_specs": [
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": false
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 32,
+            "num_layers": 4,
+            "downsample": true
+          },
+          {
+            "out_channels": 30,
+            "num_layers": 7,
+            "downsample": true
+          }
+        ],
+        "initial_block_count": 4,
+        "initial_topology_assumption": "four residual blocks; 32 filters; four residual layers each; downsampling flags False, True, True, True"
+      },
+      "training": {
+        "best_epoch": 1,
+        "best_validation_accuracy": 0.39444444444444443,
+        "best_validation_loss": 1.7446207470364041,
+        "epochs_completed": 1,
+        "stopped_early": false,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 1.7796805999897145,
+            "train_accuracy": 0.26851851851851855,
+            "validation_loss": 1.7446207470364041,
+            "validation_accuracy": 0.39444444444444443
+          }
+        ]
+      }
+    }
+  ],
+  "best_candidate": 2,
+  "selected": "original_parent",
+  "improved": false,
+  "consecutive_non_improvements": 1,
+  "parent_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\resume_check_deep_paused\\checkpoints\\parent_after_round_01.pth"
+}

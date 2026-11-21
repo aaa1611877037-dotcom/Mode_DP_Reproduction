@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "pid": 11692,
+  "config": {
+    "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/provenance_smoke/checkpoints/final_deepened_parent.pth",
+    "parent_sha256": "b6813bdeb4564c7c93f12f34df1d373787ef1691e6decb8314e5ffefda25930c",
+    "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_provenance_smoke",
+    "selected_knee": "g000_i000",
+    "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_provenance_smoke\\checkpoints\\g000_i000.pth",
+    "source_checkpoint_sha256": "673cae96a363b7ec9522cae0cd52f2dc109ccdba28baefdb4346c4ee497e786c",
+    "source_representative_seed": 42,
+    "source_selection_score": 0.6888888888888889,
+    "retrain_seed": 72,
+    "epochs": 1,
+    "learning_rate": 0.0001,
+    "dataset_provenance": {
+      "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+      "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+      "counts": {
+        "train": 1080,
+        "val": 360,
+        "test": 360
+      },
+      "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+    },
+    "optimizer": "SGD without momentum or weight decay",
+    "batchnorm": "update running statistics",
+    "data": "train and validation only; test not loaded",
+    "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+    "scope": "exploratory small-search knee, not full paper MODE-DP",
+    "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only"
+  },
+  "completed_epochs": 1,
+  "initial_validation": {
+    "loss": 1.1245682981279161,
+    "accuracy": 0.6888888888888889
+  },
+  "best": {
+    "epoch": 1,
+    "validation_accuracy": 0.7083333333333334,
+    "validation_loss": 1.0726744347148471
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1973580651813083,
+      "train_accuracy": 0.6407407407407407,
+      "validation_loss": 1.0726744347148471,
+      "validation_accuracy": 0.7083333333333334
+    }
+  ],
+  "resume_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\retrain_provenance_smoke\\checkpoints\\latest.pth",
+  "best_final_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\retrain_provenance_smoke\\checkpoints\\best_final.pth"
+}

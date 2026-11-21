@@ -26,7 +26,7 @@ CHECKPOINT_PATH = (
 RESULT_DIR = ROOT_DIR / "experiments/deepening/results"
 
 
-def get_eval_loader(split):
+def get_eval_loader(split, data_dir=None):
     """Load a deterministic evaluation split using the project image pipeline."""
     transform = transforms.Compose([
         transforms.Resize(
@@ -36,7 +36,7 @@ def get_eval_loader(split):
         transforms.Grayscale(num_output_channels=3),
         transforms.ToTensor(),
     ])
-    dataset = datasets.ImageFolder(DATA_DIR / split, transform=transform)
+    dataset = datasets.ImageFolder((Path(data_dir) if data_dir is not None else DATA_DIR) / split, transform=transform)
     loader = DataLoader(
         dataset,
         batch_size=BATCH_SIZE,

@@ -1,0 +1,16 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.6333333333333333,
+    "validation_loss": 1.15152981016371,
+    "flops": 4276542308,
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_provenance_smoke\\checkpoints\\g001_i000.pth",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.3765247645201506,
+        "train_accuracy": 0.4675925925925926
+      }
+    ]
+  }
+]

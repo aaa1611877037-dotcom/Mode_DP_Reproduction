@@ -13,7 +13,9 @@ from pathlib import Path
 import torch
 import torch.nn as nn
 
-from models.paper_mode_dp import save_mode_dp_checkpoint
+from models.paper_mode_dp import load_mode_dp_checkpoint, save_mode_dp_checkpoint
+from algorithms.group_genome import checkpoint_sha256
+from utils.atomic_io import atomic_write
 from utils.train_utils import DEVICE, evaluate, get_dataloaders, set_seed, train_one_epoch
 
 
@@ -125,6 +127,11 @@ def run_automatic_deepening(
     patience=5,
     max_epochs=200,
     device=DEVICE,
+    data_dir=None,
+    dataset_provenance=None,
+    resume=False,
+    max_candidates_this_run=None,
+    initial_checkpoint=None,
 ):
     """Run the automatic-deepening stage and return the selected parent model.
 
@@ -143,13 +150,54 @@ def run_automatic_deepening(
     for directory in (candidate_dir, checkpoint_dir, result_dir):
         directory.mkdir(parents=True, exist_ok=True)
 
-    _, validation_loader = get_dataloaders(seed=base_seed)
+    if max_candidates_this_run is not None and max_candidates_this_run < 1:
+        raise ValueError("max_candidates_this_run must be positive")
+    initial_checkpoint = Path(initial_checkpoint or checkpoint_dir / "initial_parent.pth")
+    state_path = output_dir / "deepening_state.json"
+    config = {"base_seed": base_seed, "candidates_per_round": candidates_per_round,
+              "max_rounds": max_rounds, "learning_rate": learning_rate, "patience": patience,
+              "max_epochs": max_epochs, "dataset_provenance": dataset_provenance,
+              "initial_checkpoint": str(initial_checkpoint), "initial_sha256": checkpoint_sha256(initial_checkpoint),
+              "torch": str(torch.__version__), "device": str(device),
+              "gpu": torch.cuda.get_device_name(device) if device.type == "cuda" else None}
+    _, validation_loader = get_dataloaders(seed=base_seed, data_dir=data_dir)
     criterion = nn.CrossEntropyLoss()
     consecutive_non_improvements = 0
     round_results = []
+    candidates = []
+    round_index = 1
+    current_parent_path = initial_checkpoint
+    current_parent_hash = config["initial_sha256"]
+
+    def persist(status="running"):
+        state = {"version": 1, "status": status, "config": config, "round_index": round_index,
+                 "consecutive_non_improvements": consecutive_non_improvements, "rounds": round_results,
+                 "candidates": candidates, "parent_checkpoint": str(current_parent_path),
+                 "parent_sha256": current_parent_hash}
+        atomic_write(state_path, lambda p: p.write_text(json.dumps(state, indent=2), encoding="utf-8"))
+
+    if resume:
+        state = json.loads(state_path.read_text(encoding="utf-8"))
+        if state["version"] != 1 or state["config"] != config:
+            raise ValueError("Deepening configuration, source, dataset or runtime differs from saved state")
+        round_index, candidates = state["round_index"], state["candidates"]
+        round_results = state["rounds"]
+        consecutive_non_improvements = state["consecutive_non_improvements"]
+        current_parent_path, current_parent_hash = Path(state["parent_checkpoint"]), state["parent_sha256"]
+        if checkpoint_sha256(current_parent_path) != current_parent_hash:
+            raise ValueError("Deepening parent checkpoint changed")
+        for candidate in candidates:
+            if checkpoint_sha256(candidate["checkpoint"]) != candidate["checkpoint_sha256"]:
+                raise ValueError("Deepening candidate checkpoint changed")
+        parent_model, _ = load_mode_dp_checkpoint(current_parent_path, device=device)
+    else:
+        if state_path.exists():
+            raise FileExistsError("Deepening state already exists; use --resume or a new output directory")
+        persist()
+    completed_this_run = 0
     parent_model = parent_model.to(device)
 
-    for round_index in range(1, max_rounds + 1):
+    while round_index <= max_rounds and consecutive_non_improvements < 2:
         parent_loss, parent_accuracy = evaluate(
             parent_model, validation_loader, criterion, device
         )
@@ -160,15 +208,12 @@ def run_automatic_deepening(
             flush=True,
         )
 
-        candidates = []
-        best_model = None
-        best_result = None
-        for candidate_index in range(1, candidates_per_round + 1):
+        for candidate_index in range(len(candidates) + 1, candidates_per_round + 1):
             candidate_seed = base_seed + round_index * 1_000 + candidate_index
             rng = random.Random(candidate_seed)
             spec = make_random_block_spec(rng)
             set_seed(candidate_seed)
-            train_loader, candidate_val_loader = get_dataloaders(seed=candidate_seed)
+            train_loader, candidate_val_loader = get_dataloaders(seed=candidate_seed, data_dir=data_dir)
             candidate_model = parent_model.cpu().with_added_block(spec)
 
             print(
@@ -188,34 +233,29 @@ def run_automatic_deepening(
             checkpoint_path = candidate_dir / (
                 f"round_{round_index:02d}_candidate_{candidate_index:02d}.pth"
             )
-            save_mode_dp_checkpoint(
-                candidate_model.cpu(),
-                checkpoint_path,
-                extra={"round_index": round_index, "candidate_index": candidate_index, "seed": candidate_seed, "block_spec": spec, "training": training},
-            )
+            extra = {"round_index": round_index, "candidate_index": candidate_index, "seed": candidate_seed, "block_spec": spec, "training": training, "dataset_provenance": dataset_provenance}
+            atomic_write(checkpoint_path, lambda p: save_mode_dp_checkpoint(candidate_model.cpu(), p, extra=extra))
             result = {
                 "candidate_index": candidate_index,
                 "seed": candidate_seed,
                 "block_spec": spec,
                 "checkpoint": str(checkpoint_path),
+                "checkpoint_sha256": checkpoint_sha256(checkpoint_path),
                 "architecture": candidate_model.architecture_config(),
                 "training": training,
             }
             candidates.append(result)
-            if (
-                best_result is None
-                or training["best_validation_accuracy"] > best_result["training"]["best_validation_accuracy"]
-                or (
-                    training["best_validation_accuracy"] == best_result["training"]["best_validation_accuracy"]
-                    and training["best_validation_loss"] < best_result["training"]["best_validation_loss"]
-                )
-            ):
-                best_model = candidate_model.cpu()
-                best_result = result
-
             del candidate_model
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
+            completed_this_run += 1
+            persist()
+            if max_candidates_this_run is not None and completed_this_run >= max_candidates_this_run:
+                persist("paused")
+                print("Paused at a completed deepening-candidate boundary.", flush=True)
+                return None, None
+
+        best_result = max(candidates, key=lambda c: (c["training"]["best_validation_accuracy"], -c["training"]["best_validation_loss"]))
 
         improved = (
             best_result["training"]["best_validation_accuracy"] > parent_accuracy
@@ -225,7 +265,7 @@ def run_automatic_deepening(
             )
         )
         if improved:
-            parent_model = best_model.to(device)
+            parent_model, _ = load_mode_dp_checkpoint(best_result["checkpoint"], device=device)
             consecutive_non_improvements = 0
             selected = f"candidate_{best_result['candidate_index']:02d}"
         else:
@@ -233,11 +273,8 @@ def run_automatic_deepening(
             selected = "original_parent"
 
         parent_checkpoint = checkpoint_dir / f"parent_after_round_{round_index:02d}.pth"
-        save_mode_dp_checkpoint(
-            parent_model.cpu(),
-            parent_checkpoint,
-            extra={"round_index": round_index, "selected": selected, "improved": improved},
-        )
+        parent_extra = {"round_index": round_index, "selected": selected, "improved": improved, "dataset_provenance": dataset_provenance}
+        atomic_write(parent_checkpoint, lambda p: save_mode_dp_checkpoint(parent_model.cpu(), p, extra=parent_extra))
         parent_model = parent_model.to(device)
         round_result = {
             "round_index": round_index,
@@ -253,13 +290,15 @@ def run_automatic_deepening(
         }
         save_json(result_dir / f"round_{round_index:02d}.json", round_result)
         round_results.append(round_result)
-
-        if consecutive_non_improvements >= 2:
-            print("Stopping: two consecutive deepening rounds did not improve validation performance.")
-            break
+        current_parent_path = parent_checkpoint
+        current_parent_hash = checkpoint_sha256(parent_checkpoint)
+        round_index += 1
+        candidates = []
+        persist()
 
     summary = {
         "base_seed": base_seed,
+        "dataset_provenance": dataset_provenance,
         "paper_parameters": {
             "candidates_per_round": candidates_per_round,
             "layers_per_random_block": [4, 12],
@@ -272,4 +311,5 @@ def run_automatic_deepening(
         "final_architecture": parent_model.architecture_config(),
     }
     save_json(result_dir / "deepening_summary.json", summary)
+    persist("complete")
     return parent_model, summary
