@@ -1,0 +1,147 @@
+{
+  "status": "complete",
+  "results_sha256": "7faad8d0ba350ecada1c1d1a77c600eaa201e8bcc356f0d3ae316199766964f2",
+  "reloads": [
+    {
+      "candidate": "g002_i002",
+      "seed": 42,
+      "correct": 226,
+      "samples": 360,
+      "validation_accuracy": 0.6277777777777778,
+      "validation_loss": 0.9984822856055365,
+      "flops": 3480127230,
+      "parameters": 741702,
+      "checkpoint_sha256": "e65b44f9d2f764611c9c7e513dcc5b6e86605239e7342a1a825dfafcedb2d303"
+    },
+    {
+      "candidate": "g003_i001",
+      "seed": 42,
+      "correct": 184,
+      "samples": 360,
+      "validation_accuracy": 0.5111111111111111,
+      "validation_loss": 1.2710806952582465,
+      "flops": 3443643430,
+      "parameters": 734896,
+      "checkpoint_sha256": "e59f28d3e26eca3ef1e09e1e6017d1f8a1711afe77dc05df486b18d5fd77b985"
+    },
+    {
+      "candidate": "g002_i003",
+      "seed": 42,
+      "correct": 262,
+      "samples": 360,
+      "validation_accuracy": 0.7277777777777777,
+      "validation_loss": 0.7799229853683047,
+      "flops": 3556010124,
+      "parameters": 742164,
+      "checkpoint_sha256": "a0cd451b805960306995eb3335965619afef458605d3302ca63b352cb48061d3"
+    },
+    {
+      "candidate": "g003_i004",
+      "seed": 42,
+      "correct": 161,
+      "samples": 360,
+      "validation_accuracy": 0.44722222222222224,
+      "validation_loss": 1.398316620455848,
+      "flops": 3441966378,
+      "parameters": 721194,
+      "checkpoint_sha256": "34120377b94c12b5639109b1f02fd6dc8065518fdbf7711603d948f1949bdba9"
+    },
+    {
+      "candidate": "g002_i002",
+      "seed": 52,
+      "correct": 175,
+      "samples": 360,
+      "validation_accuracy": 0.4861111111111111,
+      "validation_loss": 1.4611664440896777,
+      "flops": 3480127230,
+      "parameters": 741702,
+      "checkpoint_sha256": "266ba5064f426b96f4457db5879e08c64d8dad602496a274da85ae31217f6463"
+    },
+    {
+      "candidate": "g002_i002",
+      "seed": 62,
+      "correct": 123,
+      "samples": 360,
+      "validation_accuracy": 0.3416666666666667,
+      "validation_loss": 1.7752645095189412,
+      "flops": 3480127230,
+      "parameters": 741702,
+      "checkpoint_sha256": "578c082518707df660b65aa2bd1e8f48e87ba2441d27d613a1d839693aceffd5"
+    },
+    {
+      "candidate": "g003_i001",
+      "seed": 52,
+      "correct": 186,
+      "samples": 360,
+      "validation_accuracy": 0.5166666666666667,
+      "validation_loss": 1.1293265740076701,
+      "flops": 3443643430,
+      "parameters": 734896,
+      "checkpoint_sha256": "8dc560607e7b5133899939b33a50694ce418ee7ae4429be219c9492f4083d66d"
+    },
+    {
+      "candidate": "g003_i001",
+      "seed": 62,
+      "correct": 173,
+      "samples": 360,
+      "validation_accuracy": 0.48055555555555557,
+      "validation_loss": 1.307419267627928,
+      "flops": 3443643430,
+      "parameters": 734896,
+      "checkpoint_sha256": "e67267b37633f8537919d44b57d2451396ce720c7cbe161e24e8919fabdb5953"
+    },
+    {
+      "candidate": "g002_i003",
+      "seed": 52,
+      "correct": 218,
+      "samples": 360,
+      "validation_accuracy": 0.6055555555555555,
+      "validation_loss": 0.9415859553549025,
+      "flops": 3556010124,
+      "parameters": 742164,
+      "checkpoint_sha256": "a4809c4372ef8849724194f3f0d6cd84c3cfc0d82606826ca842593a3279e30e"
+    },
+    {
+      "candidate": "g002_i003",
+      "seed": 62,
+      "correct": 117,
+      "samples": 360,
+      "validation_accuracy": 0.325,
+      "validation_loss": 2.5437809222274357,
+      "flops": 3556010124,
+      "parameters": 742164,
+      "checkpoint_sha256": "0d95b5949d0b0e197e7740e3c528c435e07bce08113a39d19a7df9a109ed2519"
+    },
+    {
+      "candidate": "g003_i004",
+      "seed": 52,
+      "correct": 167,
+      "samples": 360,
+      "validation_accuracy": 0.4638888888888889,
+      "validation_loss": 1.4612191756566366,
+      "flops": 3441966378,
+      "parameters": 721194,
+      "checkpoint_sha256": "525172c89e13657bfb0b0cf4d84f5215b4cc810201b7429a88bcba751af95f15"
+    },
+    {
+      "candidate": "g003_i004",
+      "seed": 62,
+      "correct": 128,
+      "samples": 360,
+      "validation_accuracy": 0.35555555555555557,
+      "validation_loss": 1.6806835651397705,
+      "flops": 3441966378,
+      "parameters": 721194,
+      "checkpoint_sha256": "88deeeec04597dde1cf4e2173abec5c778fa9f4d3d033649dba4dd66ad1c93cf"
+    }
+  ],
+  "rankings_fronts_and_knees_independently_verified": true,
+  "targeted_repeat": {
+    "candidate": "g002_i003",
+    "seed": 62,
+    "validation_accuracy": 0.325,
+    "validation_loss": 2.5437809222274357,
+    "training_history_matches": true,
+    "all_checkpoint_tensors_match": true
+  }
+}

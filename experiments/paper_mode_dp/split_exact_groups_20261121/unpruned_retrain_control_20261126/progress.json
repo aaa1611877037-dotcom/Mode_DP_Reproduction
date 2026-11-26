@@ -1,0 +1,85 @@
+{
+  "status": "complete",
+  "pid": 1172,
+  "runs": [
+    {
+      "seed": 72,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_72\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_72.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_72.stderr.log",
+      "best": {
+        "epoch": 166,
+        "validation_accuracy": 0.9944444444444445,
+        "validation_loss": 0.02998807531160613
+      },
+      "checkpoint_sha256": "df6f13ffd5d611237688a9dafcb01328dab3628572b34f3443fe79005f5b0dcf"
+    },
+    {
+      "seed": 82,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_82\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_82.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_82.stderr.log",
+      "best": {
+        "epoch": 199,
+        "validation_accuracy": 0.9944444444444445,
+        "validation_loss": 0.03021322547768553
+      },
+      "checkpoint_sha256": "37a71427500c0cdbb30633e3e6f6ebf5ec4fe437978990786eb34f1cc32167a4"
+    },
+    {
+      "seed": 92,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_92\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_92.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_92.stderr.log",
+      "best": {
+        "epoch": 138,
+        "validation_accuracy": 0.9944444444444445,
+        "validation_loss": 0.02942306067691081
+      },
+      "checkpoint_sha256": "9201044549e51605371ba309a76f159779106ba2a2fa2d0aebcb1e28a7da35e2"
+    }
+  ],
+  "config": {
+    "reference_progress": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\progress.json",
+    "reference_checkpoints": [
+      "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_seed72_20261123\\checkpoints\\best_final.pth",
+      "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82\\checkpoints\\best_final.pth",
+      "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92\\checkpoints\\best_final.pth"
+    ],
+    "matched_knee": "g002_i002",
+    "source_candidate": "g000_i000",
+    "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g000_i000_seed_42.pth",
+    "source_checkpoint_sha256": "bbda2250d7f7e337b7d3a2bffe3d9ab8200a5c88658a80c6face4737d05e435a",
+    "warmup_epochs": 3,
+    "warmup_learning_rate": 0.0001,
+    "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+    "epochs": 200,
+    "learning_rate": 0.0001,
+    "dataset_provenance": {
+      "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+      "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+      "counts": {
+        "train": 1080,
+        "val": 360,
+        "test": 360
+      },
+      "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+    },
+    "optimizer": "SGD without momentum or weight decay",
+    "batchnorm": "update running statistics",
+    "data": "train and validation only; test not loaded",
+    "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+    "source_representative_seed": 42
+  }
+}

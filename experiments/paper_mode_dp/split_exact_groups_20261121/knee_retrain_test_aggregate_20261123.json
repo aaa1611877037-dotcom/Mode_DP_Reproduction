@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "protocol": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_test_protocol_20261123.json",
+  "results": [
+    {
+      "seed": 72,
+      "result_path": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_seed72_20261123\\test_evaluation_20261123\\results.json",
+      "checkpoint_sha256": "c890cc0038d07842301bfc95af15cfd29cd396a1b7b868a6bbfa0bd4de74ecd4",
+      "test_accuracy": 0.9944444444444445,
+      "test_samples": 360,
+      "macro_f1": 0.9944429008057795
+    },
+    {
+      "seed": 82,
+      "result_path": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82\\test_evaluation_20261123\\results.json",
+      "checkpoint_sha256": "bd637cf973b7eb335d7334fe38d3ae607d63d82be0410def8905fc55ffed5c70",
+      "test_accuracy": 0.9861111111111112,
+      "test_samples": 360,
+      "macro_f1": 0.9861109181964798
+    },
+    {
+      "seed": 92,
+      "result_path": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92\\test_evaluation_20261123\\results.json",
+      "checkpoint_sha256": "3965dbd9f0c3de02b3a1d2ac82a88285a0e07762f9e370f13cf750ba828a7d36",
+      "test_accuracy": 0.9888888888888889,
+      "test_samples": 360,
+      "macro_f1": 0.9888888888888889
+    }
+  ],
+  "test_accuracy_mean": 0.9898148148148148,
+  "test_accuracy_sample_std": 0.0042431256434776144,
+  "macro_f1_mean": 0.9898142359637161,
+  "macro_f1_sample_std": 0.00424236773006377,
+  "parameters": 776174,
+  "flops": 3796266576,
+  "limitations": "Three retraining seeds share one architecture, initialization and split; reused dataset is not a new external blind test; not a full paper-scale reproduction."
+}

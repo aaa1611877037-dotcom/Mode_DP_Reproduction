@@ -1,0 +1,334 @@
+{
+  "control_progress": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\progress.json",
+  "pruned_progress": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\progress.json",
+  "dataset_provenance": {
+    "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+    "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+    "counts": {
+      "train": 1080,
+      "val": 360,
+      "test": 360
+    },
+    "classes": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled-in_scale",
+      "scratches"
+    ],
+    "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+  },
+  "pairs": [
+    {
+      "seed": 72,
+      "unpruned": {
+        "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_72\\manifest.json",
+        "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_72\\checkpoints\\best_final.pth",
+        "checkpoint_sha256": "df6f13ffd5d611237688a9dafcb01328dab3628572b34f3443fe79005f5b0dcf",
+        "best": {
+          "epoch": 166,
+          "validation_accuracy": 0.9944444444444445,
+          "validation_loss": 0.02998807531160613
+        },
+        "config": {
+          "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/formal_seed_42/checkpoints/final_deepened_parent.pth",
+          "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+          "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123",
+          "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g000_i000_seed_42.pth",
+          "source_checkpoint_sha256": "bbda2250d7f7e337b7d3a2bffe3d9ab8200a5c88658a80c6face4737d05e435a",
+          "source_representative_seed": 42,
+          "retrain_seed": 72,
+          "epochs": 200,
+          "learning_rate": 0.0001,
+          "dataset_provenance": {
+            "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+            "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+            "counts": {
+              "train": 1080,
+              "val": 360,
+              "test": 360
+            },
+            "classes": [
+              "crazing",
+              "inclusion",
+              "patches",
+              "pitted_surface",
+              "rolled-in_scale",
+              "scratches"
+            ],
+            "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+          },
+          "optimizer": "SGD without momentum or weight decay",
+          "batchnorm": "update running statistics",
+          "data": "train and validation only; test not loaded",
+          "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+          "scope": "unpruned matched-budget control",
+          "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only",
+          "source_candidate": "g000_i000",
+          "source_validation_accuracy": 0.9722222222222222,
+          "matched_knee": "g002_i002",
+          "warmup_epochs": 3,
+          "warmup_learning_rate": 0.0001
+        }
+      },
+      "pruned": {
+        "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_seed72_20261123\\manifest.json",
+        "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_seed72_20261123\\checkpoints\\best_final.pth",
+        "checkpoint_sha256": "c890cc0038d07842301bfc95af15cfd29cd396a1b7b868a6bbfa0bd4de74ecd4",
+        "best": {
+          "epoch": 148,
+          "validation_accuracy": 0.9944444444444445,
+          "validation_loss": 0.0342976987361908
+        },
+        "config": {
+          "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/formal_seed_42/checkpoints/final_deepened_parent.pth",
+          "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+          "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123",
+          "selected_knee": "g002_i002",
+          "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g002_i002_seed_42.pth",
+          "source_checkpoint_sha256": "977b38baa5279d7377f3c625b1baf3d12628afc860967f20009c3f27b5a3bbe4",
+          "source_representative_seed": 42,
+          "source_selection_score": 0.9268518518518518,
+          "retrain_seed": 72,
+          "epochs": 200,
+          "learning_rate": 0.0001,
+          "dataset_provenance": {
+            "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+            "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+            "counts": {
+              "train": 1080,
+              "val": 360,
+              "test": 360
+            },
+            "classes": [
+              "crazing",
+              "inclusion",
+              "patches",
+              "pitted_surface",
+              "rolled-in_scale",
+              "scratches"
+            ],
+            "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+          },
+          "optimizer": "SGD without momentum or weight decay",
+          "batchnorm": "update running statistics",
+          "data": "train and validation only; test not loaded",
+          "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+          "scope": "exploratory small-search knee, not full paper MODE-DP",
+          "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only"
+        }
+      }
+    },
+    {
+      "seed": 82,
+      "unpruned": {
+        "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_82\\manifest.json",
+        "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_82\\checkpoints\\best_final.pth",
+        "checkpoint_sha256": "37a71427500c0cdbb30633e3e6f6ebf5ec4fe437978990786eb34f1cc32167a4",
+        "best": {
+          "epoch": 199,
+          "validation_accuracy": 0.9944444444444445,
+          "validation_loss": 0.03021322547768553
+        },
+        "config": {
+          "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/formal_seed_42/checkpoints/final_deepened_parent.pth",
+          "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+          "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123",
+          "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g000_i000_seed_42.pth",
+          "source_checkpoint_sha256": "bbda2250d7f7e337b7d3a2bffe3d9ab8200a5c88658a80c6face4737d05e435a",
+          "source_representative_seed": 42,
+          "retrain_seed": 82,
+          "epochs": 200,
+          "learning_rate": 0.0001,
+          "dataset_provenance": {
+            "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+            "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+            "counts": {
+              "train": 1080,
+              "val": 360,
+              "test": 360
+            },
+            "classes": [
+              "crazing",
+              "inclusion",
+              "patches",
+              "pitted_surface",
+              "rolled-in_scale",
+              "scratches"
+            ],
+            "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+          },
+          "optimizer": "SGD without momentum or weight decay",
+          "batchnorm": "update running statistics",
+          "data": "train and validation only; test not loaded",
+          "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+          "scope": "unpruned matched-budget control",
+          "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only",
+          "source_candidate": "g000_i000",
+          "source_validation_accuracy": 0.9722222222222222,
+          "matched_knee": "g002_i002",
+          "warmup_epochs": 3,
+          "warmup_learning_rate": 0.0001
+        }
+      },
+      "pruned": {
+        "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82\\manifest.json",
+        "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82\\checkpoints\\best_final.pth",
+        "checkpoint_sha256": "bd637cf973b7eb335d7334fe38d3ae607d63d82be0410def8905fc55ffed5c70",
+        "best": {
+          "epoch": 67,
+          "validation_accuracy": 0.9972222222222222,
+          "validation_loss": 0.045655311033543616
+        },
+        "config": {
+          "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/formal_seed_42/checkpoints/final_deepened_parent.pth",
+          "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+          "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123",
+          "selected_knee": "g002_i002",
+          "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g002_i002_seed_42.pth",
+          "source_checkpoint_sha256": "977b38baa5279d7377f3c625b1baf3d12628afc860967f20009c3f27b5a3bbe4",
+          "source_representative_seed": 42,
+          "source_selection_score": 0.9268518518518518,
+          "retrain_seed": 82,
+          "epochs": 200,
+          "learning_rate": 0.0001,
+          "dataset_provenance": {
+            "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+            "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+            "counts": {
+              "train": 1080,
+              "val": 360,
+              "test": 360
+            },
+            "classes": [
+              "crazing",
+              "inclusion",
+              "patches",
+              "pitted_surface",
+              "rolled-in_scale",
+              "scratches"
+            ],
+            "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+          },
+          "optimizer": "SGD without momentum or weight decay",
+          "batchnorm": "update running statistics",
+          "data": "train and validation only; test not loaded",
+          "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+          "scope": "exploratory small-search knee, not full paper MODE-DP",
+          "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only"
+        }
+      }
+    },
+    {
+      "seed": 92,
+      "unpruned": {
+        "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_92\\manifest.json",
+        "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\unpruned_retrain_control_20261126\\seed_92\\checkpoints\\best_final.pth",
+        "checkpoint_sha256": "9201044549e51605371ba309a76f159779106ba2a2fa2d0aebcb1e28a7da35e2",
+        "best": {
+          "epoch": 138,
+          "validation_accuracy": 0.9944444444444445,
+          "validation_loss": 0.02942306067691081
+        },
+        "config": {
+          "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/formal_seed_42/checkpoints/final_deepened_parent.pth",
+          "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+          "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123",
+          "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g000_i000_seed_42.pth",
+          "source_checkpoint_sha256": "bbda2250d7f7e337b7d3a2bffe3d9ab8200a5c88658a80c6face4737d05e435a",
+          "source_representative_seed": 42,
+          "retrain_seed": 92,
+          "epochs": 200,
+          "learning_rate": 0.0001,
+          "dataset_provenance": {
+            "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+            "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+            "counts": {
+              "train": 1080,
+              "val": 360,
+              "test": 360
+            },
+            "classes": [
+              "crazing",
+              "inclusion",
+              "patches",
+              "pitted_surface",
+              "rolled-in_scale",
+              "scratches"
+            ],
+            "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+          },
+          "optimizer": "SGD without momentum or weight decay",
+          "batchnorm": "update running statistics",
+          "data": "train and validation only; test not loaded",
+          "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+          "scope": "unpruned matched-budget control",
+          "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only",
+          "source_candidate": "g000_i000",
+          "source_validation_accuracy": 0.9722222222222222,
+          "matched_knee": "g002_i002",
+          "warmup_epochs": 3,
+          "warmup_learning_rate": 0.0001
+        }
+      },
+      "pruned": {
+        "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92\\manifest.json",
+        "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92\\checkpoints\\best_final.pth",
+        "checkpoint_sha256": "3965dbd9f0c3de02b3a1d2ac82a88285a0e07762f9e370f13cf750ba828a7d36",
+        "best": {
+          "epoch": 190,
+          "validation_accuracy": 0.9972222222222222,
+          "validation_loss": 0.02466121507394645
+        },
+        "config": {
+          "parent": "experiments/paper_mode_dp/split_exact_groups_20261121/formal_seed_42/checkpoints/final_deepened_parent.pth",
+          "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+          "search_dir": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123",
+          "selected_knee": "g002_i002",
+          "source_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\group_mode_multiseed_2gen_low_20261123\\checkpoints\\g002_i002_seed_42.pth",
+          "source_checkpoint_sha256": "977b38baa5279d7377f3c625b1baf3d12628afc860967f20009c3f27b5a3bbe4",
+          "source_representative_seed": 42,
+          "source_selection_score": 0.9268518518518518,
+          "retrain_seed": 92,
+          "epochs": 200,
+          "learning_rate": 0.0001,
+          "dataset_provenance": {
+            "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+            "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+            "counts": {
+              "train": 1080,
+              "val": 360,
+              "test": 360
+            },
+            "classes": [
+              "crazing",
+              "inclusion",
+              "patches",
+              "pitted_surface",
+              "rolled-in_scale",
+              "scratches"
+            ],
+            "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+          },
+          "optimizer": "SGD without momentum or weight decay",
+          "batchnorm": "update running statistics",
+          "data": "train and validation only; test not loaded",
+          "best_policy": "validation accuracy, loss breaks ties, including inherited epoch 0",
+          "scope": "exploratory small-search knee, not full paper MODE-DP",
+          "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only"
+        }
+      }
+    }
+  ],
+  "pruned_predictions": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paired_parent_pruned_20261123\\predictions.json",
+  "pruned_predictions_sha256": "22c861111c3b42382ffe6c2e10fccc1fa6cd70c3c4ec72e10d148b77e19cfd7f",
+  "metrics": [
+    "test accuracy",
+    "macro F1",
+    "per-image paired correctness",
+    "parameters",
+    "Conv2d/Linear FLOPs"
+  ],
+  "selection": "All validation-selected checkpoints were fixed before this test comparison"
+}

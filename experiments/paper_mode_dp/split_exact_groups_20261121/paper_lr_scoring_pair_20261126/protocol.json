@@ -1,0 +1,23 @@
+{
+  "pilot": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_pilot_seed42_20261121",
+  "fixed_scores": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\results.json",
+  "fixed_scores_sha256": "e83b6c2eb5fe9a7b3c76516876cdf3f12909a050b37571a19f5e3955108c9651",
+  "branches": {
+    "single": [
+      42
+    ],
+    "multi": [
+      42,
+      52,
+      62
+    ]
+  },
+  "generations": 2,
+  "initial_candidates": [
+    "g000_i000",
+    "g000_i001",
+    "g000_i002",
+    "g000_i003"
+  ],
+  "initial_seconds": "historical measured per-seed times; current process wall time starts after initialization"
+}

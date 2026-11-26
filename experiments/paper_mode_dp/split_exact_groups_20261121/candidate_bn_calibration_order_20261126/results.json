@@ -1,0 +1,302 @@
+{
+  "status": "complete",
+  "trace": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\candidate_lr_bn_diagnosis_20261126\\results.json",
+  "trace_sha256": "9b4e3e55dd1053baa276cb1b8e97ab489350baa118e81e3f3a863efdf9a90ff8",
+  "method": "end-of-epoch-3 checkpoints; reset BatchNorm running statistics only; same unaugmented train data with shuffled batches (training seed + 10000)",
+  "runs": [
+    {
+      "candidate": "g000_i000",
+      "seed": 42,
+      "rate": 0.01,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_pilot_seed42_20261121\\checkpoints\\g000_i000.pth",
+      "checkpoint_sha256": "999bb57b8806666c51545e640af374d9e3c5cb18e2cbd17655cda294ad3cba9d",
+      "validation": {
+        "loss": 2.9439364310767915,
+        "accuracy": 0.3194444444444444
+      },
+      "validation_sequential": {
+        "loss": 0.8321835617224376,
+        "accuracy": 0.6888888888888889
+      },
+      "validation_shuffled": {
+        "loss": 0.7705188531014654,
+        "accuracy": 0.6555555555555556
+      }
+    },
+    {
+      "candidate": "g000_i000",
+      "seed": 42,
+      "rate": 0.0001,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\low_lr_paired_pilot_seed42_20261123\\checkpoints\\g000_i000.pth",
+      "checkpoint_sha256": "d5baa0e098bea2bc01f1545c7fa71a4df74349adcb2bd52f53faabeb18d63b3c",
+      "validation": {
+        "loss": 0.09964412777788109,
+        "accuracy": 0.9722222222222222
+      },
+      "validation_sequential": {
+        "loss": 12.158670236654709,
+        "accuracy": 0.5916666666666667
+      },
+      "validation_shuffled": {
+        "loss": 0.11437197443511751,
+        "accuracy": 0.9694444444444444
+      }
+    },
+    {
+      "candidate": "g000_i000",
+      "seed": 52,
+      "rate": 0.01,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i000_lr0.01_seed52.pth",
+      "checkpoint_sha256": "b719d8f6229a9f3f5f3412c740b5a6175061207abda01c2d69dbc2dcb4900b6f",
+      "validation": {
+        "loss": 1.3773877461751303,
+        "accuracy": 0.49444444444444446
+      },
+      "validation_sequential": {
+        "loss": 1.2532583236694337,
+        "accuracy": 0.5416666666666666
+      },
+      "validation_shuffled": {
+        "loss": 0.9129599630832672,
+        "accuracy": 0.6805555555555556
+      }
+    },
+    {
+      "candidate": "g000_i000",
+      "seed": 52,
+      "rate": 0.0001,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i000_lr0.0001_seed52.pth",
+      "checkpoint_sha256": "c5a28221048d80be01c8bb774bb5349c1240862345f837e8abd56ad35b644214",
+      "validation": {
+        "loss": 0.08190011903643608,
+        "accuracy": 0.9722222222222222
+      },
+      "validation_sequential": {
+        "loss": 12.456446647940133,
+        "accuracy": 0.5638888888888889
+      },
+      "validation_shuffled": {
+        "loss": 0.11923120396418704,
+        "accuracy": 0.9694444444444444
+      }
+    },
+    {
+      "candidate": "g000_i000",
+      "seed": 62,
+      "rate": 0.01,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i000_lr0.01_seed62.pth",
+      "checkpoint_sha256": "e469e7f95ce9f4d3c36c572abedc884a6b87610389b3aefe3c393333d3d07092",
+      "validation": {
+        "loss": 4.840600185924107,
+        "accuracy": 0.18888888888888888
+      },
+      "validation_sequential": {
+        "loss": 1.6278807626830207,
+        "accuracy": 0.3972222222222222
+      },
+      "validation_shuffled": {
+        "loss": 1.44848473072052,
+        "accuracy": 0.45555555555555555
+      }
+    },
+    {
+      "candidate": "g000_i000",
+      "seed": 62,
+      "rate": 0.0001,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i000_lr0.0001_seed62.pth",
+      "checkpoint_sha256": "7e8fb9120cb022ee39b60bb7a893db5bcf0dafba360efbf65ed9b2d1b0071042",
+      "validation": {
+        "loss": 0.08968924026315411,
+        "accuracy": 0.975
+      },
+      "validation_sequential": {
+        "loss": 12.854187171238705,
+        "accuracy": 0.5555555555555556
+      },
+      "validation_shuffled": {
+        "loss": 0.11353338981668154,
+        "accuracy": 0.9722222222222222
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "seed": 42,
+      "rate": 0.01,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_pilot_seed42_20261121\\checkpoints\\g000_i002.pth",
+      "checkpoint_sha256": "03e7dc5fd786607ddea5a84b2af8f69694ecd5f8c261bccc0fb9f982e1aa6d15",
+      "validation": {
+        "loss": 1.0872146712409125,
+        "accuracy": 0.5833333333333334
+      },
+      "validation_sequential": {
+        "loss": 1.141408560011122,
+        "accuracy": 0.5305555555555556
+      },
+      "validation_shuffled": {
+        "loss": 1.0372817794481912,
+        "accuracy": 0.5222222222222223
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "seed": 42,
+      "rate": 0.0001,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\low_lr_paired_pilot_seed42_20261123\\checkpoints\\g000_i002.pth",
+      "checkpoint_sha256": "1fa55df35bb9eb0f02166ce3a46015f30fcc0fd0ddab22db4a72d23d8f453717",
+      "validation": {
+        "loss": 0.2797929352356328,
+        "accuracy": 0.9305555555555556
+      },
+      "validation_sequential": {
+        "loss": 3.959817300385071,
+        "accuracy": 0.5611111111111111
+      },
+      "validation_shuffled": {
+        "loss": 0.29171645682719016,
+        "accuracy": 0.9277777777777778
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "seed": 52,
+      "rate": 0.01,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i002_lr0.01_seed52.pth",
+      "checkpoint_sha256": "02d7915c52c97c65be8d53b33aa106b05414647527ba8f51b728e2e3c5bf160d",
+      "validation": {
+        "loss": 4.229282032781177,
+        "accuracy": 0.2388888888888889
+      },
+      "validation_sequential": {
+        "loss": 0.9739334980646769,
+        "accuracy": 0.6722222222222223
+      },
+      "validation_shuffled": {
+        "loss": 0.9079721629619598,
+        "accuracy": 0.675
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "seed": 52,
+      "rate": 0.0001,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i002_lr0.0001_seed52.pth",
+      "checkpoint_sha256": "bddde4cf6a8d0477b5220728cd78ae11d28803d2e533342d6e8b58340a7be3d9",
+      "validation": {
+        "loss": 0.4012694598072105,
+        "accuracy": 0.8861111111111111
+      },
+      "validation_sequential": {
+        "loss": 5.433765744179901,
+        "accuracy": 0.5222222222222223
+      },
+      "validation_shuffled": {
+        "loss": 0.3232757875488864,
+        "accuracy": 0.925
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "seed": 62,
+      "rate": 0.01,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i002_lr0.01_seed62.pth",
+      "checkpoint_sha256": "1c247f7fe423e211a186cbe6932a277b8c33267c0a38f76a66236ff0d52a9dd4",
+      "validation": {
+        "loss": 1.851144959198104,
+        "accuracy": 0.4
+      },
+      "validation_sequential": {
+        "loss": 1.5249046643575033,
+        "accuracy": 0.4111111111111111
+      },
+      "validation_shuffled": {
+        "loss": 1.1478897094726563,
+        "accuracy": 0.5444444444444444
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "seed": 62,
+      "rate": 0.0001,
+      "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\fixed_candidates_multiseed_20261123\\checkpoints\\g000_i002_lr0.0001_seed62.pth",
+      "checkpoint_sha256": "b7da147c26c10692aebc5cfbc013aa45fd248022583e9e2fb4d0b1dfdc869f85",
+      "validation": {
+        "loss": 0.40161199217869176,
+        "accuracy": 0.9
+      },
+      "validation_sequential": {
+        "loss": 3.0782468349569374,
+        "accuracy": 0.5194444444444445
+      },
+      "validation_shuffled": {
+        "loss": 0.33138740956783297,
+        "accuracy": 0.9138888888888889
+      }
+    }
+  ],
+  "summary": [
+    {
+      "candidate": "g000_i000",
+      "rate": 0.01,
+      "validation": {
+        "accuracy": 0.33425925925925926,
+        "loss": 3.053974787725343
+      },
+      "validation_sequential": {
+        "accuracy": 0.5425925925925925,
+        "loss": 1.237774216024964
+      },
+      "validation_shuffled": {
+        "accuracy": 0.5972222222222222,
+        "loss": 1.0439878489684176
+      }
+    },
+    {
+      "candidate": "g000_i000",
+      "rate": 0.0001,
+      "validation": {
+        "accuracy": 0.9731481481481481,
+        "loss": 0.0904111623591571
+      },
+      "validation_sequential": {
+        "accuracy": 0.5703703703703704,
+        "loss": 12.489768018611182
+      },
+      "validation_shuffled": {
+        "accuracy": 0.9703703703703703,
+        "loss": 0.1157121894053287
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "rate": 0.01,
+      "validation": {
+        "accuracy": 0.40740740740740744,
+        "loss": 2.3892138877400644
+      },
+      "validation_sequential": {
+        "accuracy": 0.537962962962963,
+        "loss": 1.2134155741444341
+      },
+      "validation_shuffled": {
+        "accuracy": 0.5805555555555556,
+        "loss": 1.0310478839609358
+      }
+    },
+    {
+      "candidate": "g000_i002",
+      "rate": 0.0001,
+      "validation": {
+        "accuracy": 0.9055555555555556,
+        "loss": 0.36089146240717834
+      },
+      "validation_sequential": {
+        "accuracy": 0.5342592592592593,
+        "loss": 4.157276626507303
+      },
+      "validation_shuffled": {
+        "accuracy": 0.9222222222222223,
+        "loss": 0.31545988464796987
+      }
+    }
+  ]
+}

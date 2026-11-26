@@ -1,0 +1,279 @@
+{
+  "status": "complete",
+  "dataset_provenance": {
+    "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+    "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+    "counts": {
+      "train": 1080,
+      "val": 360,
+      "test": 360
+    },
+    "classes": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled-in_scale",
+      "scratches"
+    ],
+    "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+  },
+  "test_samples": 360,
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "runs": [
+    {
+      "seed": 72,
+      "unpruned": {
+        "test_accuracy": 0.9944444444444445,
+        "test_loss": 0.03416079490238594,
+        "parameters": 949091,
+        "flops": 4644409730,
+        "macro_f1": 0.9944444444444445,
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            59,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            59,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            60
+          ]
+        ]
+      },
+      "pruned": {
+        "test_accuracy": 0.9944444444444445,
+        "macro_f1": 0.9944429008057795,
+        "parameters": 776174,
+        "flops": 3796266576
+      },
+      "pruned_minus_unpruned_accuracy": 0.0,
+      "paired_counts": {
+        "both_correct": 357,
+        "pruned_only_correct": 1,
+        "both_incorrect": 1,
+        "prediction_changes": 2,
+        "unpruned_only_correct": 1
+      }
+    },
+    {
+      "seed": 82,
+      "unpruned": {
+        "test_accuracy": 0.9972222222222222,
+        "test_loss": 0.021546628186479212,
+        "parameters": 949091,
+        "flops": 4644409730,
+        "macro_f1": 0.9972220293075909,
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            60,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            59,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            60
+          ]
+        ]
+      },
+      "pruned": {
+        "test_accuracy": 0.9861111111111112,
+        "macro_f1": 0.9861109181964798,
+        "parameters": 776174,
+        "flops": 3796266576
+      },
+      "pruned_minus_unpruned_accuracy": -0.011111111111111072,
+      "paired_counts": {
+        "both_correct": 355,
+        "pruned_only_correct": 0,
+        "both_incorrect": 1,
+        "prediction_changes": 4,
+        "unpruned_only_correct": 4
+      }
+    },
+    {
+      "seed": 92,
+      "unpruned": {
+        "test_accuracy": 0.9944444444444445,
+        "test_loss": 0.03236445558981763,
+        "parameters": 949091,
+        "flops": 4644409730,
+        "macro_f1": 0.9944429008057795,
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            60,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            58,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            60
+          ]
+        ]
+      },
+      "pruned": {
+        "test_accuracy": 0.9888888888888889,
+        "macro_f1": 0.9888888888888889,
+        "parameters": 776174,
+        "flops": 3796266576
+      },
+      "pruned_minus_unpruned_accuracy": -0.005555555555555536,
+      "paired_counts": {
+        "both_correct": 356,
+        "pruned_only_correct": 0,
+        "both_incorrect": 2,
+        "prediction_changes": 2,
+        "unpruned_only_correct": 2
+      }
+    }
+  ],
+  "unpruned_summary": {
+    "test_accuracy": {
+      "mean": 0.9953703703703703,
+      "sample_sd": 0.0016037507477489547
+    },
+    "macro_f1": {
+      "mean": 0.9953697915192716,
+      "sample_sd": 0.0016040851642177378
+    }
+  },
+  "pruned_summary": {
+    "test_accuracy": {
+      "mean": 0.9898148148148148,
+      "sample_sd": 0.0042431256434776144
+    },
+    "macro_f1": {
+      "mean": 0.9898142359637161,
+      "sample_sd": 0.00424236773006377
+    }
+  },
+  "pruned_minus_unpruned_accuracy": {
+    "mean": -0.005555555555555536,
+    "sample_sd": 0.005555555555555536
+  },
+  "scope": "Paired retraining seeds of one parent and one selected pruning mask on a fixed test split."
+}

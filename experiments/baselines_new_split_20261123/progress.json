@@ -1,0 +1,165 @@
+{
+  "status": "complete",
+  "pid": 15460,
+  "config": {
+    "dataset_provenance": {
+      "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+      "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+      "counts": {
+        "train": 1080,
+        "val": 360,
+        "test": 360
+      },
+      "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+    },
+    "models": [
+      "resnet50",
+      "mobilenetv3",
+      "densenet121"
+    ],
+    "seeds": [
+      42,
+      52,
+      62
+    ],
+    "epochs": 200,
+    "learning_rate": 0.001,
+    "scope": "random initialization; train/validation only; no test model evaluation"
+  },
+  "runs": [
+    {
+      "model": "resnet50",
+      "seed": 42,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_42\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_42.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_42.stderr.log",
+      "best": {
+        "epoch": 200,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.07629473172904302
+      },
+      "checkpoint_sha256": "6c841b0b9c00df99e3b899b618a07caf3841076a75aa2d1c0a38148000d03162"
+    },
+    {
+      "model": "resnet50",
+      "seed": 52,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_52\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_52.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_52.stderr.log",
+      "best": {
+        "epoch": 162,
+        "validation_accuracy": 0.9666666666666667,
+        "validation_loss": 0.10743568043948876
+      },
+      "checkpoint_sha256": "7ad3bda896cb0a4e930ce8c64af00cdcf4f0efe812cef86491668a6ec8cbeb24"
+    },
+    {
+      "model": "resnet50",
+      "seed": 62,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_62\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_62.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_62.stderr.log",
+      "best": {
+        "epoch": 145,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.09328443478896387
+      },
+      "checkpoint_sha256": "426a63e3a74344657e4343ccd122b78a191cd0880df71d095590bb2826b63b75"
+    },
+    {
+      "model": "mobilenetv3",
+      "seed": 42,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_42\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_42.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_42.stderr.log",
+      "best": {
+        "epoch": 194,
+        "validation_accuracy": 0.9861111111111112,
+        "validation_loss": 0.05915625753502051
+      },
+      "checkpoint_sha256": "857e5797030055a103ce896af936f20ee6c6831543f84c2285e2192a41b63010"
+    },
+    {
+      "model": "mobilenetv3",
+      "seed": 52,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_52\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_52.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_52.stderr.log",
+      "best": {
+        "epoch": 160,
+        "validation_accuracy": 0.9777777777777777,
+        "validation_loss": 0.2590344582994779
+      },
+      "checkpoint_sha256": "9fcc0e2ea98b057eb6318a214a990d4e06a85a8ddf3ab1327b1f6d889f5759f0"
+    },
+    {
+      "model": "mobilenetv3",
+      "seed": 62,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_62\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_62.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_62.stderr.log",
+      "best": {
+        "epoch": 164,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.16321701945530043
+      },
+      "checkpoint_sha256": "60abcd03a756eb5a28856f1b198f968125b3e6c4cc68df5d8c7d8a4c849e88cc"
+    },
+    {
+      "model": "densenet121",
+      "seed": 42,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_42\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_42.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_42.stderr.log",
+      "best": {
+        "epoch": 186,
+        "validation_accuracy": 0.9888888888888889,
+        "validation_loss": 0.04875094044643144
+      },
+      "checkpoint_sha256": "209d8ec7464e4afe67b991c072294ec82a2a4180ceb924157dfed52dc8549186"
+    },
+    {
+      "model": "densenet121",
+      "seed": 52,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_52\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_52.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_52.stderr.log",
+      "best": {
+        "epoch": 142,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.06512309337655703
+      },
+      "checkpoint_sha256": "4549bf24dea793a89d2fe36e19fef9ea24ff404b67e35f704691937725840567"
+    },
+    {
+      "model": "densenet121",
+      "seed": 62,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_62\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_62.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_62.stderr.log",
+      "best": {
+        "epoch": 130,
+        "validation_accuracy": 0.9861111111111112,
+        "validation_loss": 0.07227219318479507
+      },
+      "checkpoint_sha256": "b7bdef6024584bae05cf0748389231dde482ac548f909598b9dfcdbfa6b5875c"
+    }
+  ]
+}

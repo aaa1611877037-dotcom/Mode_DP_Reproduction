@@ -1,0 +1,13 @@
+{
+  "purpose": "Evaluate all three previously validation-selected fixed-knee checkpoints on the same existing test split; report every seed and aggregate.",
+  "dataset": "datasets/NEU-CLS-split-exact-groups-20261121",
+  "dataset_sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+  "models": [
+    {"seed": 72, "best_epoch": 148, "sha256": "c890cc0038d07842301bfc95af15cfd29cd396a1b7b868a6bbfa0bd4de74ecd4"},
+    {"seed": 82, "best_epoch": 67, "sha256": "bd637cf973b7eb335d7334fe38d3ae607d63d82be0410def8905fc55ffed5c70"},
+    {"seed": 92, "best_epoch": 190, "sha256": "3965dbd9f0c3de02b3a1d2ac82a88285a0e07762f9e370f13cf750ba828a7d36"}
+  ],
+  "metrics": ["test accuracy and sample count", "macro F1", "confusion matrix", "per-class report", "parameters", "convolution/linear FLOPs"],
+  "aggregate": "Arithmetic mean and sample standard deviation across the three fixed retraining seeds; no test-based checkpoint selection.",
+  "limitations": "Same exploratory architecture, initial weights and split. These are not independently searched models or an external blind dataset; this new split reuses images previously exposed in old experiments, and source-coil independence is unknown."
+}

@@ -65,7 +65,7 @@ def main():
         "flops": flops, "gflops": flops / 1e9,
         "flops_convention": "Per-image Conv2d and Linear only; two operations per multiply-accumulate; excludes BN, activations, pooling and bias additions.",
         "flops_by_module": modules,
-        "interpretation": "One validation-selected retraining seed, on a test split previously used for baseline reporting; small-search exploratory model, not a full-paper reproduction.",
+        "interpretation": "One validation-selected retraining seed from a small exploratory search, not a full-paper reproduction. Consult the recorded dataset provenance and experiment history to assess prior test-data exposure.",
     }
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=False)

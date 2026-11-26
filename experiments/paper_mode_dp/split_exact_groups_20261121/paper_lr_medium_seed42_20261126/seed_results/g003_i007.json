@@ -1,0 +1,27 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.49722222222222223,
+    "validation_loss": 1.6926343083381652,
+    "flops": 3548915088,
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_medium_seed42_20261126\\checkpoints\\g003_i007.pth",
+    "checkpoint_sha256": "fadde6dea447fa0baf8ece0753afdb82d0600a6b7e8b1754f80dcd1d9f808ccf",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.5465211126539442,
+        "train_accuracy": 0.3888888888888889
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.2373860032470139,
+        "train_accuracy": 0.5046296296296297
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.1895789905830665,
+        "train_accuracy": 0.5342592592592592
+      }
+    ]
+  }
+]

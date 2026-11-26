@@ -1,0 +1,42 @@
+{
+  "parent_checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\formal_seed_42\\checkpoints\\final_deepened_parent.pth",
+  "parent_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+  "dataset_provenance": {
+    "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+    "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+    "counts": {
+      "train": 1080,
+      "val": 360,
+      "test": 360
+    },
+    "classes": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled-in_scale",
+      "scratches"
+    ],
+    "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+  },
+  "pruned_protocol": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_test_protocol_20261123.json",
+  "pruned_models": [
+    {
+      "seed": 72,
+      "best_epoch": 148,
+      "sha256": "c890cc0038d07842301bfc95af15cfd29cd396a1b7b868a6bbfa0bd4de74ecd4"
+    },
+    {
+      "seed": 82,
+      "best_epoch": 67,
+      "sha256": "bd637cf973b7eb335d7334fe38d3ae607d63d82be0410def8905fc55ffed5c70"
+    },
+    {
+      "seed": 92,
+      "best_epoch": 190,
+      "sha256": "3965dbd9f0c3de02b3a1d2ac82a88285a0e07762f9e370f13cf750ba828a7d36"
+    }
+  ],
+  "analysis": "fixed models on same test images; compare correct/incorrect outcomes without model selection",
+  "limits": "Same exploratory architecture, initial weights and split. These are not independently searched models or an external blind dataset; this new split reuses images previously exposed in old experiments, and source-coil independence is unknown."
+}

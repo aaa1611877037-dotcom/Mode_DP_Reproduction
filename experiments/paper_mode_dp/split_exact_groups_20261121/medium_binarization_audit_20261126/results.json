@@ -1,0 +1,1328 @@
+{
+  "config": {
+    "population": 8,
+    "generations": 3,
+    "seeds": [
+      42,
+      52,
+      62,
+      72,
+      82
+    ],
+    "f0": 0.4,
+    "cr": 0.1,
+    "gene_count": 1679,
+    "group_sizes": [
+      32,
+      32,
+      32,
+      32,
+      25,
+      33,
+      55,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      55,
+      55,
+      55,
+      55,
+      55,
+      55
+    ],
+    "initialization": "Bernoulli masks plus one all-ones individual",
+    "design": "same initial masks and random donor/crossover draws for each mapping; each generation independently sampled, no fitness or selection",
+    "boundaries": "floor_clip follows specified floor with assumed clip; nearest and stochastic are exploratory alternatives"
+  },
+  "trials": [
+    {
+      "keep_probability": 0.5,
+      "population_seed": 42,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1359,
+      "raw_out_of_bounds_bits": 336,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 191,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5489874925550923,
+          "mean_pairwise_hamming_fraction": 0.5038713519952353
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5632072662298987,
+          "mean_pairwise_hamming_fraction": 0.5012124563941122
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 63,
+          "bits_1_to_0": 79,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5620160810005956,
+          "mean_pairwise_hamming_fraction": 0.5011699140644942
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 42,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1359,
+      "raw_out_of_bounds_bits": 336,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 191,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5489874925550923,
+          "mean_pairwise_hamming_fraction": 0.5038713519952353
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5632072662298987,
+          "mean_pairwise_hamming_fraction": 0.5012124563941122
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 40,
+          "bits_1_to_0": 54,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5621649791542584,
+          "mean_pairwise_hamming_fraction": 0.5010422870756404
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 42,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1359,
+      "raw_out_of_bounds_bits": 336,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 191,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5489874925550923,
+          "mean_pairwise_hamming_fraction": 0.5038713519952353
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5632072662298987,
+          "mean_pairwise_hamming_fraction": 0.5012124563941122
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 20,
+          "bits_1_to_0": 30,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5624627754615843,
+          "mean_pairwise_hamming_fraction": 0.5012975410533481
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 52,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1333,
+      "raw_out_of_bounds_bits": 325,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 169,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.5546456223942823,
+          "mean_pairwise_hamming_fraction": 0.5019144048328087
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5672275163787969,
+          "mean_pairwise_hamming_fraction": 0.5003616098017528
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 70,
+          "bits_1_to_0": 65,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5675997617629541,
+          "mean_pairwise_hamming_fraction": 0.4999149153407641
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 52,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1333,
+      "raw_out_of_bounds_bits": 325,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 169,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.5546456223942823,
+          "mean_pairwise_hamming_fraction": 0.5019144048328087
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5672275163787969,
+          "mean_pairwise_hamming_fraction": 0.5003616098017528
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 48,
+          "bits_1_to_0": 44,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5675253126861227,
+          "mean_pairwise_hamming_fraction": 0.4996383901982472
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 52,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1333,
+      "raw_out_of_bounds_bits": 325,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 169,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.5546456223942823,
+          "mean_pairwise_hamming_fraction": 0.5019144048328087
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5672275163787969,
+          "mean_pairwise_hamming_fraction": 0.5003616098017528
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 22,
+          "bits_1_to_0": 24,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5670786182251341,
+          "mean_pairwise_hamming_fraction": 0.499978728835191
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 62,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1371,
+      "raw_out_of_bounds_bits": 345,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 220,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.5442227516378797,
+          "mean_pairwise_hamming_fraction": 0.5039989789840892
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5606015485407981,
+          "mean_pairwise_hamming_fraction": 0.5018293201735726
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 49,
+          "bits_1_to_0": 102,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5566557474687314,
+          "mean_pairwise_hamming_fraction": 0.5022760146345614
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 62,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1371,
+      "raw_out_of_bounds_bits": 345,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 220,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.5442227516378797,
+          "mean_pairwise_hamming_fraction": 0.5039989789840892
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5606015485407981,
+          "mean_pairwise_hamming_fraction": 0.5018293201735726
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 36,
+          "bits_1_to_0": 69,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5581447290053604,
+          "mean_pairwise_hamming_fraction": 0.5024461839530333
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 62,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1371,
+      "raw_out_of_bounds_bits": 345,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 220,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.5442227516378797,
+          "mean_pairwise_hamming_fraction": 0.5039989789840892
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5606015485407981,
+          "mean_pairwise_hamming_fraction": 0.5018293201735726
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 18,
+          "bits_1_to_0": 36,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.559261465157832,
+          "mean_pairwise_hamming_fraction": 0.5022547434697524
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 72,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1298,
+      "raw_out_of_bounds_bits": 319,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 154,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.5555390113162597,
+          "mean_pairwise_hamming_fraction": 0.5003828809665618
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5670041691483025,
+          "mean_pairwise_hamming_fraction": 0.49719220624521404
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 69,
+          "bits_1_to_0": 55,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5680464562239428,
+          "mean_pairwise_hamming_fraction": 0.4974900025525398
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 72,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1298,
+      "raw_out_of_bounds_bits": 319,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 154,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.5555390113162597,
+          "mean_pairwise_hamming_fraction": 0.5003828809665618
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5670041691483025,
+          "mean_pairwise_hamming_fraction": 0.49719220624521404
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 48,
+          "bits_1_to_0": 44,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5673019654556284,
+          "mean_pairwise_hamming_fraction": 0.4976601718710117
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 72,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1298,
+      "raw_out_of_bounds_bits": 319,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 154,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.5555390113162597,
+          "mean_pairwise_hamming_fraction": 0.5003828809665618
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5670041691483025,
+          "mean_pairwise_hamming_fraction": 0.49719220624521404
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 22,
+          "bits_1_to_0": 18,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5673019654556284,
+          "mean_pairwise_hamming_fraction": 0.4974049178933039
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 82,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1349,
+      "raw_out_of_bounds_bits": 326,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 157,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.5478707564026206,
+          "mean_pairwise_hamming_fraction": 0.5002339828128989
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5595592614651579,
+          "mean_pairwise_hamming_fraction": 0.49795796817833743
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 76,
+          "bits_1_to_0": 66,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5603037522334723,
+          "mean_pairwise_hamming_fraction": 0.49795796817833743
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 82,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1349,
+      "raw_out_of_bounds_bits": 326,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 157,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.5478707564026206,
+          "mean_pairwise_hamming_fraction": 0.5002339828128989
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5595592614651579,
+          "mean_pairwise_hamming_fraction": 0.49795796817833743
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 52,
+          "bits_1_to_0": 41,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5603782013103038,
+          "mean_pairwise_hamming_fraction": 0.4975538160469667
+        }
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "population_seed": 82,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1349,
+      "raw_out_of_bounds_bits": 326,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 157,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.5478707564026206,
+          "mean_pairwise_hamming_fraction": 0.5002339828128989
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.5595592614651579,
+          "mean_pairwise_hamming_fraction": 0.49795796817833743
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 18,
+          "bits_1_to_0": 15,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.5597826086956522,
+          "mean_pairwise_hamming_fraction": 0.4978941546839105
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 42,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1359,
+      "raw_out_of_bounds_bits": 124,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 112,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.906789755807028,
+          "mean_pairwise_hamming_fraction": 0.16583000085084662
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9151280524121501,
+          "mean_pairwise_hamming_fraction": 0.15596018037947762
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 6,
+          "bits_1_to_0": 53,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.9116289458010721,
+          "mean_pairwise_hamming_fraction": 0.1600229728579937
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 42,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1359,
+      "raw_out_of_bounds_bits": 124,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 112,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.906789755807028,
+          "mean_pairwise_hamming_fraction": 0.16583000085084662
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9151280524121501,
+          "mean_pairwise_hamming_fraction": 0.15596018037947762
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 5,
+          "bits_1_to_0": 31,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.9131923764145324,
+          "mean_pairwise_hamming_fraction": 0.15830000850846596
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 42,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1359,
+      "raw_out_of_bounds_bits": 124,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 112,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.906789755807028,
+          "mean_pairwise_hamming_fraction": 0.16583000085084662
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9151280524121501,
+          "mean_pairwise_hamming_fraction": 0.15596018037947762
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 3,
+          "bits_1_to_0": 17,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.9140857653365099,
+          "mean_pairwise_hamming_fraction": 0.15723645026801666
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 52,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1333,
+      "raw_out_of_bounds_bits": 89,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 92,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9047051816557474,
+          "mean_pairwise_hamming_fraction": 0.1697438951756998
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9115544967242406,
+          "mean_pairwise_hamming_fraction": 0.16149068322981366
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 2,
+          "bits_1_to_0": 37,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9089487790351399,
+          "mean_pairwise_hamming_fraction": 0.1646600867863524
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 52,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1333,
+      "raw_out_of_bounds_bits": 89,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 92,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9047051816557474,
+          "mean_pairwise_hamming_fraction": 0.1697438951756998
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9115544967242406,
+          "mean_pairwise_hamming_fraction": 0.16149068322981366
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 2,
+          "bits_1_to_0": 29,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9095443716497915,
+          "mean_pairwise_hamming_fraction": 0.16393686718284695
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 52,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1333,
+      "raw_out_of_bounds_bits": 89,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 92,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9047051816557474,
+          "mean_pairwise_hamming_fraction": 0.1697438951756998
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9115544967242406,
+          "mean_pairwise_hamming_fraction": 0.16149068322981366
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 2,
+          "bits_1_to_0": 20,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9102144133412746,
+          "mean_pairwise_hamming_fraction": 0.1631072917552965
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 62,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1371,
+      "raw_out_of_bounds_bits": 102,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 116,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.8997915425848719,
+          "mean_pairwise_hamming_fraction": 0.176550667914575
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9084276354973199,
+          "mean_pairwise_hamming_fraction": 0.16672338977282397
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 1,
+          "bits_1_to_0": 60,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9040351399642644,
+          "mean_pairwise_hamming_fraction": 0.1717646558325534
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 62,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1371,
+      "raw_out_of_bounds_bits": 102,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 116,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.8997915425848719,
+          "mean_pairwise_hamming_fraction": 0.176550667914575
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9084276354973199,
+          "mean_pairwise_hamming_fraction": 0.16672338977282397
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 36,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9057474687313878,
+          "mean_pairwise_hamming_fraction": 0.16995660682378966
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 62,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1371,
+      "raw_out_of_bounds_bits": 102,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 116,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.8997915425848719,
+          "mean_pairwise_hamming_fraction": 0.176550667914575
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9084276354973199,
+          "mean_pairwise_hamming_fraction": 0.16672338977282397
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 18,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9070875521143538,
+          "mean_pairwise_hamming_fraction": 0.1682123713094529
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 72,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1298,
+      "raw_out_of_bounds_bits": 124,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 84,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9033650982727814,
+          "mean_pairwise_hamming_fraction": 0.17012677614226152
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.909618820726623,
+          "mean_pairwise_hamming_fraction": 0.16293712243682462
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 6,
+          "bits_1_to_0": 34,
+          "identical_to_parent": 0,
+          "unique_children": 8,
+          "kept_fraction": 0.9075342465753424,
+          "mean_pairwise_hamming_fraction": 0.1654045775546669
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 72,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1298,
+      "raw_out_of_bounds_bits": 124,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 84,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9033650982727814,
+          "mean_pairwise_hamming_fraction": 0.17012677614226152
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.909618820726623,
+          "mean_pairwise_hamming_fraction": 0.16293712243682462
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 3,
+          "bits_1_to_0": 22,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9082042882668255,
+          "mean_pairwise_hamming_fraction": 0.1648302561048243
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 72,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1298,
+      "raw_out_of_bounds_bits": 124,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 84,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9033650982727814,
+          "mean_pairwise_hamming_fraction": 0.17012677614226152
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.909618820726623,
+          "mean_pairwise_hamming_fraction": 0.16293712243682462
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 3,
+          "bits_1_to_0": 11,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9090232281119714,
+          "mean_pairwise_hamming_fraction": 0.16374542669956607
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 82,
+      "generation": 0,
+      "mutation_factor": 0.4,
+      "crossed_bits": 1349,
+      "raw_out_of_bounds_bits": 119,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 100,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9053752233472305,
+          "mean_pairwise_hamming_fraction": 0.1696375393516549
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9128201310303752,
+          "mean_pairwise_hamming_fraction": 0.16100144643920702
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 3,
+          "bits_1_to_0": 42,
+          "identical_to_parent": 1,
+          "unique_children": 8,
+          "kept_fraction": 0.9099166170339488,
+          "mean_pairwise_hamming_fraction": 0.16417084999574574
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 82,
+      "generation": 1,
+      "mutation_factor": 0.2666666666666667,
+      "crossed_bits": 1349,
+      "raw_out_of_bounds_bits": 119,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 100,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9053752233472305,
+          "mean_pairwise_hamming_fraction": 0.1696375393516549
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9128201310303752,
+          "mean_pairwise_hamming_fraction": 0.16100144643920702
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 1,
+          "bits_1_to_0": 31,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9105866587254318,
+          "mean_pairwise_hamming_fraction": 0.1634263592274313
+        }
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "population_seed": 82,
+      "generation": 2,
+      "mutation_factor": 0.13333333333333336,
+      "crossed_bits": 1349,
+      "raw_out_of_bounds_bits": 119,
+      "methods": {
+        "floor_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 100,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9053752233472305,
+          "mean_pairwise_hamming_fraction": 0.1696375393516549
+        },
+        "nearest_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 0,
+          "identical_to_parent": 8,
+          "unique_children": 8,
+          "kept_fraction": 0.9128201310303752,
+          "mean_pairwise_hamming_fraction": 0.16100144643920702
+        },
+        "stochastic_clip": {
+          "bits_0_to_1": 0,
+          "bits_1_to_0": 13,
+          "identical_to_parent": 2,
+          "unique_children": 8,
+          "kept_fraction": 0.9118522930315665,
+          "mean_pairwise_hamming_fraction": 0.16212881817408323
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "keep_probability": 0.5,
+      "generation": 0,
+      "method": "floor_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 178.2,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.550253126861227,
+        "mean_pairwise_hamming_fraction": 0.5020803199183188
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 0,
+      "method": "nearest_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 0,
+        "identical_to_parent": 8,
+        "unique_children": 8,
+        "kept_fraction": 0.5635199523525908,
+        "mean_pairwise_hamming_fraction": 0.4997107121585978
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 0,
+      "method": "stochastic_clip",
+      "means": {
+        "bits_0_to_1": 65.4,
+        "bits_1_to_0": 73.4,
+        "identical_to_parent": 0,
+        "unique_children": 8,
+        "kept_fraction": 0.5629243597379392,
+        "mean_pairwise_hamming_fraction": 0.4997617629541394
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 1,
+      "method": "floor_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 178.2,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.550253126861227,
+        "mean_pairwise_hamming_fraction": 0.5020803199183188
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 1,
+      "method": "nearest_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 0,
+        "identical_to_parent": 8,
+        "unique_children": 8,
+        "kept_fraction": 0.5635199523525908,
+        "mean_pairwise_hamming_fraction": 0.4997107121585978
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 1,
+      "method": "stochastic_clip",
+      "means": {
+        "bits_0_to_1": 44.8,
+        "bits_1_to_0": 50.4,
+        "identical_to_parent": 0,
+        "unique_children": 8,
+        "kept_fraction": 0.5631030375223347,
+        "mean_pairwise_hamming_fraction": 0.4996681698289798
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 2,
+      "method": "floor_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 178.2,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.550253126861227,
+        "mean_pairwise_hamming_fraction": 0.5020803199183188
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 2,
+      "method": "nearest_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 0,
+        "identical_to_parent": 8,
+        "unique_children": 8,
+        "kept_fraction": 0.5635199523525908,
+        "mean_pairwise_hamming_fraction": 0.4997107121585978
+      }
+    },
+    {
+      "keep_probability": 0.5,
+      "generation": 2,
+      "method": "stochastic_clip",
+      "means": {
+        "bits_0_to_1": 20,
+        "bits_1_to_0": 24.6,
+        "identical_to_parent": 0,
+        "unique_children": 8,
+        "kept_fraction": 0.5631774865991662,
+        "mean_pairwise_hamming_fraction": 0.4997660171871012
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 0,
+      "method": "floor_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 100.8,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.9040053603335318,
+        "mean_pairwise_hamming_fraction": 0.17037777588700756
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 0,
+      "method": "nearest_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 0,
+        "identical_to_parent": 8,
+        "unique_children": 8,
+        "kept_fraction": 0.9115098272781418,
+        "mean_pairwise_hamming_fraction": 0.16162256445162937
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 0,
+      "method": "stochastic_clip",
+      "means": {
+        "bits_0_to_1": 3.6,
+        "bits_1_to_0": 45.2,
+        "identical_to_parent": 0.8,
+        "unique_children": 8,
+        "kept_fraction": 0.9084127456819535,
+        "mean_pairwise_hamming_fraction": 0.16520462860546242
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 1,
+      "method": "floor_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 100.8,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.9040053603335318,
+        "mean_pairwise_hamming_fraction": 0.17037777588700756
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 1,
+      "method": "nearest_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 0,
+        "identical_to_parent": 8,
+        "unique_children": 8,
+        "kept_fraction": 0.9115098272781418,
+        "mean_pairwise_hamming_fraction": 0.16162256445162937
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 1,
+      "method": "stochastic_clip",
+      "means": {
+        "bits_0_to_1": 2.2,
+        "bits_1_to_0": 29.8,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.9094550327575938,
+        "mean_pairwise_hamming_fraction": 0.16409001956947164
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 2,
+      "method": "floor_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 100.8,
+        "identical_to_parent": 1.2,
+        "unique_children": 8,
+        "kept_fraction": 0.9040053603335318,
+        "mean_pairwise_hamming_fraction": 0.17037777588700756
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 2,
+      "method": "nearest_clip",
+      "means": {
+        "bits_0_to_1": 0,
+        "bits_1_to_0": 0,
+        "identical_to_parent": 8,
+        "unique_children": 8,
+        "kept_fraction": 0.9115098272781418,
+        "mean_pairwise_hamming_fraction": 0.16162256445162937
+      }
+    },
+    {
+      "keep_probability": 0.9,
+      "generation": 2,
+      "method": "stochastic_clip",
+      "means": {
+        "bits_0_to_1": 1.6,
+        "bits_1_to_0": 15.8,
+        "identical_to_parent": 1.4,
+        "unique_children": 8,
+        "kept_fraction": 0.9104526503871352,
+        "mean_pairwise_hamming_fraction": 0.16288607164128308
+      }
+    }
+  ]
+}

@@ -1,0 +1,5044 @@
+{
+  "samples": [
+    {
+      "image": "crazing/Cr_102.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_109.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_11.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_112.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_118.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_13.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_134.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_142.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_143.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_145.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_146.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_153.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_154.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_159.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_162.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_164.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_166.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_172.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_177.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_178.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_197.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_20.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_200.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_201.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_203.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_205.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_207.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_208.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_220.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_230.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "patches",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_231.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_232.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_236.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_254.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_255.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_256.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_258.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_259.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_262.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_264.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_266.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_27.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_270.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_273.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_279.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_281.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_285.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_286.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_287.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_289.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_299.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_300.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_36.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_41.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_56.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_61.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_70.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_73.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_76.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "crazing/Cr_89.bmp",
+      "true_class": "crazing",
+      "unpruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      },
+      "pruned_predictions": {
+        "72": "crazing",
+        "82": "crazing",
+        "92": "crazing"
+      }
+    },
+    {
+      "image": "inclusion/In_101.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_105.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_117.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_118.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_123.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_128.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_134.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_142.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_156.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_16.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_162.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_17.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_173.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_175.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_181.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_182.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_184.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_186.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_188.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_190.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_192.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_195.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_196.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_201.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_203.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_208.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_210.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_216.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_221.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_228.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_230.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_237.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_239.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_240.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "inclusion/In_243.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_247.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_248.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_250.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_259.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_265.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_267.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_278.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_283.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_295.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_3.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_30.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_33.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_38.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_43.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_49.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_50.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_53.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_61.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_69.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "inclusion/In_77.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_78.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_8.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_80.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_87.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "inclusion/In_89.bmp",
+      "true_class": "inclusion",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "patches/Pa_100.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_110.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_114.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_127.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_130.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_131.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_132.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_134.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_14.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_145.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_148.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_152.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_165.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_172.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_174.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_184.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_185.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_189.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_191.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_194.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_198.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_20.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_204.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_208.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_215.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_225.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_23.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_232.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_234.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_238.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_239.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_24.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_241.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_246.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_255.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_256.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_26.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_261.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_263.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_265.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_268.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_278.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_28.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_286.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_288.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_289.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_293.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_38.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_42.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_46.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_55.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_67.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_76.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_78.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_80.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_83.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_84.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_86.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_94.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "patches/Pa_95.bmp",
+      "true_class": "patches",
+      "unpruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      },
+      "pruned_predictions": {
+        "72": "patches",
+        "82": "patches",
+        "92": "patches"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_105.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_111.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_112.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_113.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_119.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_121.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_123.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_126.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_130.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_132.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_142.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_149.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_151.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_168.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_173.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_175.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_178.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_18.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_180.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_184.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_185.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_191.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_194.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_203.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_208.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_215.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_218.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_22.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_238.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_246.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_249.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_252.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_260.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_262.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_272.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_283.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_287.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_288.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_296.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_31.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_34.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_38.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_4.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_42.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_48.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_5.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_51.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_53.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_56.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_62.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_63.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_73.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_74.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_75.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_76.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_78.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_87.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_91.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_95.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "inclusion"
+      },
+      "pruned_predictions": {
+        "72": "inclusion",
+        "82": "inclusion",
+        "92": "inclusion"
+      }
+    },
+    {
+      "image": "pitted_surface/PS_98.bmp",
+      "true_class": "pitted_surface",
+      "unpruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      },
+      "pruned_predictions": {
+        "72": "pitted_surface",
+        "82": "pitted_surface",
+        "92": "pitted_surface"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_103.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_104.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_108.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_110.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_116.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_121.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_127.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_135.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_157.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_174.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_175.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_178.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_18.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_180.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_181.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_185.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_193.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_194.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_200.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_208.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_22.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_226.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_231.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_234.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_238.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_24.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_240.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_243.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_245.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_246.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_247.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_249.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_250.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_253.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_254.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_263.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_264.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_268.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_271.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_272.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_278.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_280.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_282.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_284.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_294.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_295.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_298.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_40.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_41.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_55.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_57.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_58.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_6.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_66.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_71.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_77.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_83.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_84.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_96.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "rolled-in_scale/RS_99.bmp",
+      "true_class": "rolled-in_scale",
+      "unpruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      },
+      "pruned_predictions": {
+        "72": "rolled-in_scale",
+        "82": "rolled-in_scale",
+        "92": "rolled-in_scale"
+      }
+    },
+    {
+      "image": "scratches/Sc_1.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_103.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_112.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_120.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_121.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_124.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_125.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_133.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_137.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_153.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_154.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_157.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_16.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_160.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_161.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_163.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_166.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_173.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_184.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_186.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_187.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_189.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_192.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_195.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_197.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_206.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_207.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_212.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_217.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_22.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_226.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_237.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_243.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_253.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_256.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_260.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_261.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_263.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_265.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_268.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_270.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_271.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_277.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_279.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_29.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_30.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_31.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_39.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_51.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_54.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_59.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_6.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_62.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_64.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_67.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_71.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_73.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_75.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_90.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    },
+    {
+      "image": "scratches/Sc_96.bmp",
+      "true_class": "scratches",
+      "unpruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      },
+      "pruned_predictions": {
+        "72": "scratches",
+        "82": "scratches",
+        "92": "scratches"
+      }
+    }
+  ]
+}

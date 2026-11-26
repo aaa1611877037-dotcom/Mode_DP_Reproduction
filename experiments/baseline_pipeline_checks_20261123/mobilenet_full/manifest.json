@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "config": {
+    "model": "mobilenetv3",
+    "seed": 42,
+    "epochs": 2,
+    "learning_rate": 0.001,
+    "dataset_provenance": {
+      "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+      "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+      "counts": {
+        "train": 1080,
+        "val": 360,
+        "test": 360
+      },
+      "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+    },
+    "initialization": "random; torchvision weights=None",
+    "optimizer": "SGD without momentum or weight decay",
+    "batch_size": 16,
+    "image_size": 299,
+    "best_policy": "highest validation accuracy; earliest epoch breaks accuracy ties",
+    "data": "train and validation model evaluation only; test files hashed for provenance",
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti"
+    }
+  },
+  "completed_epochs": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.781668687749792,
+      "train_accuracy": 0.23148148148148148,
+      "validation_loss": 1.7918201658460828,
+      "validation_accuracy": 0.16666666666666666
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.761845213395578,
+      "train_accuracy": 0.2657407407407407,
+      "validation_loss": 1.7918516318003337,
+      "validation_accuracy": 0.16666666666666666
+    }
+  ],
+  "best": {
+    "epoch": 1,
+    "validation_accuracy": 0.16666666666666666,
+    "validation_loss": 1.7918201658460828
+  },
+  "resume_checkpoint": "experiments\\baseline_pipeline_checks_20261123\\mobilenet_full\\checkpoints\\latest.pth",
+  "best_checkpoint": "experiments\\baseline_pipeline_checks_20261123\\mobilenet_full\\checkpoints\\best_final.pth",
+  "complexity": {
+    "parameters": {
+      "total": 4209718,
+      "trainable": 4209718
+    },
+    "flops": 802234784,
+    "convention": "per-image Conv2d and Linear; two operations per MAC; excludes BN, activation, pooling and bias"
+  }
+}

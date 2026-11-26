@@ -1,4 +1,4 @@
-"""Resume-safe exploratory retraining of a fixed grouped-pruning knee.
+"""Resume-safe retraining of a fixed grouped-pruning knee or all-channel control.
 
 Uses the representative trained checkpoint from an explicitly selected search
 result, rather than claiming that a multi-seed mean is itself a model. Never
@@ -55,6 +55,23 @@ def restore_rng_state(state, train_loader):
     train_loader.generator.set_state(state["train_loader_generator"])
 
 
+def unpruned_search_source(search, scoring_seed):
+    """Find the original all-channel candidate with the matched warm-up seed."""
+    evaluations = json.loads((Path(search) / "evaluations.json").read_text(encoding="utf-8"))
+    candidates = [row for row in evaluations if row["parent_name"] is None
+                  and row["genome"] and all(gene == 1 for gene in row["genome"])]
+    if len(candidates) != 1:
+        raise ValueError("Expected exactly one original all-channel candidate")
+    candidate = candidates[0]
+    runs = [row for row in candidate["seed_runs"] if row["seed"] == scoring_seed]
+    if len(runs) != 1:
+        raise ValueError(f"Expected one all-channel checkpoint with scoring seed {scoring_seed}")
+    source = runs[0]
+    if checkpoint_sha256(source["checkpoint"]) != source["checkpoint_sha256"]:
+        raise ValueError("All-channel source checkpoint differs from the search record")
+    return candidate, source
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--parent", default="experiments/paper_mode_dp/seed_42/checkpoints/final_deepened_parent.pth")
@@ -64,6 +81,8 @@ def main():
     parser.add_argument("--seed", type=int, default=72)
     parser.add_argument("--epochs", type=int, default=200)
     parser.add_argument("--lr", type=float, default=0.0001)
+    parser.add_argument("--unpruned-control", action="store_true",
+                        help="Start from the all-channel search candidate at the knee's scoring seed.")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--max-epochs-this-run", type=int, help="Optional pause after N epochs (for controlled resumption checks).")
     args = parser.parse_args()
@@ -80,10 +99,16 @@ def main():
     source_path = Path(summary["selected_checkpoint"])
     if source_path != Path(selected["checkpoint"]):
         raise ValueError("Search knee checkpoint does not match selected candidate")
+    scoring_seed = selected["representative_seed"]
+    if args.unpruned_control:
+        selected, control = unpruned_search_source(search, scoring_seed)
+        source_path = Path(control["checkpoint"])
+        if len(control["history"]) != config["epochs"]:
+            raise ValueError("All-channel warm-up epoch count differs from the search configuration")
     model, source = load_group_checkpoint(args.parent, source_path, DEVICE)
     require_compatible(source.get("dataset_provenance"), data_provenance, "Search checkpoint")
-    if source["genome"] != selected["genome"]:
-        raise ValueError("Knee genome and checkpoint do not match")
+    if source["genome"] != selected["genome"] or (args.unpruned_control and source["seed"] != scoring_seed):
+        raise ValueError("Source checkpoint does not match the candidate genome or scoring seed")
     source_hash = checkpoint_sha256(source_path)
     output = Path(args.output_dir)
     if args.resume:
@@ -110,6 +135,15 @@ def main():
         "scope": "exploratory small-search knee, not full paper MODE-DP",
         "resume_checkpoint_trust": "latest.pth contains Python/NumPy RNG state; load trusted local file only",
     }
+    if args.unpruned_control:
+        run_config.pop("selected_knee")
+        run_config.pop("source_selection_score")
+        run_config.update({
+            "source_candidate": selected["name"], "source_representative_seed": scoring_seed,
+            "source_validation_accuracy": control["validation_accuracy"],
+            "matched_knee": summary["selected_knee"], "warmup_epochs": config["epochs"],
+            "warmup_learning_rate": config["lr"], "scope": "unpruned matched-budget control",
+        })
     set_seed(args.seed)
     train_loader, val_loader = get_dataloaders(seed=args.seed, data_dir=args.data_dir)
     optimizer = torch.optim.SGD(model.parameters(), lr=args.lr)
@@ -131,6 +165,9 @@ def main():
         initial = state["initial_validation"]
     else:
         loss, accuracy = evaluate(model, val_loader, criterion, DEVICE)
+        if args.unpruned_control and (abs(accuracy - control["validation_accuracy"]) > 1e-12
+                                     or abs(loss - control["validation_loss"]) > 1e-7):
+            raise ValueError("All-channel source does not reproduce the recorded validation metrics")
         initial = {"loss": loss, "accuracy": accuracy}
         history, completed = [], 0
         best = {"epoch": 0, "validation_accuracy": accuracy, "validation_loss": loss}

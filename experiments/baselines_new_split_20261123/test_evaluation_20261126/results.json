@@ -1,0 +1,859 @@
+{
+  "status": "complete",
+  "dataset_provenance": {
+    "path": "G:\\study\\MODE-DP-Reproduction\\datasets\\NEU-CLS-split-exact-groups-20261121",
+    "sha256": "b48bdd712798921e266bad480786ac668b9e981711e0770412ca145b0feb60cb",
+    "counts": {
+      "train": 1080,
+      "val": 360,
+      "test": 360
+    },
+    "classes": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled-in_scale",
+      "scratches"
+    ],
+    "fingerprint": "sha256 of sorted split-relative image paths and file SHA-256 digests"
+  },
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "test_samples": 360,
+  "baselines": [
+    {
+      "model": "resnet50",
+      "seed": 42,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_42\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_42\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "6c841b0b9c00df99e3b899b618a07caf3841076a75aa2d1c0a38148000d03162",
+      "best": {
+        "epoch": 200,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.07629473172904302
+      },
+      "test_accuracy": 0.9638888888888889,
+      "test_correct": 347,
+      "test_loss": 0.09974370205309242,
+      "macro_f1": 0.9639278058750488,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          60,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          57,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          53,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          57
+        ]
+      ],
+      "parameters": 23520326,
+      "flops": 15251265024,
+      "paired_with_parent": {
+        "both_correct": 344,
+        "parent_only_correct": 11,
+        "both_incorrect": 2,
+        "prediction_changes": 14,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "resnet50",
+      "seed": 52,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_52\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_52\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "7ad3bda896cb0a4e930ce8c64af00cdcf4f0efe812cef86491668a6ec8cbeb24",
+      "best": {
+        "epoch": 162,
+        "validation_accuracy": 0.9666666666666667,
+        "validation_loss": 0.10743568043948876
+      },
+      "test_accuracy": 0.9666666666666667,
+      "test_correct": 348,
+      "test_loss": 0.11604010787689023,
+      "macro_f1": 0.9668830867047137,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          57,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          59,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          56,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          56
+        ]
+      ],
+      "parameters": 23520326,
+      "flops": 15251265024,
+      "paired_with_parent": {
+        "both_correct": 345,
+        "parent_only_correct": 10,
+        "both_incorrect": 2,
+        "prediction_changes": 13,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "resnet50",
+      "seed": 62,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_62\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\resnet50\\seed_62\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "426a63e3a74344657e4343ccd122b78a191cd0880df71d095590bb2826b63b75",
+      "best": {
+        "epoch": 145,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.09328443478896387
+      },
+      "test_accuracy": 0.9583333333333334,
+      "test_correct": 345,
+      "test_loss": 0.1109580342968305,
+      "macro_f1": 0.9583780088322583,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          58,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          56,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          55,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          56
+        ]
+      ],
+      "parameters": 23520326,
+      "flops": 15251265024,
+      "paired_with_parent": {
+        "both_correct": 343,
+        "parent_only_correct": 12,
+        "both_incorrect": 3,
+        "prediction_changes": 14,
+        "baseline_only_correct": 2
+      }
+    },
+    {
+      "model": "mobilenetv3",
+      "seed": 42,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_42\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_42\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "857e5797030055a103ce896af936f20ee6c6831543f84c2285e2192a41b63010",
+      "best": {
+        "epoch": 194,
+        "validation_accuracy": 0.9861111111111112,
+        "validation_loss": 0.05915625753502051
+      },
+      "test_accuracy": 0.9805555555555555,
+      "test_correct": 353,
+      "test_loss": 0.06326343915942642,
+      "macro_f1": 0.9806674806674808,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          60,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          56,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          57
+        ]
+      ],
+      "parameters": 4209718,
+      "flops": 802234784,
+      "paired_with_parent": {
+        "both_correct": 350,
+        "parent_only_correct": 5,
+        "both_incorrect": 2,
+        "prediction_changes": 8,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "mobilenetv3",
+      "seed": 52,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_52\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_52\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "9fcc0e2ea98b057eb6318a214a990d4e06a85a8ddf3ab1327b1f6d889f5759f0",
+      "best": {
+        "epoch": 160,
+        "validation_accuracy": 0.9777777777777777,
+        "validation_loss": 0.2590344582994779
+      },
+      "test_accuracy": 0.9722222222222222,
+      "test_correct": 350,
+      "test_loss": 0.24425989236268733,
+      "macro_f1": 0.972159584532751,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          59,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          58,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          5,
+          2,
+          0,
+          0,
+          53
+        ]
+      ],
+      "parameters": 4209718,
+      "flops": 802234784,
+      "paired_with_parent": {
+        "both_correct": 347,
+        "parent_only_correct": 8,
+        "both_incorrect": 2,
+        "prediction_changes": 11,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "mobilenetv3",
+      "seed": 62,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_62\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\mobilenetv3\\seed_62\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "60abcd03a756eb5a28856f1b198f968125b3e6c4cc68df5d8c7d8a4c849e88cc",
+      "best": {
+        "epoch": 164,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.16321701945530043
+      },
+      "test_accuracy": 0.9722222222222222,
+      "test_correct": 350,
+      "test_loss": 0.18387555873228445,
+      "macro_f1": 0.9722179869447084,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          57,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          58,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          59,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          59,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          57
+        ]
+      ],
+      "parameters": 4209718,
+      "flops": 802234784,
+      "paired_with_parent": {
+        "both_correct": 347,
+        "parent_only_correct": 8,
+        "both_incorrect": 2,
+        "prediction_changes": 11,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "densenet121",
+      "seed": 42,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_42\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_42\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "209d8ec7464e4afe67b991c072294ec82a2a4180ceb924157dfed52dc8549186",
+      "best": {
+        "epoch": 186,
+        "validation_accuracy": 0.9888888888888889,
+        "validation_loss": 0.04875094044643144
+      },
+      "test_accuracy": 0.9833333333333333,
+      "test_correct": 354,
+      "test_loss": 0.043372118224700294,
+      "macro_f1": 0.9833321758455448,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          57,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          59,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          58,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          60
+        ]
+      ],
+      "parameters": 6960006,
+      "flops": 9873327616,
+      "paired_with_parent": {
+        "both_correct": 351,
+        "parent_only_correct": 4,
+        "both_incorrect": 2,
+        "prediction_changes": 7,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "densenet121",
+      "seed": 52,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_52\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_52\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "4549bf24dea793a89d2fe36e19fef9ea24ff404b67e35f704691937725840567",
+      "best": {
+        "epoch": 142,
+        "validation_accuracy": 0.9833333333333333,
+        "validation_loss": 0.06512309337655703
+      },
+      "test_accuracy": 0.9861111111111112,
+      "test_correct": 355,
+      "test_loss": 0.05336546969806982,
+      "macro_f1": 0.9861323313989533,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          59,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          58,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          59,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          59
+        ]
+      ],
+      "parameters": 6960006,
+      "flops": 9873327616,
+      "paired_with_parent": {
+        "both_correct": 352,
+        "parent_only_correct": 3,
+        "both_incorrect": 2,
+        "prediction_changes": 6,
+        "baseline_only_correct": 3
+      }
+    },
+    {
+      "model": "densenet121",
+      "seed": 62,
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_62\\manifest.json",
+      "checkpoint": "G:\\study\\MODE-DP-Reproduction\\experiments\\baselines_new_split_20261123\\densenet121\\seed_62\\checkpoints\\best_final.pth",
+      "checkpoint_sha256": "b7bdef6024584bae05cf0748389231dde482ac548f909598b9dfcdbfa6b5875c",
+      "best": {
+        "epoch": 130,
+        "validation_accuracy": 0.9861111111111112,
+        "validation_loss": 0.07227219318479507
+      },
+      "test_accuracy": 0.9833333333333333,
+      "test_correct": 354,
+      "test_loss": 0.05105960168617053,
+      "macro_f1": 0.9833518127548109,
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          59,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          59,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          59,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          57
+        ]
+      ],
+      "parameters": 6960006,
+      "flops": 9873327616,
+      "paired_with_parent": {
+        "both_correct": 350,
+        "parent_only_correct": 5,
+        "both_incorrect": 1,
+        "prediction_changes": 9,
+        "baseline_only_correct": 4
+      }
+    }
+  ],
+  "baseline_summary": {
+    "resnet50": {
+      "test_accuracy": {
+        "mean": 0.962962962962963,
+        "sample_sd": 0.0042431256434776144
+      },
+      "macro_f1": {
+        "mean": 0.9630629671373403,
+        "sample_sd": 0.004317991076393441
+      }
+    },
+    "mobilenetv3": {
+      "test_accuracy": {
+        "mean": 0.975,
+        "sample_sd": 0.004811252243246864
+      },
+      "macro_f1": {
+        "mean": 0.9750150173816468,
+        "sample_sd": 0.004895263895716662
+      }
+    },
+    "densenet121": {
+      "test_accuracy": {
+        "mean": 0.9842592592592593,
+        "sample_sd": 0.0016037507477490189
+      },
+      "macro_f1": {
+        "mean": 0.9842721066664363,
+        "sample_sd": 0.0016110317947366129
+      }
+    }
+  },
+  "unpruned_parent": {
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\formal_seed_42\\checkpoints\\final_deepened_parent.pth",
+    "checkpoint_sha256": "09a793718e4fc218abf5b6a74c22f9bff7cfd46169b74bab78592082a9718f75",
+    "validation_accuracy": 0.9805555555555555,
+    "validation_loss": 0.08449795337186919,
+    "test_accuracy": 0.9861111111111112,
+    "test_loss": 0.06320236186600393,
+    "macro_f1": 0.9861101465379539,
+    "confusion_matrix": [
+      [
+        60,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        57,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        60,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        58,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        60,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        60
+      ]
+    ],
+    "parameters": 949091,
+    "flops": 4644409730
+  },
+  "pruned_runs": [
+    {
+      "seed": 72,
+      "checkpoint_sha256": "c890cc0038d07842301bfc95af15cfd29cd396a1b7b868a6bbfa0bd4de74ecd4",
+      "test_accuracy": 0.9944444444444445,
+      "macro_f1": 0.9944429008057795,
+      "flops": 3796266576,
+      "parameters": 776174,
+      "paired_counts": {
+        "both_correct": 355,
+        "parent_only_correct": 0,
+        "pruned_only_correct": 3,
+        "both_incorrect": 2,
+        "prediction_changes": 3
+      }
+    },
+    {
+      "seed": 82,
+      "checkpoint_sha256": "bd637cf973b7eb335d7334fe38d3ae607d63d82be0410def8905fc55ffed5c70",
+      "test_accuracy": 0.9861111111111112,
+      "macro_f1": 0.9861109181964798,
+      "flops": 3796266576,
+      "parameters": 776174,
+      "paired_counts": {
+        "both_correct": 354,
+        "parent_only_correct": 1,
+        "pruned_only_correct": 1,
+        "both_incorrect": 4,
+        "prediction_changes": 2
+      }
+    },
+    {
+      "seed": 92,
+      "checkpoint_sha256": "3965dbd9f0c3de02b3a1d2ac82a88285a0e07762f9e370f13cf750ba828a7d36",
+      "test_accuracy": 0.9888888888888889,
+      "macro_f1": 0.9888888888888889,
+      "flops": 3796266576,
+      "parameters": 776174,
+      "paired_counts": {
+        "both_correct": 355,
+        "parent_only_correct": 0,
+        "pruned_only_correct": 1,
+        "both_incorrect": 4,
+        "prediction_changes": 1
+      }
+    }
+  ],
+  "pruned_summary": {
+    "test_accuracy": {
+      "mean": 0.9898148148148148,
+      "sample_sd": 0.0042431256434776144
+    },
+    "macro_f1": {
+      "mean": 0.9898142359637161,
+      "sample_sd": 0.00424236773006377
+    }
+  },
+  "reference": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paired_parent_pruned_20261123\\results.json",
+  "predictions": "predictions.json"
+}

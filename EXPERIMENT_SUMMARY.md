@@ -825,3 +825,665 @@ separate exploratory deviation from the paper and does not establish a formal
 paper-parameter reproduction. Next investigate the paper-rate behavior while
 preserving the paper branch, and compare candidate ranking and trade-offs under
 matched fixed evaluation budgets before any full-scale search.
+
+## Matched low-rate MODE pilot (2026-11-23)
+
+Ran a seed-42 exploratory low-rate search on the new split using the same parent, initial population and settings as the 2026-11-21 paper-rate pilot, except SGD learning rate 0.0001 instead of 0.01. Both used 4 individuals, one generation and 3 candidate-training epochs, floor+clip, and train/validation scoring. The parent SHA-256 and dataset fingerprint matched. All 8 candidate-slot genomes, including offspring, were verified identical between these two particular runs; one genome is duplicated, so they do not represent 8 distinct architectures.
+
+| Candidate | SGD 0.01 final validation | SGD 0.0001 final validation | GFLOPs |
+| --- | ---: | ---: | ---: |
+| g000_i000 | 31.94% | 97.22% | 4.6444 |
+| g000_i001 | 40.83% | 90.56% | 3.8267 |
+| g000_i002 | 58.33% | 93.06% | 3.5491 |
+| g000_i003 | 45.00% | 95.00% | 3.7973 |
+| g001_i000 | 42.22% | 97.78% | 4.5971 |
+| g001_i001 | 53.89% | 91.39% | 3.7220 |
+| g001_i002 | 47.22% | 93.33% | 3.4280 |
+| g001_i003 | 45.00% | 95.00% | 3.7973 |
+
+Initial-population accuracy ranking changed from i002 > i003 > i001 > i000 at 0.01 to i000 > i003 > i002 > i001 at 0.0001. The paper-rate knee was g000_i002 (58.33%, 3.5491 GFLOPs); the low-rate knee was g001_i000 (97.78%, 4.5971 GFLOPs), with different compute/accuracy trade-offs. The low-rate knee checkpoint was reloaded, its validation accuracy, loss (0.1007931254) and FLOPs (4,597,086,004) matched, and selection and knee calculations were independently reproduced. Mean candidate wall times were approximately 31.73 and 26.60 seconds, respectively; this was not a controlled hardware timing benchmark.
+
+These are fixed three-epoch validation scores from one training seed and one split; the search is tiny, and 0.0001 is not the paper candidate learning rate. No test-set predictions were made; dataset identity checks read file bytes only. No conclusion about full-search or final-model superiority follows. Outputs: experiments/paper_mode_dp/split_exact_groups_20261121/low_lr_paired_pilot_seed42_20261123/.
+
+## Fixed initial candidates, paired training seeds (2026-11-23)
+
+Compared the four pre-existing initial-population genomes under SGD 0.01 and
+0.0001 for three epochs with training seeds 42, 52 and 62. All runs use the
+same seed-42 deepened parent, dataset split, fixed masks, data/augmentation
+seed and final-epoch validation protocol. Seed-42 scores and checkpoint hashes
+were reused from the two prior paired pilots; 16 additional runs were trained
+for seeds 52/62. Initial masks, parent hashes, dataset fingerprints, source
+checkpoint hashes and per-structure FLOPs were checked. No model was evaluated
+on the test split; dataset fingerprinting reads test files only for identity.
+
+| Initial candidate | GFLOPs | LR 0.01: val mean ± sample SD | LR 0.0001: val mean ± sample SD |
+| --- | ---: | ---: | ---: |
+| g000_i000, unpruned | 4.6444 | 33.43% ± 15.33 pp | 97.31% ± 0.16 pp |
+| g000_i001 | 3.8267 | 46.76% ± 16.38 pp | 91.20% ± 0.70 pp |
+| g000_i002 | 3.5491 | 40.74% ± 17.23 pp | 90.56% ± 2.27 pp |
+| g000_i003 | 3.7973 | 40.46% ± 8.10 pp | 92.13% ± 2.78 pp |
+
+Accuracy-mean rankings were i001 > i002 > i003 > i000 at 0.01 and i000 >
+i003 > i001 > i002 at 0.0001. For this fixed four-candidate set and objectives
+mean validation error/FLOPs, the nondominated sets were {i001, i002} and
+{i000, i002, i003}; preference [1, 2] would pick i001 and i000 respectively.
+This is a retrospective decision on four candidates, not a new MODE search.
+One newly trained checkpoint from each learning-rate branch was reloaded and
+its validation accuracy, loss and FLOPs reproduced. The completed-run resume
+check preserved all 24 recorded runs and verified checkpoint hashes; the 21
+existing unit tests passed. Records:
+`experiments/paper_mode_dp/split_exact_groups_20261121/fixed_candidates_multiseed_20261123/results.json`.
+
+The original seed-42 architecture and three training seeds share one data split;
+the candidates were previously exposed to the same validation set. These are
+not independent architecture searches or new holdout datasets, and three seeds
+do not establish generalization. The exploratory low learning rate is not the
+paper rate. The older epoch-by-epoch diagnostic consumes validation iterators
+between epochs; its results are a different protocol and must not be mixed
+with this final-epoch-only candidate scoring.
+
+## Two-generation multi-seed exploratory MODE search (2026-11-23)
+
+Ran seed-42 search on the new split and its from-scratch deepened parent with
+population 4, 2 generations, SGD 0.0001, 3 candidate-training epochs,
+F0=0.4, Cr=0.1, floor+clip, initial keep probability 0.9 and candidate scoring
+seeds 42/52/62. Candidate objectives are mean final-epoch validation error and
+FLOPs. This is exploratory: the candidate rate differs from the paper's 0.01,
+and the search is much smaller than 30 individuals and 40 generations. The
+paper-rate pilot remains separately recorded. Data identity includes test-file
+hashes, but model training and evaluation used train/validation only.
+
+Twelve candidate slots were processed, with 10 distinct fresh evaluations
+(30 model fine-tunings) and two identical-genome reuses. Final population:
+
+| Candidate | Mean validation ± sample SD | GFLOPs | Parameters |
+| --- | ---: | ---: | ---: |
+| g001_i000 | 97.41% ± 0.32 pp | 4.5971 | 929,442 |
+| g002_i000, duplicate of g001_i000 | 97.41% ± 0.32 pp | 4.5971 | 929,442 |
+| g002_i001 | 81.94% ± 19.01 pp | 3.4011 | 724,538 |
+| g002_i002, selected knee | 92.69% ± 1.70 pp | 3.7963 | 776,174 |
+
+The knee's per-seed validation scores were 93.06%, 90.83% and 94.17%; seed 42
+is the representative checkpoint because it is closest to the mean, not a
+model that represents the average. Relative to the 949,091-parameter,
+4.6444-GFLOP parent, its parameters and counted FLOPs are approximately 18.22%
+and 18.26% lower respectively. The 92.69% value is a validation mean after
+three epochs, not a test score or a post-200-epoch retraining result.
+
+The three knee checkpoints were independently reloaded; validation accuracy,
+loss and FLOPs matched, as did the recomputed mean. Both generations' paired
+selection, nondominated front and knee were recomputed from the saved records.
+The four initial masks' per-seed scores exactly matched the prior fixed-mask
+experiment. The final front has four entries but only three distinct masks due
+to a duplicate; diversity remains a concern, and duplicate reuse relies on
+deterministic training under the same setup. These results are for one search
+seed, one deepening parent and one split; three candidate fine-tuning seeds are
+not independent architecture searches or independent data splits. Records:
+`experiments/paper_mode_dp/split_exact_groups_20261121/group_mode_multiseed_2gen_low_20261123/`.
+
+## New-seed knee stability check (2026-11-23)
+
+Fixed the two-generation search knee `g002_i002` and initialized each run by
+physically pruning the original, unpruned deepening parent; the previously
+fine-tuned search checkpoints were not the training starting weights. Three
+training seeds 72/82/92, disjoint from the search scoring seeds 42/52/62, used
+SGD 0.0001 for three epochs on the same training and validation split.
+
+| Training seed | Validation epoch 1 | Epoch 2 | Epoch 3 |
+| ---: | ---: | ---: | ---: |
+| 72 | 91.11% | 90.00% | 92.22% |
+| 82 | 90.83% | 91.94% | 93.06% |
+| 92 | 88.89% | 93.61% | 93.61% |
+
+The fixed final-epoch mean was 92.96% ± 0.70 percentage points (sample SD),
+versus 92.69% ± 1.70 pp for the search scoring seeds. All three final
+checkpoints were reloaded and reproduced validation accuracy, loss and FLOPs.
+Each intermediate validation observation preserves Python, NumPy, Torch, CUDA
+and train-loader RNG states. A separate seed-72 run without intermediate
+validation produced exactly the same final model tensors; the 22 existing
+tests, including an RNG-restoration test, passed. Source search, parent and
+dataset provenance checks were added to `validate_group_knee_independent.py`.
+
+These are new training seeds, not a new dataset split or an independently
+searched architecture; the knee was selected on the same validation data.
+Prior projects also used some of these seed numbers on another split. No test
+predictions were made and the result is not a 200-epoch retrained model.
+Records:
+`experiments/paper_mode_dp/split_exact_groups_20261121/group_knee_independent_20261123/results.json`.
+
+## New-split knee retraining (completed 2026-11-23)
+
+Started 200-epoch retraining of `g002_i002` from the completed two-generation
+exploratory MODE search. The starting weights are its representative seed-42
+search checkpoint (the closest individual score to the search mean), not an
+average of model weights. Training uses seed 72 and SGD 0.0001, with train and
+validation only; seed 72 was already used in the preceding short stability
+check. Best checkpoint selection uses validation accuracy, with loss as a
+tiebreaker, including the initial epoch-0 checkpoint.
+
+At launch, PID 25920 was active, an epoch-level resume checkpoint existed and
+stderr was empty. By the fifth epoch the recorded best validation accuracy was
+96.39%; this is an early observation, not a completed result. Current progress
+is in `experiments/paper_mode_dp/split_exact_groups_20261121/knee_retrain_seed72_20261123/manifest.json`;
+logs are alongside that directory. The process may finish or stop after this
+record was written; verify process identity and manifest for current status.
+Each completed epoch saves optimizer and RNG states to `latest.pth`; checkpoints
+are excluded from Git and require separate backup. Dataset fingerprints read
+test files for identity, but no test-set model evaluation is performed by this
+training. The run uses a small-search exploratory model, not full MODE-DP.
+
+The run completed all 200 epochs; stderr was empty. The best validation
+checkpoint was epoch 148: 99.44% (358/360) accuracy and 0.0342976987 loss.
+The last epoch's validation accuracy was 98.89%. Reloading the final best
+checkpoint reproduced the best validation accuracy and loss, with 776,174
+parameters and 3.7963 GFLOPs. The data fingerprint, original parent and
+representative source hashes, and saved checkpoint metadata matched the
+retraining manifest. Final checkpoint SHA-256:
+`c890cc0038d07842301bfc95af15cfd29cd396a1b7b868a6bbfa0bd4de74ecd4`.
+
+This is one validation-selected retraining seed, using a validation set that
+also guided architecture selection, and seed 72 was used in a previous
+short-run diagnostic. It is not a test accuracy, an independently searched
+architecture or a full paper-scale result. No model was evaluated on the test
+split as part of the retraining or checkpoint verification.
+
+## Additional new-split knee retraining seeds (completed 2026-11-23)
+
+Started sequential 200-epoch retraining for seeds 82 and 92 using the same
+selected knee, representative seed-42 search checkpoint, data fingerprint,
+learning rate and other settings as the completed seed-72 run. Both seeds were
+already used in the preceding three-epoch stability diagnostic. Seed 82 runs
+first; seed 92 starts only after seed 82 finishes and its manifest is checked.
+This is a fixed-structure, fixed-split training-seed comparison, not independent
+architecture search or an independent dataset. The launcher does not evaluate
+the test set; fingerprint checks read test-file bytes only.
+
+At launch, launcher PID 23916 and seed-82 PID 18060 were active. Seed 82 had
+completed four epochs, its best validation accuracy was 95.28%, its epoch-level
+resume checkpoint existed, and both error logs were empty. This is only an
+early observation; inspect the manifest and process identity for current status.
+Progress is recorded at
+`experiments/paper_mode_dp/split_exact_groups_20261121/knee_retrain_multiseed_20261123/progress.json`.
+If interrupted, individual training can be resumed from its epoch checkpoint;
+the sequential launcher itself does not automatically resume its queue.
+
+Both additional runs completed all 200 epochs; launcher and child stderr logs
+were empty. The final validation-selected checkpoints for all three seeds were
+reloaded and reproduced their recorded validation accuracy, loss and FLOPs;
+the parent/source hashes, checkpoint metadata, data fingerprint and retraining
+settings matched. Each model has 776,174 parameters and 3.7963 GFLOPs.
+
+| Retraining seed | Best epoch | Best validation accuracy | Validation loss | Epoch-200 validation accuracy |
+| ---: | ---: | ---: | ---: | ---: |
+| 72 | 148 | 99.44% (358/360) | 0.03430 | 98.89% |
+| 82 | 67 | 99.72% (359/360) | 0.04566 | 99.17% |
+| 92 | 190 | 99.72% (359/360) | 0.02466 | 99.17% |
+
+The best-epoch validation accuracy mean is 99.63% ± 0.16 percentage points
+(sample SD). Best epochs were selected on the same validation set used during
+the preceding search, so this can be optimistic and is not test accuracy.
+The runs share the same fixed architecture, initial representative weights and
+data split; they are not independent searches or data splits. No model was
+evaluated on the test split during these runs or the reload verification.
+
+## Fixed-knee three-seed test evaluation (2026-11-23)
+
+After all three 200-epoch retrainings completed, fixed their validation-selected
+checkpoints, hashes, dataset fingerprint and evaluation metrics in
+`experiments/paper_mode_dp/split_exact_groups_20261121/knee_retrain_test_protocol_20261123.json`.
+Evaluated every fixed checkpoint on the same new-split test set; no checkpoint
+was selected based on these test results. Each checkpoint reproduced its best
+validation accuracy and loss before test evaluation. Source and data hashes,
+model identity and confusion matrix counts were verified.
+
+| Retraining seed | Test accuracy | Test macro F1 |
+| ---: | ---: | ---: |
+| 72 | 99.44% (358/360) | 0.9944 |
+| 82 | 98.61% (355/360) | 0.9861 |
+| 92 | 98.89% (356/360) | 0.9889 |
+
+Test accuracy mean was 98.98% ± 0.42 percentage points (sample SD); macro F1
+mean was 0.9898 ± 0.0042 (sample SD). The models each have 776,174 parameters
+and 3.7963 GFLOPs. Their 200-epoch checkpoints, test reports and confusion
+matrices are retained locally; aggregate metadata is in
+`experiments/paper_mode_dp/split_exact_groups_20261121/knee_retrain_test_aggregate_20261123.json`.
+
+The three retraining seeds share one validation-selected architecture, common
+initialization and the same test images; they are not independent searches or
+independent test splits. This dataset was already used in previous experiments,
+the split was derived from those same images, and source-coil independence and
+near-duplicate overlap remain unresolved. Thus this is not a fresh external
+blind test or a complete paper-scale reproduction. Comparison to historical
+baselines on the old split is not a paired test on the new split.
+
+## Same-split unpruned parent versus fixed pruning knee (2026-11-23)
+
+Evaluated the from-scratch seed-42 unpruned parent on the current split and
+re-evaluated the three already fixed, validation-selected pruned checkpoints
+using the identical deterministic preprocessing and test images. Prior pruned
+test accuracy, loss, macro F1, confusion matrices, hashes, FLOPs and parameter
+counts were reproduced. The parent also reproduced its recorded validation
+accuracy/loss before testing. Saved a row for each of the 360 test samples,
+including its relative filename, true class and each model's prediction, in
+`experiments/paper_mode_dp/split_exact_groups_20261121/paired_parent_pruned_20261123/predictions.json`.
+
+| Model | Test accuracy | Macro F1 | Parameters | GFLOPs |
+| --- | ---: | ---: | ---: | ---: |
+| Unpruned parent, deepening seed 42 | 98.61% (355/360) | 0.9861 | 949,091 | 4.6444 |
+| Pruned knee, retrain seed 72 | 99.44% (358/360) | 0.9944 | 776,174 | 3.7963 |
+| Pruned knee, retrain seed 82 | 98.61% (355/360) | 0.9861 | 776,174 | 3.7963 |
+| Pruned knee, retrain seed 92 | 98.89% (356/360) | 0.9889 | 776,174 | 3.7963 |
+
+On these same images, seed 72 corrected three parent mistakes and introduced
+no new mistakes; seed 82 corrected one and introduced one; seed 92 corrected
+one and introduced none. These counts were independently recomputed from the
+saved rows. Relative to the parent, the pruned architecture has 18.22% fewer
+parameters and 18.26% fewer counted Conv/Linear FLOPs. This is one unpruned
+parent compared with three correlated retrainings from its weights, not
+independent architecture searches; the observed differences of 0--3 test
+images do not establish general superiority or equivalence. The same 360 test
+images and prior validation-driven architecture selection were used; the
+dataset is not a fresh external holdout and source-coil independence remains
+unverified. ResNet/MobileNet/DenseNet historical baselines used the old split
+and still require from-scratch same-split training for a direct comparison.
+The comparison protocol and full results are in the same output directory.
+
+## Same-split baseline training queue (completed)
+
+Started sequential random-initialization baseline training on
+`datasets/NEU-CLS-split-exact-groups-20261121`: ResNet-50, MobileNetV3-Large
+and DenseNet-121, each with seeds 42/52/62, 200 epochs, batch size 16 and SGD
+0.001 without momentum or weight decay. Architecture initialization uses
+`weights=None`; train/evaluation resizing, augmentation and class mapping use
+the shared project pipeline. The best epoch is the first epoch reaching the
+highest validation accuracy. The input pipeline uses an explicitly seeded
+training DataLoader generator; older baseline scripts used a global generator,
+so these are newly defined runs, not exact repeats of the old script RNG stream.
+
+The queue fits and selects using only training and validation sets. Dataset
+fingerprinting reads the test files for identity, but does not compute test
+predictions. All nine baselines should be fixed before planning their common
+test evaluation. The unpruned and pruned models already have test results on
+this same reused dataset; it is not a fresh external blind holdout, and the
+source-coil / near-duplicate limitations remain.
+
+`train_baseline_new_split.py` saves full model, best state, optimizer and RNG
+states at each completed epoch; `run_baselines_new_split.py` runs the queue
+sequentially and supports `--resume` with the same settings. If a run stops
+before its first epoch checkpoint, inspect the isolated stage before restart.
+Existing model weights and datasets remain excluded from Git. A two-epoch
+MobileNetV3 continuous-versus-resume check produced identical histories, best
+states, final model tensors and loader-generator state; all three architecture
+output shapes and complexity profiles were checked and 24 unit tests passed.
+
+At launch, queue PID 15460 and ResNet-50 seed-42 PID 3100 were active. The
+first run had completed four epochs and saved an epoch checkpoint; error logs
+were empty. This is an early observation; inspect current process identity and
+`experiments/baselines_new_split_20261123/progress.json` for up-to-date status.
+
+All nine runs subsequently completed 200 epochs, with empty launcher and child
+error logs. All nine best checkpoints were independently reloaded: validation
+accuracy/loss, checkpoint hashes, dataset fingerprints, first-best epoch,
+model parameter counts and Conv/Linear FLOPs matched their manifests.
+
+| Model | Best validation accuracy: seed 42 / 52 / 62 | Mean ± sample SD | Parameters | GFLOPs |
+| --- | --- | ---: | ---: | ---: |
+| ResNet-50 | 98.33% / 96.67% / 98.33% | 97.78% ± 0.96 pp | 23,520,326 | 15.2513 |
+| MobileNetV3-Large | 98.61% / 97.78% / 98.33% | 98.24% ± 0.42 pp | 4,209,718 | 0.8022 |
+| DenseNet-121 | 98.89% / 98.33% / 98.61% | 98.61% ± 0.28 pp | 6,960,006 | 9.8733 |
+
+Each score is selected as the first epoch with the best validation accuracy
+among 200 epochs and can therefore be optimistic. The three seeds share a data
+split and these are validation metrics, not test results. No baseline test
+predictions were computed by training or this reload check. FLOPs count Conv2d
+and Linear at two operations per multiply-accumulate, excluding BN, activation,
+pooling and bias, the same convention used for the pruned D-DNN. The baselines
+are independently initialized; the three pruned-model retrainings share their
+source weights and structure, so their seed variability has a different scope.
+The existing test split is derived from previously used images and is not a
+fresh external blind test; source-coil independence remains unverified.
+
+## Same-split baseline test evaluation (2026-11-26)
+
+Evaluated the nine validation-selected checkpoints from the completed baseline
+queue. The protocol recorded their SHA-256 hashes before inference. Each model
+reproduced its validation accuracy, loss, parameters and FLOPs. Data fingerprint,
+class order and the 360 test image IDs and labels matched the parent/pruned
+comparison. All three seeds per baseline are included in the averages.
+
+| Model | Test accuracy seed 42 / 52 / 62 | Mean ± sample SD | Mean Macro F1 | Parameters | GFLOPs |
+| --- | --- | --- | ---: | ---: | ---: |
+| ResNet-50 | 96.39% / 96.67% / 95.83% | 96.30% ± 0.42 pp | 0.9631 | 23,520,326 | 15.2513 |
+| MobileNetV3-Large | 98.06% / 97.22% / 97.22% | 97.50% ± 0.48 pp | 0.9750 | 4,209,718 | 0.8022 |
+| DenseNet-121 | 98.33% / 98.61% / 98.33% | 98.43% ± 0.16 pp | 0.9843 | 6,960,006 | 9.8733 |
+| Unpruned D-DNN parent | 98.61% (single seed 42) | 98.61% | 0.9861 | 949,091 | 4.6444 |
+| Pruned D-DNN knee | 99.44% / 98.61% / 98.89% (retraining seeds 72 / 82 / 92) | 98.98% ± 0.42 pp | 0.9898 | 776,174 | 3.7963 |
+
+The pruned knee had the highest observed mean accuracy and the fewest
+parameters. MobileNetV3-Large had the lowest counted Conv2d/Linear FLOPs.
+The baselines start from random initialization, while the pruned seeds share
+a search checkpoint. The standard deviations describe training-seed variation
+on one test split. The matched-budget unpruned control is reported below.
+
+The [baseline evaluation](experiments/baselines_new_split_20261123/test_evaluation_20261126/results.json)
+includes per-run counts, confusion matrices and paired counts against the parent.
+Accuracy, Macro F1 and confusion matrices were recomputed from the
+[saved predictions](experiments/baselines_new_split_20261123/test_evaluation_20261126/predictions.json).
+The [protocol](experiments/baselines_new_split_20261123/test_evaluation_20261126/protocol.json)
+records the model and data identities. All 24 unit tests passed.
+
+## Matched-budget unpruned retraining control (2026-11-26)
+
+Started the unpruned control from `g000_i000_seed_42.pth`, the original
+all-channel individual of the same search that selected `g002_i002`. Both
+starting checkpoints inherit from the same deepened parent and have three
+warm-up epochs with scoring seed 42 and SGD 0.0001. The unpruned source has
+949,091 parameters and 4.6444 counted GFLOPs. It reproduces its original
+97.22% validation accuracy before retraining.
+
+The control queue takes training seeds 72, 82 and 92 and the 200-epoch
+protocol from the completed pruned queue, including SGD 0.0001 and selection
+by validation accuracy then loss, with epoch zero eligible. It checks
+source hashes and data provenance. Each seed starts from the same unpruned
+source. Model fitting and checkpoint selection use train/validation.
+The setup matches the training budget for this selected architecture pair.
+
+At launch, seed 72 had completed its first epoch and saved a resumable
+checkpoint. The launcher and seed 72 error logs were empty. Seeds 82 and 92
+were queued. See the [control progress](experiments/paper_mode_dp/split_exact_groups_20261121/unpruned_retrain_control_20261126/progress.json)
+for live status. The existing 24 unit tests passed.
+
+All three runs completed 200 epochs, and all launcher and child error logs
+were empty. The unpruned checkpoints reproduced their validation accuracy and
+loss. Checkpoint hashes, all-channel masks, parameter counts (949,091),
+FLOPs (4.6444 GFLOPs), and training settings were verified. Below are
+validation results for the matched retraining seeds.
+
+| Seed | Unpruned best epoch | Unpruned best accuracy and loss | Pruned best accuracy | Accuracy at epoch 200, both arms |
+| ---: | ---: | ---: | ---: | ---: |
+| 72 | 166 | 99.44% (358/360), 0.02999 | 99.44% (358/360) | 98.89% |
+| 82 | 199 | 99.44% (358/360), 0.03021 | 99.72% (359/360) | 99.17% |
+| 92 | 138 | 99.44% (358/360), 0.02942 | 99.72% (359/360) | 99.17% |
+
+Best validation accuracy was 99.44% ± 0.00 percentage points for the
+unpruned control and 99.63% ± 0.16 for the pruned arm (sample SD).
+The mean gap was 0.19 percentage points. The selected checkpoints used the
+same validation images as the search.
+
+### Matched-budget test evaluation (2026-11-26)
+
+Verified all six checkpoint hashes and the matched retraining settings before
+inference. The three unpruned checkpoints reproduced their validation scores
+and were evaluated on the same 360 test images as the three pruned
+checkpoints. Alignment used both image ID and ground-truth label. The pruned
+metrics were recomputed from the saved predictions.
+
+| Retraining seed | Unpruned test accuracy | Pruned test accuracy | Pruned minus unpruned | Unpruned-only correct / pruned-only correct |
+| ---: | ---: | ---: | ---: | ---: |
+| 72 | 99.44% (358/360) | 99.44% (358/360) | 0.00 pp | 1 / 1 |
+| 82 | 99.72% (359/360) | 98.61% (355/360) | −1.11 pp | 4 / 0 |
+| 92 | 99.44% (358/360) | 98.89% (356/360) | −0.56 pp | 2 / 0 |
+| Mean ± sample SD | 99.54% ± 0.16 pp | 98.98% ± 0.42 pp | −0.56 ± 0.56 pp | — |
+
+Mean Macro F1 was 0.9954 for the unpruned arm and 0.9898 for the pruned
+arm. Pruning reduced parameters from 949,091 to 776,174 (18.22%) and counted
+Conv2d/Linear FLOPs from 4.6444 to 3.7963 GFLOPs (18.26%). The paired scores
+describe the observed trade-off for one parent, one selected pruning mask and
+one fixed test split. The standard deviations describe variability across
+retraining seeds.
+
+Both arms' accuracy, Macro F1 and paired counts were independently recomputed
+from the saved test predictions. The existing 24 unit tests passed.
+[Frozen protocol](experiments/paper_mode_dp/split_exact_groups_20261121/unpruned_retrain_control_20261126/test_evaluation_20261126/protocol.json) ·
+[Results](experiments/paper_mode_dp/split_exact_groups_20261121/unpruned_retrain_control_20261126/test_evaluation_20261126/results.json) ·
+[Per-image predictions](experiments/paper_mode_dp/split_exact_groups_20261121/unpruned_retrain_control_20261126/test_evaluation_20261126/predictions.json)
+
+## Candidate learning-rate trajectory and BatchNorm diagnosis (2026-11-26)
+
+Replayed the all-channel candidate `g000_i000` and the fixed pruned
+candidate `g000_i002` from the same deepened parent. Both ran three epochs
+from inherited weights with plain SGD and learning rates 0.01 and 0.0001,
+each paired across seeds 42, 52 and 62. Measured validation before training
+and after each epoch. The validation and calibration iterators used separate
+random-number generators to preserve the training stream.
+
+| Candidate | SGD rate | Before training | Validation after epochs 1 / 2 / 3 | Validation loss after epochs 1 / 2 / 3 |
+| --- | ---: | ---: | --- | --- |
+| All-channel | 0.01 | 98.06% | 38.80% / 47.31% / 33.43% | 1.8316 / 2.4757 / 3.0540 |
+| All-channel | 0.0001 | 98.06% | 97.87% / 97.59% / 97.31% | 0.0798 / 0.0886 / 0.0904 |
+| Fixed pruned | 0.01 | 16.67% | 28.70% / 47.59% / 40.74% | 2.1786 / 1.7323 / 2.3892 |
+| Fixed pruned | 0.0001 | 16.67% | 87.69% / 87.96% / 90.56% | 0.5313 / 0.4707 / 0.3609 |
+
+Values are three-seed means. The 0.01 branch lost accuracy in the first
+epoch even with every channel retained. The pruned candidate began at 16.67%
+in both branches and recovered more slowly at 0.01. All 36 training-epoch
+records and all 12 final validation scores matched the final-only
+fixed-candidate comparison, with loss verified to an absolute tolerance of
+`1e-6`. Neither branch made test predictions.
+
+Each epoch also tested a copy of the trained model after resetting only
+BatchNorm running statistics. One unaugmented pass over the training split
+re-estimated the statistics using cumulative batch averages. This first pass
+preserved file order, which yielded 64 single-class batches out of 68.
+[Trajectory and sequential recalibration results](experiments/paper_mode_dp/split_exact_groups_20261121/candidate_lr_bn_diagnosis_20261126/results.json).
+
+To check batch composition, reloaded the 12 final checkpoints and matched
+their SHA-256 hashes and original validation scores. Re-estimated the
+statistics with the same unaugmented training images shuffled using the
+training seed plus 10,000. Both recalibration methods use the same trained
+parameters and differ in how the training images are batched.
+
+| Candidate | SGD rate | Original BatchNorm statistics | Sequential calibration | Shuffled calibration |
+| --- | ---: | ---: | ---: | ---: |
+| All-channel | 0.01 | 33.43% | 54.26% | 59.72% |
+| All-channel | 0.0001 | 97.31% | 57.04% | 97.04% |
+| Fixed pruned | 0.01 | 40.74% | 53.80% | 58.06% |
+| Fixed pruned | 0.0001 | 90.56% | 53.43% | 92.22% |
+
+Using shuffled batches, the mean gains at 0.01 were 26.30 percentage points
+for the all-channel candidate and 17.31 points for the pruned candidate.
+The corresponding cross-entropy losses fell from 3.0540 to 1.0440 and
+from 2.3892 to 1.0310. The 0.01 checkpoints still trailed the recalibrated
+0.0001 checkpoints by 37.31 and 34.17 percentage points. BatchNorm statistics
+therefore explain part of the drop for these candidates. The remainder calls
+for further investigation of the candidate training trajectory. The result
+covers one parent, two masks and three paired training seeds on a single
+validation split. All 24 existing unit tests passed.
+[Calibration batch-order comparison](experiments/paper_mode_dp/split_exact_groups_20261121/candidate_bn_calibration_order_20261126/results.json).
+
+## Candidate ranking and Pareto front after BatchNorm recalibration (2026-11-26)
+
+Reloaded all 24 final-epoch checkpoints from the fixed initial population
+(four masks, two learning rates and three seeds). Each checkpoint matched its
+recorded SHA-256, mask, original validation accuracy, loss and FLOPs. For
+each model, re-estimated BatchNorm running statistics using the same shuffled,
+unaugmented training pass as above (training seed plus 10,000), then evaluated
+the same validation images again. Direct tensor comparisons confirmed that
+the recalibration preserved trainable parameters in all 24 runs. The 12
+previous shuffled-calibration results also reproduced.
+
+| Candidate | GFLOPs | SGD 0.01 original → recalibrated | SGD 0.0001 original → recalibrated |
+| --- | ---: | ---: | ---: |
+| `g000_i000` (all-channel) | 4.6444 | 33.43% → 59.72% | 97.31% → 97.04% |
+| `g000_i001` | 3.8267 | 46.76% → 64.81% | 91.20% → 90.46% |
+| `g000_i002` | 3.5491 | 40.74% → 58.06% | 90.56% → 92.22% |
+| `g000_i003` | 3.7973 | 40.46% → 51.85% | 92.13% → 93.15% |
+
+Each accuracy is the mean for seeds 42, 52 and 62. The Pareto objectives were
+one minus mean validation accuracy and counted FLOPs, with knee preference
+`[1, 2]`. IDs below omit the common `g000_` prefix.
+
+| SGD rate | Original accuracy ranking | Recalibrated accuracy ranking | Pareto front under both scores | Knee under both scores |
+| --- | --- | --- | --- | --- |
+| 0.01 | i001 > i002 > i003 > i000 | i001 > i000 > i002 > i003 | i001, i002 | i001 |
+| 0.0001 | i000 > i003 > i001 > i002 | i000 > i003 > i002 > i001 | i000, i003, i002 | i000 |
+
+The mean-score fronts and knees were stable even though the accuracy rankings
+changed. The per-seed results were more sensitive. At 0.01, seed 42's knee
+moved from i002 to i001, and the front composition changed for seeds 42 and 52.
+At 0.0001, seed 62's front changed and all three seeds picked i000 in both
+conditions. These results cover four fixed masks from one search population.
+Calibration and the subsequent validation averaged 6.29 seconds per
+checkpoint on this run. All 24 existing unit tests passed, and rankings,
+Pareto fronts and knees were independently recomputed from saved per-seed
+scores. [Candidate comparison results](experiments/paper_mode_dp/split_exact_groups_20261121/candidate_bn_pareto_20261126/results.json).
+
+## Medium-scale 0.01 MODE search (2026-11-26)
+
+Checked Algorithm 3 (PDF page 7), the adaptive factor in Eq. (13), and
+Table II (PDF page 8) in the supplied paper. Algorithm 3 applies floor
+after crossover. The repository additionally clips to the binary domain
+and restores the first bit of an empty channel group. When the parent and
+donors are binary and the adaptive factor lies strictly between zero and
+one, floor plus clip can remove a retained channel, while reactivating a
+channel requires the empty-group repair. The synthetic 8-individual operator
+check on this parent showed this directionality across the five tested
+population seeds. [Operator audit](experiments/paper_mode_dp/split_exact_groups_20261121/medium_binarization_audit_20261126/results.json).
+
+Used eight initial individuals and three offspring generations (32 slots),
+the fixed seed-42 deepened parent and current NEU-CLS split, and search and
+candidate-training seed 42. Each distinct mask started from the inherited
+parent weights and ran three epochs of SGD at 0.01. Settings were
+`F0=0.4`, `Cr=0.1`, `floor_clip`, one full-channel initial mask and
+0.9 initial retention probability for the other masks. Exact same-run masks
+reuse their original scores and checkpoints. Survivor selection uses the
+existing pairwise dominance and crowding rules, with validation error and
+FLOPs as the objectives. This search uses train/validation scoring.
+
+Paused after the first three initial candidates and resumed with the same
+configuration and saved RNG state. The first four initial candidates matched
+the earlier 0.01 pilot on masks, metrics, training histories and all checkpoint
+tensors. The paused records were preserved in the resumed search.
+[Paused state](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_medium_seed42_20261126/paused_search_state.json).
+
+| Generation | Fresh evaluations / slots | Unique survivor masks / 8 | Mean pairwise Hamming distance | Unique Pareto masks | Knee | Validation accuracy | GFLOPs |
+| ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: |
+| Initial | 8 / 8 | 8 / 8 | 15.72% | 2 | `g000_i007` | 64.44% | 3.6623 |
+| 1 | 7 / 8 | 7 / 8 | 15.62% | 5 | `g001_i006` | 65.83% | 3.6902 |
+| 2 | 7 / 8 | 8 / 8 | 14.12% | 3 | `g002_i003` | 72.78% | 3.5560 |
+| 3 | 6 / 8 | 6 / 8 | 15.63% | 4 | `g002_i003` | 72.78% | 3.5560 |
+
+The final knee reproduced **262/360 (72.78%)** validation accuracy,
+cross-entropy loss **0.779923**, **742,164** parameters and **3,556,010,124**
+FLOPs after checkpoint reload. FLOPs fell by **23.43%** relative to the
+all-channel candidate (4,644,409,730). The final Pareto front had five
+entries across four masks, with a cached copy of the selected knee.
+
+Replaying the actual donor and crossover draws reproduced all 32 masks,
+parent links, survivor populations and the saved RNG state. The 24
+offspring had 43 raw coordinates below zero and 256 above one. The clipped
+and repaired masks had 238 flips from one to zero, zero flips from zero to
+one, and zero repaired empty groups. Four slots reused exact masks. The
+paused prefix and all 28 checkpoint SHA-256 hashes were verified, and the
+24 existing unit tests passed.
+
+The pause and resumed processes took **792.28 seconds** combined (13 min
+12 s). Fresh candidate evaluations averaged **28.00 seconds**, and the
+28 checkpoints used **91,933,676 bytes (87.68 MiB)**. The complete search
+directory including metadata used **89.19 MiB** after the audit. A linear
+projection for 1,230 fresh single-seed slots is about **9.57 hours** and
+**3.76 GiB** of checkpoints using this run's means. Actual cache hits,
+candidate sizes and runtime overhead will vary across a larger search.
+
+The result covers one search seed and one validation split. Candidate
+evaluation uses the three-epoch search budget. The new knee and front can
+be rescored with additional candidate-training seeds before expanding the
+search. [Trajectory audit](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_medium_seed42_20261126/trajectory_audit.json) ·
+[Search result](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_medium_seed42_20261126/summary.json) ·
+[Process timing](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_medium_seed42_20261126/process_timing.json).
+
+## Multi-seed rescoring of the medium-search front (2026-11-26)
+
+Fixed the four unique masks on the completed seed-42 front. The
+`g003_i002` entry reused the `g002_i003` mask and its original training
+record. Scores for seed 42 come from the search. For seeds 52 and 62, each
+mask started again from the same deepened parent and trained for three
+epochs with SGD 0.01. The protocol used the same training and validation
+split and final-epoch scoring. All eight new runs completed, with a recorded
+combined candidate time of **289.38 seconds**.
+
+| Candidate | GFLOPs | Seed 42 | Seed 52 | Seed 62 | Mean 52/62 | Mean ± sample SD, all three |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `g002_i002` | 3.480127 | 62.78% | 48.61% | 34.17% | 41.39% | 48.52% ± 14.31 pp |
+| `g003_i001` | 3.443643 | 51.11% | 51.67% | 48.06% | 49.86% | 50.28% ± 1.94 pp |
+| `g002_i003` | 3.556010 | 72.78% | 60.56% | 32.50% | 46.53% | 55.28% ± 20.65 pp |
+| `g003_i004` | 3.441966 | 44.72% | 46.39% | 35.56% | 40.97% | 42.22% ± 5.83 pp |
+
+Using the original seed 42 alone, all four masks were on the Pareto
+front and `g002_i003` was the knee. The mean for the two additional seeds
+put `g003_i001` and `g003_i004` on the front. The all-seed mean also
+retained `g002_i003`, which had the highest mean validation accuracy with
+seed 42 included. Both multi-seed comparisons selected `g003_i001` at
+preference `[1, 2]`. The same mask ranked first by validation accuracy
+across the two additional seeds. These comparisons measure training-seed
+sensitivity for the fixed four-mask set on the current validation split.
+[Rescoring results](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_medium_front_rescore_20261126/results.json).
+
+Reloaded all 12 checkpoints and reproduced validation accuracy, loss,
+parameter count and FLOPs. An independent calculation from the validation
+counts matched the reported rankings, fronts and knees. The original
+knee's seed-62 run was repeated from the parent to investigate its 32.50%
+validation accuracy. The replay reproduced **117/360**, loss **2.543781**,
+each epoch's training metrics and every saved model tensor. The batch
+passed all checks and the original scores were retained. All 24 unit tests
+passed. [Verification and targeted replay](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_medium_front_rescore_20261126/verification.json).
+
+## Paired search-time versus post-search multi-seed scoring (2026-11-26)
+
+Compared two four-individual, two-generation searches using the same
+seed-42 parent, initial masks, search seed, data split and duplicate-mask
+cache policy. Both started every candidate from inherited parent weights
+and used three SGD epochs at 0.01 with final-epoch validation. The initial
+masks and their seed scores were reused from the earlier fixed-candidate
+comparison after verifying hashes, stored masks and source provenance.
+
+- The single-seed search used seed 42 for each selection decision, then
+  rescored the unique masks of its final front with seeds 52 and 62.
+- The multi-seed search used the mean score of seeds 42, 52 and 62 for
+  every candidate before deciding which parents and offspring survived.
+
+The reported strategy training counts include the earlier initial-mask
+evaluations. Current process timings start with the shared initial
+scores already loaded. The two policies use the same final scoring seeds
+and the same knee preference `[1, 2]`.
+
+| Policy | Search seed-trainings | Front rescoring | Total policy trainings | New trainings in this run | Current process time | Final knee | Three-seed validation mean ± sample SD | GFLOPs |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: |
+| Single seed, then front rescoring | 10 | 4 | 14 | 10 | 355.77 s | `g002_i001` | 43.43% ± 10.10 pp | 3.2916 |
+| Three seeds during search | 27 | 0 | 27 | 15 | 473.20 s | `g001_i002` | 57.22% ± 9.09 pp | 3.4280 |
+
+Initial masks and first-generation offspring masks matched exactly. The
+survivor paths diverged once the policies selected using their respective
+scores. The single-seed search's front contained two masks after generation
+two. After rescoring, `g002_i001` dominated the original knee `g000_i002`
+and became the sole front member. The three-seed search ended with three
+distinct survivor masks and `g001_i002` as the sole front member. The
+three-seed policy gained **13.80 percentage points** in the final scoring
+seeds, with **4.14%** more knee FLOPs and **1.93 times** as many policy
+trainings. The actual time ratio for the resumed processes was **1.33**.
+The policy checkpoints, including referenced initial weights, totalled
+**44.02 MiB** and **89.25 MiB**, respectively. Nine common mask/seed
+combinations agreed on validation scores and checkpoint tensors.
+[Paired strategy results](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_scoring_pair_20261126/comparison.json).
+
+### Check with two additional training seeds
+
+Rebuilt both selected masks from the deepened parent and rescored them
+with seeds 72 and 82. These seeds were absent from both policies' selection
+scores. The training budget stayed at three epochs and the validation split
+was the same. These four runs are separate from the policy training counts
+above.
+
+| Selection policy | Seed 72 | Seed 82 | Mean ± sample SD |
+| --- | ---: | ---: | ---: |
+| Single seed, then front rescoring | 56.11% | 50.28% | **53.19% ± 4.12 pp** |
+| Three seeds during search | 35.28% | 33.06% | **34.17% ± 1.57 pp** |
+
+The order of the two selected knees reversed. On the additional seeds,
+the post-search knee scored **19.03 percentage points** higher and used
+fewer FLOPs. This is one paired search with one parent and two follow-up
+training seeds on the same validation split. Both selected checkpoints
+and all four additional checkpoints reproduced their validation accuracy,
+loss and FLOPs after reload. Pareto fronts and knees were independently
+recomputed from validation counts. All 24 unit tests passed.
+[Additional-seed runs](experiments/paper_mode_dp/split_exact_groups_20261121/paper_lr_scoring_pair_20261126/independent_knees/results.json).

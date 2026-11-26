@@ -1,0 +1,77 @@
+[
+  {
+    "seed": 42,
+    "validation_accuracy": 0.4722222222222222,
+    "validation_loss": 1.5592212319374084,
+    "flops": 3427976194,
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_scoring_pair_20261126\\multi\\checkpoints\\g001_i002_seed_42.pth",
+    "checkpoint_sha256": "fe0b47f7f55cb8e92b3641b55ecd8cb46cef88a13334697742c1188c4f81e65a",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.6063400745391845,
+        "train_accuracy": 0.3509259259259259
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.2631798814844202,
+        "train_accuracy": 0.48055555555555557
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.1834179436718977,
+        "train_accuracy": 0.5138888888888888
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "validation_accuracy": 0.5944444444444444,
+    "validation_loss": 0.9810450500912137,
+    "flops": 3427976194,
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_scoring_pair_20261126\\multi\\checkpoints\\g001_i002_seed_52.pth",
+    "checkpoint_sha256": "1f4eb9f80c19db51f93ea4c60fe7423d1245a4f8e6e7faff9a93ba745aee71f6",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.5269479001009907,
+        "train_accuracy": 0.36574074074074076
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.271786046911169,
+        "train_accuracy": 0.47685185185185186
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.1374969164530435,
+        "train_accuracy": 0.5666666666666667
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "validation_accuracy": 0.65,
+    "validation_loss": 1.1952938106324937,
+    "flops": 3427976194,
+    "checkpoint": "experiments\\paper_mode_dp\\split_exact_groups_20261121\\paper_lr_scoring_pair_20261126\\multi\\checkpoints\\g001_i002_seed_62.pth",
+    "checkpoint_sha256": "69a5289005661b395db8f919ac8cd16e591f2616323ab75afae337c2a46fe782",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.5662221705472028,
+        "train_accuracy": 0.37777777777777777
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.2656655995934099,
+        "train_accuracy": 0.5018518518518519
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.1593302797388148,
+        "train_accuracy": 0.5462962962962963
+      }
+    ]
+  }
+]

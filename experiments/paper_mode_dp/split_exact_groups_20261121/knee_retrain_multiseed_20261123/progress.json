@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "pid": 23916,
+  "config": {
+    "reference_manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_seed72_20261123\\manifest.json",
+    "reference_seed": 72,
+    "additional_seeds": [
+      82,
+      92
+    ],
+    "epochs": 200,
+    "learning_rate": 0.0001,
+    "source_checkpoint_sha256": "977b38baa5279d7377f3c625b1baf3d12628afc860967f20009c3f27b5a3bbe4",
+    "scope": "same fixed genome, initialization and data split; distinct retraining seeds; validation only"
+  },
+  "runs": [
+    {
+      "seed": 72,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_seed72_20261123\\manifest.json",
+      "best": {
+        "epoch": 148,
+        "validation_accuracy": 0.9944444444444445,
+        "validation_loss": 0.0342976987361908
+      }
+    },
+    {
+      "seed": 82,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_82.stderr.log",
+      "best": {
+        "epoch": 67,
+        "validation_accuracy": 0.9972222222222222,
+        "validation_loss": 0.045655311033543616
+      }
+    },
+    {
+      "seed": 92,
+      "status": "complete",
+      "manifest": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92\\manifest.json",
+      "stdout_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92.stdout.log",
+      "stderr_log": "G:\\study\\MODE-DP-Reproduction\\experiments\\paper_mode_dp\\split_exact_groups_20261121\\knee_retrain_multiseed_20261123\\seed_92.stderr.log",
+      "best": {
+        "epoch": 190,
+        "validation_accuracy": 0.9972222222222222,
+        "validation_loss": 0.02466121507394645
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "phase": "offspring",
+  "evaluated_slots": 12,
+  "unique_masks": 10,
+  "fresh_evaluations": 10,
+  "cached_slots": 2,
+  "checkpoint_files_verified": 10,
+  "checkpoint_bytes": 33489538,
+  "mean_fresh_candidate_seconds": 35.535195139998905,
+  "pause_prefix_verified": true,
+  "generations": [
+    {
+      "generation": 0,
+      "evaluated_slots": 4,
+      "fresh_evaluations": 4,
+      "unique_masks": 4,
+      "mean_pairwise_hamming_fraction": 0.13797895572761565,
+      "keep_fraction": 0.9264443120905301,
+      "best_validation_accuracy": 0.5833333333333334,
+      "minimum_flops": 3549091488,
+      "pareto_front": [
+        {
+          "name": "g000_i002",
+          "accuracy": 0.5833333333333334,
+          "flops": 3549091488
+        }
+      ],
+      "pareto_unique_masks": 1,
+      "knee": {
+        "name": "g000_i002",
+        "accuracy": 0.5833333333333334,
+        "flops": 3549091488
+      }
+    },
+    {
+      "generation": 1,
+      "evaluated_slots": 4,
+      "fresh_evaluations": 3,
+      "raw_below_zero": 2,
+      "raw_above_one": 59,
+      "empty_groups_repaired": 0,
+      "flips_0_to_1": 0,
+      "flips_1_to_0": 37,
+      "identical_to_parent": 1,
+      "unique_masks": 4,
+      "mean_pairwise_hamming_fraction": 0.1517768513003772,
+      "keep_fraction": 0.8977069684335914,
+      "best_validation_accuracy": 0.5833333333333334,
+      "minimum_flops": 3427976194,
+      "pareto_front": [
+        {
+          "name": "g000_i002",
+          "accuracy": 0.5833333333333334,
+          "flops": 3549091488
+        },
+        {
+          "name": "g001_i002",
+          "accuracy": 0.4722222222222222,
+          "flops": 3427976194
+        }
+      ],
+      "pareto_unique_masks": 2,
+      "knee": {
+        "name": "g000_i002",
+        "accuracy": 0.5833333333333334,
+        "flops": 3549091488
+      }
+    },
+    {
+      "generation": 2,
+      "evaluated_slots": 4,
+      "fresh_evaluations": 3,
+      "raw_below_zero": 5,
+      "raw_above_one": 30,
+      "empty_groups_repaired": 0,
+      "flips_0_to_1": 0,
+      "flips_1_to_0": 41,
+      "identical_to_parent": 1,
+      "unique_masks": 4,
+      "mean_pairwise_hamming_fraction": 0.10760373238038515,
+      "keep_fraction": 0.8901131625967837,
+      "best_validation_accuracy": 0.5833333333333334,
+      "minimum_flops": 3291595568,
+      "pareto_front": [
+        {
+          "name": "g000_i002",
+          "accuracy": 0.5833333333333334,
+          "flops": 3549091488
+        },
+        {
+          "name": "g002_i001",
+          "accuracy": 0.55,
+          "flops": 3291595568
+        }
+      ],
+      "pareto_unique_masks": 2,
+      "knee": {
+        "name": "g000_i002",
+        "accuracy": 0.5833333333333334,
+        "flops": 3549091488
+      }
+    }
+  ]
+}
